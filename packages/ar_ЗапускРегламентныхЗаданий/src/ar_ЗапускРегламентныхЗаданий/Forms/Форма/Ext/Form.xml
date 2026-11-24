@@ -29,7 +29,6 @@
 			<ChildItems>
 				<Button name="КнопкаВыполнитьВыбранные" id="6">
 					<Type>CommandBarButton</Type>
-					<DefaultButton>true</DefaultButton>
 					<CommandName>Form.Command.ВыполнитьВыбранные</CommandName>
 					<ExtendedTooltip name="КнопкаВыполнитьВыбранныеРасширеннаяПодсказка" id="7"/>
 				</Button>
