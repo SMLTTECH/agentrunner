@@ -6826,9 +6826,8 @@
 // что сбой аудита не валит цикл (контракт ar_AuditСобытия - не пробрасывает).
 
 // Зафиксировать событие. ИмяСобытия - имя значения перечисления ar_ТипСобытия
-// (Started, Completed, Failed, ContextBuilt, LLMCalled, ToolCalled,
-// PermissionCheck, ApprovalRequested, Denied, Paused, MaxStepsReached,
-// MaxActionsReached).
+// (состав значений - Enums/ar_ТипСобытия.xml; например ВызванИнструмент, Завершён,
+// ДостигнутМаксимумДействий).
 // Машиночитаемая метка цикла (run_started, denied_globally и т.п.) кладется в
 // payload.code. Несуществующее имя значения молча пропускается модулем аудита.
 //
