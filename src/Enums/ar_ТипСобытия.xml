@@ -351,7 +351,7 @@
 							<v8:content>Max actions reached</v8:content>
 						</v8:item>
 					</Synonym>
-					<Comment>Финальный: счётчик действий достиг МаксДействий агента. Payload: {code, actions, max_actions}.</Comment>
+					<Comment>Финальный: достигнут МаксДействий агента. Payload: {code, actions, max_actions}.</Comment>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="d262a1b0-c095-4536-ae68-c5bc8cf21797">
