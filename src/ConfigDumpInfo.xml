@@ -659,6 +659,7 @@
 			<Metadata name="Enum.ar_СтатусЗапуска.EnumValue.Выполняется" id="cc658f82-1663-4197-a94b-c3fc97015c00"/>
 			<Metadata name="Enum.ar_СтатусЗапуска.EnumValue.ПриостановленДляПодтверждения" id="dbf24def-05da-4ee4-91cf-94f7762a069d"/>
 			<Metadata name="Enum.ar_СтатусЗапуска.EnumValue.ДостигнутМаксимумШагов" id="fe6c7f07-5130-4180-a836-ef1d6c4168f1"/>
+			<Metadata name="Enum.ar_СтатусЗапуска.EnumValue.ДостигнутМаксимумДействий" id="c50c86c2-210d-49d7-a25b-056936b06af1"/>
 		</Metadata>
 		<Metadata name="Enum.ar_СтатусЗапуска.ManagerModule" id="3c7bf47b-fb43-4b0a-9c08-f3bada17da6c.0" configVersion="96f10685995978d285b7110ad48995b8d4cb3f62"/>
 		<Metadata name="Enum.ar_ТипПравилаДоступа" id="4c0c554b-a20b-4f3e-9fe2-8e9132ca5fa2" configVersion="af8979ea311c2547c9b493c723631b6e7c715c56">
@@ -712,6 +713,7 @@
 			<Metadata name="Enum.ar_ТипСобытия.EnumValue.АудитОчищен" id="c4f1db75-5bca-4fc0-94bb-d8717a5f5396"/>
 			<Metadata name="Enum.ar_ТипСобытия.EnumValue.ОшибкаВыполненияДействия" id="c8d2e3f4-5a6b-4c7d-9e0f-1a2b3c4d5e6f"/>
 			<Metadata name="Enum.ar_ТипСобытия.EnumValue.ДостигнутМаксимумШагов" id="cd958f14-aa8a-461f-93e9-fe91321b3ec0"/>
+			<Metadata name="Enum.ar_ТипСобытия.EnumValue.ДостигнутМаксимумДействий" id="1c99e897-a01a-47e2-995b-f2dc635a285e"/>
 			<Metadata name="Enum.ar_ТипСобытия.EnumValue.ОшибкаХука" id="d262a1b0-c095-4536-ae68-c5bc8cf21797"/>
 			<Metadata name="Enum.ar_ТипСобытия.EnumValue.Подтверждён" id="d6a302e4-9a47-4a63-86d5-95e95e2b7ffa"/>
 			<Metadata name="Enum.ar_ТипСобытия.EnumValue.Завершён" id="e4df034f-2443-4c1a-b25c-15fbf152b966"/>

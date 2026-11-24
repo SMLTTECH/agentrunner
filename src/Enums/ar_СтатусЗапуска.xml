@@ -226,6 +226,22 @@
 					<Comment>Финальный статус: превышен МаксШагов агента</Comment>
 				</Properties>
 			</EnumValue>
+			<EnumValue uuid="c50c86c2-210d-49d7-a25b-056936b06af1">
+				<Properties>
+					<Name>ДостигнутМаксимумДействий</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Достигнут лимит действий</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>en</v8:lang>
+							<v8:content>Max actions reached</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>Финальный статус: исчерпан лимит действий агента, итог не принят</Comment>
+				</Properties>
+			</EnumValue>
 			<EnumValue uuid="7adc1828-60b7-435b-83f4-cd0527257efa">
 				<Properties>
 					<Name>ОтклонёнГлобально</Name>
