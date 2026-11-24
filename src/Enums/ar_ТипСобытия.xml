@@ -335,7 +335,23 @@
 							<v8:content>Max steps reached</v8:content>
 						</v8:item>
 					</Synonym>
-					<Comment>Финальный: счётчик шагов превысил МаксШагов агента. Payload: {steps_done, max_steps}.</Comment>
+					<Comment>Финальный: счётчик шагов превысил МаксШагов агента. Payload: {code, steps, max_steps}.</Comment>
+				</Properties>
+			</EnumValue>
+			<EnumValue uuid="1c99e897-a01a-47e2-995b-f2dc635a285e">
+				<Properties>
+					<Name>ДостигнутМаксимумДействий</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Достигнут лимит действий</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>en</v8:lang>
+							<v8:content>Max actions reached</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>Финальный: достигнут МаксДействий агента. Payload: {code, actions, max_actions}.</Comment>
 				</Properties>
 			</EnumValue>
 			<EnumValue uuid="d262a1b0-c095-4536-ae68-c5bc8cf21797">
