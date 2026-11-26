@@ -134,19 +134,45 @@
 							<ContextMenu name="ДоговорыКонтекстноеМеню" id="108"/>
 							<AutoCommandBar name="ДоговорыКоманднаяПанель" id="105">
 								<Autofill>false</Autofill>
+								<ChildItems>
+									<Button name="ДоговорыУдалитьДоговор" id="107">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.УдалитьДоговор</CommandName>
+										<ExtendedTooltip name="ДоговорыУдалитьДоговорРасширеннаяПодсказка" id="109"/>
+									</Button>
+									<Button name="ДоговорыОчиститьДоговоры" id="110">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.ОчиститьДоговоры</CommandName>
+										<ExtendedTooltip name="ДоговорыОчиститьДоговорыРасширеннаяПодсказка" id="111"/>
+									</Button>
+								</ChildItems>
 							</AutoCommandBar>
 							<ExtendedTooltip name="ДоговорыРасширеннаяПодсказка" id="106"/>
+							<SearchStringAddition name="ДоговорыСтрокаПоиска" id="123">
+								<AdditionSource>
+									<Item>Договоры</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ДоговорыСтрокаПоискаКонтекстноеМеню" id="124"/>
+								<ExtendedTooltip name="ДоговорыСтрокаПоискаРасширеннаяПодсказка" id="125"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ДоговорыСостояниеПросмотра" id="126">
+								<AdditionSource>
+									<Item>Договоры</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ДоговорыСостояниеПросмотраКонтекстноеМеню" id="127"/>
+								<ExtendedTooltip name="ДоговорыСостояниеПросмотраРасширеннаяПодсказка" id="128"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ДоговорыУправлениеПоиском" id="129">
+								<AdditionSource>
+									<Item>Договоры</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ДоговорыУправлениеПоискомКонтекстноеМеню" id="130"/>
+								<ExtendedTooltip name="ДоговорыУправлениеПоискомРасширеннаяПодсказка" id="131"/>
+							</SearchControlAddition>
 							<ChildItems>
-								<Button name="ДоговорыУдалитьДоговор" id="107">
-									<Type>CommandBarButton</Type>
-									<CommandName>Form.Command.УдалитьДоговор</CommandName>
-									<ExtendedTooltip name="ДоговорыУдалитьДоговорРасширеннаяПодсказка" id="109"/>
-								</Button>
-								<Button name="ДоговорыОчиститьДоговоры" id="110">
-									<Type>CommandBarButton</Type>
-									<CommandName>Form.Command.ОчиститьДоговоры</CommandName>
-									<ExtendedTooltip name="ДоговорыОчиститьДоговорыРасширеннаяПодсказка" id="111"/>
-								</Button>
 								<InputField name="ДоговорыДоговор" id="101">
 									<DataPath>Договоры.Договор</DataPath>
 									<ChoiceButton>true</ChoiceButton>
