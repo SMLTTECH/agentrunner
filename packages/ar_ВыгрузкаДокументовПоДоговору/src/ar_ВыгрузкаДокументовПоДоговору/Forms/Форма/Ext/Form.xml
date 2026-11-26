@@ -114,31 +114,70 @@
 								</Button>
 							</ChildItems>
 						</UsualGroup>
-						<InputField name="Договор" id="8">
-							<DataPath>Договор</DataPath>
-							<ChoiceButton>true</ChoiceButton>
-							<ClearButton>true</ClearButton>
-							<ContextMenu name="ДоговорКонтекстноеМеню" id="9"/>
-							<ExtendedTooltip name="ДоговорРасширеннаяПодсказка" id="10"/>
-							<Events>
-								<Event name="OnChange">ДоговорПриИзменении</Event>
-							</Events>
-						</InputField>
-					</ChildItems>
-				</UsualGroup>
-				<UsualGroup name="ГруппаПравая" id="11">
-					<Group>Vertical</Group>
-					<Representation>None</Representation>
-					<ShowTitle>false</ShowTitle>
-					<ExtendedTooltip name="ГруппаПраваяРасширеннаяПодсказка" id="12"/>
-					<ChildItems>
-						<InputField name="Проект" id="13">
-							<DataPath>Проект</DataPath>
-							<ChoiceButton>true</ChoiceButton>
-							<ClearButton>true</ClearButton>
-							<ContextMenu name="ПроектКонтекстноеМеню" id="14"/>
-							<ExtendedTooltip name="ПроектРасширеннаяПодсказка" id="15"/>
-						</InputField>
+						<Table name="Договоры" id="100">
+							<Height>3</Height>
+							<AutoMaxHeight>false</AutoMaxHeight>
+							<DataPath>Договоры</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Договоры выгрузки</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Договоры, по которым ищутся и выгружаются документы; каждый - в свою папку</v8:content>
+								</v8:item>
+							</ToolTip>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ДоговорыКонтекстноеМеню" id="108"/>
+							<AutoCommandBar name="ДоговорыКоманднаяПанель" id="105">
+								<Autofill>false</Autofill>
+							</AutoCommandBar>
+							<ExtendedTooltip name="ДоговорыРасширеннаяПодсказка" id="106"/>
+							<ChildItems>
+								<Button name="ДоговорыУдалитьДоговор" id="107">
+									<Type>CommandBarButton</Type>
+									<CommandName>Form.Command.УдалитьДоговор</CommandName>
+									<ExtendedTooltip name="ДоговорыУдалитьДоговорРасширеннаяПодсказка" id="109"/>
+								</Button>
+								<Button name="ДоговорыОчиститьДоговоры" id="110">
+									<Type>CommandBarButton</Type>
+									<CommandName>Form.Command.ОчиститьДоговоры</CommandName>
+									<ExtendedTooltip name="ДоговорыОчиститьДоговорыРасширеннаяПодсказка" id="111"/>
+								</Button>
+								<InputField name="ДоговорыДоговор" id="101">
+									<DataPath>Договоры.Договор</DataPath>
+									<ChoiceButton>true</ChoiceButton>
+									<ClearButton>true</ClearButton>
+									<ContextMenu name="ДоговорыДоговорКонтекстноеМеню" id="112"/>
+									<ExtendedTooltip name="ДоговорыДоговорРасширеннаяПодсказка" id="113"/>
+									<Events>
+										<Event name="OnChange">ДоговорыДоговорПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="ДоговорыРегистрационныйНомер" id="102">
+									<DataPath>Договоры.РегистрационныйНомер</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<Width>14</Width>
+									<ContextMenu name="ДоговорыРегистрационныйНомерКонтекстноеМеню" id="114"/>
+									<ExtendedTooltip name="ДоговорыРегистрационныйНомерРасширеннаяПодсказка" id="115"/>
+								</InputField>
+								<InputField name="ДоговорыПроект" id="103">
+									<DataPath>Договоры.Проект</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<ContextMenu name="ДоговорыПроектКонтекстноеМеню" id="116"/>
+									<ExtendedTooltip name="ДоговорыПроектРасширеннаяПодсказка" id="117"/>
+								</InputField>
+								<InputField name="ДоговорыПапка" id="104">
+									<DataPath>Договоры.Папка</DataPath>
+									<ReadOnly>true</ReadOnly>
+									<ContextMenu name="ДоговорыПапкаКонтекстноеМеню" id="118"/>
+									<ExtendedTooltip name="ДоговорыПапкаРасширеннаяПодсказка" id="119"/>
+								</InputField>
+							</ChildItems>
+						</Table>
 					</ChildItems>
 				</UsualGroup>
 			</ChildItems>
@@ -253,6 +292,12 @@
 					<ContextMenu name="ДокументыДатаКонтекстноеМеню" id="60"/>
 					<ExtendedTooltip name="ДокументыДатаРасширеннаяПодсказка" id="61"/>
 				</InputField>
+				<InputField name="ДокументыДоговор" id="120">
+					<DataPath>Документы.Договор</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<ContextMenu name="ДокументыДоговорКонтекстноеМеню" id="121"/>
+					<ExtendedTooltip name="ДокументыДоговорРасширеннаяПодсказка" id="122"/>
+				</InputField>
 				<InputField name="ДокументыЗаголовок" id="62">
 					<DataPath>Документы.Заголовок</DataPath>
 					<ReadOnly>true</ReadOnly>
@@ -362,27 +407,70 @@
 				</v8:StringQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="Договор" id="3">
+		<Attribute name="Договоры" id="11">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Договор</v8:content>
+					<v8:content>Договоры выгрузки</v8:content>
 				</v8:item>
 			</Title>
 			<Type>
-				<v8:Type>cfg:CatalogRef.ВнутренниеДокументы</v8:Type>
+				<v8:Type>v8:ValueTable</v8:Type>
 			</Type>
-		</Attribute>
-		<Attribute name="Проект" id="4">
-			<Title>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Проект</v8:content>
-				</v8:item>
-			</Title>
-			<Type>
-				<v8:Type>cfg:CatalogRef.Проекты</v8:Type>
-			</Type>
+			<Columns>
+				<Column name="Договор" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Договор</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.ВнутренниеДокументы</v8:Type>
+					</Type>
+				</Column>
+				<Column name="РегистрационныйНомер" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Регистрационный номер</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>100</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Проект" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Проект</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Проекты</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Папка" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Папка</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
 		</Attribute>
 		<Attribute name="Каталог" id="5">
 			<Title>
@@ -511,20 +599,31 @@
 						</v8:StringQualifiers>
 					</Type>
 				</Column>
-				<Column name="Дата" id="5">
-					<Title>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Дата</v8:content>
-						</v8:item>
-					</Title>
-					<Type>
-						<v8:Type>xs:dateTime</v8:Type>
-						<v8:DateQualifiers>
-							<v8:DateFractions>Date</v8:DateFractions>
-						</v8:DateQualifiers>
-					</Type>
-				</Column>
+					<Column name="Дата" id="5">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Дата</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>xs:dateTime</v8:Type>
+							<v8:DateQualifiers>
+								<v8:DateFractions>Date</v8:DateFractions>
+							</v8:DateQualifiers>
+						</Type>
+					</Column>
+					<Column name="Договор" id="10">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Договор</v8:content>
+							</v8:item>
+						</Title>
+						<Type>
+							<v8:Type>cfg:CatalogRef.ВнутренниеДокументы</v8:Type>
+						</Type>
+					</Column>
 				<Column name="Заголовок" id="6">
 					<Title>
 						<v8:item>
@@ -708,6 +807,36 @@
 				</v8:item>
 			</ToolTip>
 			<Action>ОтменитьВыгрузку</Action>
+		</Command>
+		<Command name="УдалитьДоговор" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Удалить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Удалить выбранный договор из списка; найденные документы очищаются</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>УдалитьДоговор</Action>
+		</Command>
+		<Command name="ОчиститьДоговоры" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Очистить список</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Очистить список договоров</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОчиститьДоговоры</Action>
 		</Command>
 	</Commands>
 </Form>
