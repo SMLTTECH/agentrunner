@@ -62,13 +62,6 @@
 		</right>
 	</object>
 	<object>
-		<name>InformationRegister.ar_Адаптеры</name>
-		<right>
-			<name>Read</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.ar_ПорогОжиданияApprovalСек</name>
 		<right>
 			<name>Read</name>
