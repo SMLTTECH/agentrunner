@@ -114,7 +114,6 @@
 			<Metadata name="Catalog.ar_Инструменты.Attribute.ar_Категория" id="11a44d44-e691-4f81-9630-c2c7500a66b6"/>
 			<Metadata name="Catalog.ar_Инструменты.Attribute.ar_Включён" id="2e21217a-6b37-428d-9cfb-53e23d8ecb9d"/>
 			<Metadata name="Catalog.ar_Инструменты.Attribute.ar_ПоддерживаемыеКонфигурации" id="401cd15a-5938-4aaa-a2db-634419a12834"/>
-			<Metadata name="Catalog.ar_Инструменты.Attribute.ar_ТребуетАдаптер" id="4033ba96-67c2-4230-914a-55f0e5f5becd"/>
 			<Metadata name="Catalog.ar_Инструменты.Attribute.ar_ИсточникТип" id="4a614956-515a-42e9-b90b-6bdbf3bb2276"/>
 			<Metadata name="Catalog.ar_Инструменты.Attribute.ar_Доступен" id="56ee151f-76cd-455e-bafc-889348d49628"/>
 			<Metadata name="Catalog.ar_Инструменты.Attribute.ar_ИсточникРасширение" id="5978a23e-1e4f-4a15-aa49-d3be4969db6a"/>
@@ -128,6 +127,7 @@
 			<Metadata name="Catalog.ar_Инструменты.Attribute.ar_Версия" id="8d061236-5968-4501-b0c5-94b7c8166923"/>
 			<Metadata name="Catalog.ar_Инструменты.Attribute.ar_МинВерсияAgentRunner" id="8e274572-576d-4c44-9a20-d48017f4ee3c"/>
 			<Metadata name="Catalog.ar_Инструменты.Attribute.ar_ТребуемыеПодсистемы" id="9209c73f-3fb2-48a6-8629-34db6e82025e"/>
+			<Metadata name="Catalog.ar_Инструменты.Attribute.ar_Последствие" id="94f51c30-65ef-49ce-a387-70d5d98de9df"/>
 			<Metadata name="Catalog.ar_Инструменты.Attribute.ar_ИмяПроцедуры" id="9869a01b-799f-4601-9d46-c781c4f9aeaa"/>
 			<Metadata name="Catalog.ar_Инструменты.Attribute.ar_JSONManifest" id="9b6a7bff-7bec-4f44-838e-5814f09419db"/>
 			<Metadata name="Catalog.ar_Инструменты.Attribute.ar_МаксВерсияКонфигурации" id="aca1b36e-d7fb-485d-8dfa-ca3d39778bc4"/>
