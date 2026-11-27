@@ -1813,8 +1813,12 @@
 		ar_СлужебныйЛог.Записать("ar_ОбновлениеРасширения.МигрироватьИнструментыПисемБухгалтерии",
 			"mail_tools_package_not_active_warning",
 			СтрШаблон(
-				НСтр("ru = 'Имена инструментов писем переписаны на имена пакета, но пакет ""AgentRunner Бухгалтерия"" версии 1.2.0 и новее не активен: до его подключения перечисленные агенты не смогут вызывать эти инструменты: %1.';
-					|en = 'Mail tool names were rewritten to the package names, but the accounting tools package of version 1.2.0 or newer is not active: until it is connected, these agents cannot call the tools: %1.'"),
+				НСтр("ru = 'Имена инструментов писем переписаны на имена пакета, но пакет ""AgentRunner Бухгалтерия""
+					| версии 1.2.0 и новее не активен: до его подключения перечисленные агенты
+					| не смогут вызывать эти инструменты: %1.';
+					|en = 'Mail tool names were rewritten to the package names, but the accounting tools package
+					| of version 1.2.0 or newer is not active: until it is connected, these agents
+					| cannot call the tools: %1.'"),
 				СтрСоединить(Итог.ЗатронутыеАгенты, ", ")),
 			"Предупреждение");
 	КонецЕсли;
