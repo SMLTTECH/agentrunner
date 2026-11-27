@@ -101,19 +101,18 @@
 
 ## Встроенные инструменты
 
-Около 30 инструментов в шести категориях (полный список — на [диаграмме](../diagrams/core-tools-catalog.html)).
+Около 30 инструментов в пяти категориях (полный список — на [диаграмме](../diagrams/core-tools-catalog.html)).
 
 | Категория | Инструменты | Риск |
 |-----------|-------------|------|
 | Данные и платформа | `search_metadata`, `list_catalogs`, `list_documents`, `read_object`, `read_document`, `query`, `search_text`, `find_references`, `aggregate`, `get_object_structure`, `get_object_history`, `get_recent_changes`, `get_functional_options`, `get_constants`, `get_current_context` | Чтение |
 | Отчёты | `run_report`, `get_print_form` | Чтение |
 | Память и настройки | `remember`, `recall_memory`, `get_settings`, `set_setting` | Запись (`remember` — без подтверждения; `set_setting` — с подтверждением), Чтение |
-| Коммуникации | `prepare_reconciliation_email`, `prepare_payment_reminder_email`, `get_invoice_reminder_history` | Черновик с подтверждением, Чтение |
 | Взаимодействие и план | `ask_user`, `update_plan`, `wait_for_event` | пауза запуска / план / ожидание |
 | Поиск и аварийная запись | `find_tools`, `describe_tool`, `save_object` | Чтение; `save_object` — Фиксация, подтверждение обязательно |
 
 `save_object` — крайний случай записи любого объекта без прикладного инструмента; предпочтение всегда у специализированных.
-Прикладные инструменты (`buh_*`, `files_*`) в ядро не входят — это [пакеты](podklyuchaemye-instrumenty.md).
+Прикладные инструменты (`buh_*`, `files_*`) в ядро не входят — это [пакеты](podklyuchaemye-instrumenty.md); письма по счетам и актам — инструменты `buh_prepare_*` и `buh_get_invoice_reminder_history` пакета «Бухгалтерия».
 
 ### Как инструмент попадает к модели
 
