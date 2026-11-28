@@ -13,7 +13,7 @@
 					<v8:content>Metadata mapping</v8:content>
 				</v8:item>
 			</Synonym>
-			<Comment>Indirection для имён реквизитов/табличных частей при чтении (UNIV-02). Источник значений - ar_ПрофильКонфигурации (UNIV-01). Не используется в пути записи (ar_АдаптерБП/ar_АдаптерЗаполнения).</Comment>
+			<Comment>Indirection для имён реквизитов/табличных частей при чтении (UNIV-02). Источник значений - ar_ПрофильКонфигурации (UNIV-01). Не используется в пути записи (заполнение документов - предметный код пакетов инструментов).</Comment>
 			<Global>false</Global>
 			<ClientManagedApplication>false</ClientManagedApplication>
 			<Server>true</Server>
