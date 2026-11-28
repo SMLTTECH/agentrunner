@@ -27,9 +27,6 @@
 			<ExtendedPresentation/>
 			<Explanation/>
 		</Properties>
-		<ChildObjects>
-			<Template>ar_Пресет_МенеджерПоДебиторке</Template>
-			<Template>ar_Пресет_КонтрольОплатыСчетов</Template>
-		</ChildObjects>
+		<ChildObjects/>
 	</DataProcessor>
 </MetaDataObject>
