@@ -55,7 +55,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Role.ar_РольЧитатель</xr:Item>
 			</DefaultRoles>
 			<Vendor>Samolet</Vendor>
-			<Version>0.2.0.054</Version>
+			<Version>0.2.0.055</Version>
 			<DefaultLanguage>Language.Русский</DefaultLanguage>
 			<BriefInformation>
 				<v8:item>
@@ -130,7 +130,6 @@
 			<CommonModule>ar_СнимокМигратор</CommonModule>
 			<CommonModule>ar_ИнструментыДиспетчер</CommonModule>
 			<CommonModule>ar_ИнструментыУниверсальный</CommonModule>
-			<CommonModule>ar_ИнструментыКоммуникации</CommonModule>
 			<CommonModule>ar_Константы</CommonModule>
 			<CommonModule>ar_Токены</CommonModule>
 			<CommonModule>ar_Утилиты</CommonModule>
@@ -161,8 +160,6 @@
 			<CommonModule>ar_ЗапускПриложенияКлиент</CommonModule>
 			<CommonModule>ar_ПрофильКонфигурации</CommonModule>
 			<CommonModule>ar_ПрофильКонфигурацииПовтИсп</CommonModule>
-			<CommonModule>ar_АдаптерЗаполнения</CommonModule>
-			<CommonModule>ar_АдаптерБП</CommonModule>
 			<CommonModule>ar_МаппингМетаданных</CommonModule>
 			<CommonModule>ar_ПрофилиИмпорт</CommonModule>
 			<CommonModule>ar_ИнструментыПереопределяемый</CommonModule>
@@ -302,7 +299,6 @@
 			<InformationRegister>ar_ПереопределенияОбъектов</InformationRegister>
 			<InformationRegister>ar_СлужебныйЛог</InformationRegister>
 			<InformationRegister>ar_ПрофильКонфигурации</InformationRegister>
-			<InformationRegister>ar_Адаптеры</InformationRegister>
 			<InformationRegister>ar_ПакетыИнструментов</InformationRegister>
 			<InformationRegister>ar_ЛентаДиалога</InformationRegister>
 			<InformationRegister>ar_ПредметыАгентов</InformationRegister>

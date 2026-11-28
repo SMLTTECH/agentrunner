@@ -114,7 +114,6 @@
 			<Metadata name="Catalog.ar_Инструменты.Attribute.ar_Категория" id="11a44d44-e691-4f81-9630-c2c7500a66b6"/>
 			<Metadata name="Catalog.ar_Инструменты.Attribute.ar_Включён" id="2e21217a-6b37-428d-9cfb-53e23d8ecb9d"/>
 			<Metadata name="Catalog.ar_Инструменты.Attribute.ar_ПоддерживаемыеКонфигурации" id="401cd15a-5938-4aaa-a2db-634419a12834"/>
-			<Metadata name="Catalog.ar_Инструменты.Attribute.ar_ТребуетАдаптер" id="4033ba96-67c2-4230-914a-55f0e5f5becd"/>
 			<Metadata name="Catalog.ar_Инструменты.Attribute.ar_ИсточникТип" id="4a614956-515a-42e9-b90b-6bdbf3bb2276"/>
 			<Metadata name="Catalog.ar_Инструменты.Attribute.ar_Доступен" id="56ee151f-76cd-455e-bafc-889348d49628"/>
 			<Metadata name="Catalog.ar_Инструменты.Attribute.ar_ИсточникРасширение" id="5978a23e-1e4f-4a15-aa49-d3be4969db6a"/>
@@ -128,6 +127,7 @@
 			<Metadata name="Catalog.ar_Инструменты.Attribute.ar_Версия" id="8d061236-5968-4501-b0c5-94b7c8166923"/>
 			<Metadata name="Catalog.ar_Инструменты.Attribute.ar_МинВерсияAgentRunner" id="8e274572-576d-4c44-9a20-d48017f4ee3c"/>
 			<Metadata name="Catalog.ar_Инструменты.Attribute.ar_ТребуемыеПодсистемы" id="9209c73f-3fb2-48a6-8629-34db6e82025e"/>
+			<Metadata name="Catalog.ar_Инструменты.Attribute.ar_Последствие" id="94f51c30-65ef-49ce-a387-70d5d98de9df"/>
 			<Metadata name="Catalog.ar_Инструменты.Attribute.ar_ИмяПроцедуры" id="9869a01b-799f-4601-9d46-c781c4f9aeaa"/>
 			<Metadata name="Catalog.ar_Инструменты.Attribute.ar_JSONManifest" id="9b6a7bff-7bec-4f44-838e-5814f09419db"/>
 			<Metadata name="Catalog.ar_Инструменты.Attribute.ar_МаксВерсияКонфигурации" id="aca1b36e-d7fb-485d-8dfa-ca3d39778bc4"/>
@@ -330,10 +330,6 @@
 		<Metadata name="CommonModule.ar_RuntimeПарсер.Module" id="680b3b60-0c96-4913-a72a-866f76cdd2ad.0" configVersion="5af20b539802cd2ea0381bbe46cf796375b379be"/>
 		<Metadata name="CommonModule.ar_RuntimeЦикл" id="cf6b4335-474e-4746-8dbd-efeecb36c9ba" configVersion="1cd2748588ce9ac265386fcb06f0a18b3698710c"/>
 		<Metadata name="CommonModule.ar_RuntimeЦикл.Module" id="cf6b4335-474e-4746-8dbd-efeecb36c9ba.0" configVersion="b8c919055262c073c7739c54575e68f28128be7f"/>
-		<Metadata name="CommonModule.ar_АдаптерБП" id="2b364090-71d4-4ca3-b917-ec22b111fa4a" configVersion="6a6494db77255384c63d8c06de36a9c716b861e2"/>
-		<Metadata name="CommonModule.ar_АдаптерБП.Module" id="2b364090-71d4-4ca3-b917-ec22b111fa4a.0" configVersion="b3f3221ed4ef133e615ca232354bc4cc1732d824"/>
-		<Metadata name="CommonModule.ar_АдаптерЗаполнения" id="024f1ad4-326e-462c-9068-5fdaa48aa70a" configVersion="9c179e9885a05f88c1c0d7a50e33d9407da9e127"/>
-		<Metadata name="CommonModule.ar_АдаптерЗаполнения.Module" id="024f1ad4-326e-462c-9068-5fdaa48aa70a.0" configVersion="04eb2fdf14819494c97a876a3dc5f3c9bd505def"/>
 		<Metadata name="CommonModule.ar_ДиагностикаОчистка" id="03b11ce1-a364-4eb0-b940-c3ce8722dc25" configVersion="0c77e428719b25e9a693497a7a6c49ae229fc826"/>
 		<Metadata name="CommonModule.ar_ДиагностикаОчистка.Module" id="03b11ce1-a364-4eb0-b940-c3ce8722dc25.0" configVersion="1fe618bb27114d74021c6925d4827c4d55093551"/>
 		<Metadata name="CommonModule.ar_ДиалогиСервер" id="b385d5e6-392a-4217-8f41-64b1f719aacf" configVersion="2b4adb2c8a38bfbfb1509471992defaf1db88fc9"/>
@@ -352,8 +348,6 @@
 		<Metadata name="CommonModule.ar_ИнструментыДиспетчер.Module" id="e1cb390b-d833-4a6a-b9e3-1e550e9bb210.0" configVersion="c82eedbd98f1e030e207849d5f5c4db40b2c5f81"/>
 		<Metadata name="CommonModule.ar_ИнструментыДиспетчерПовтИсп" id="998a28e2-4ba6-4348-91aa-034419fd96a6" configVersion="dc96e321a97d1b416f7cedab07076914f5decaf0"/>
 		<Metadata name="CommonModule.ar_ИнструментыДиспетчерПовтИсп.Module" id="998a28e2-4ba6-4348-91aa-034419fd96a6.0" configVersion="c8e4537e630bd8596f58b75a7c133af7bb6e5a64"/>
-		<Metadata name="CommonModule.ar_ИнструментыКоммуникации" id="667fd4f5-4f18-438d-851e-3a4d3d97a415" configVersion="81cdf1a050d086bed75494d281bd795b11889a95"/>
-		<Metadata name="CommonModule.ar_ИнструментыКоммуникации.Module" id="667fd4f5-4f18-438d-851e-3a4d3d97a415.0" configVersion="d74d5fbb40fd9dfd7528cbcafaf63e5365789727"/>
 		<Metadata name="CommonModule.ar_ИнструментыОтчёты" id="e515afde-94c9-43cd-bf8a-58418abfa533" configVersion="ebbff416e703f69675cf7e8ff4a69cfd560cf473"/>
 		<Metadata name="CommonModule.ar_ИнструментыОтчёты.Module" id="e515afde-94c9-43cd-bf8a-58418abfa533.0" configVersion="9baea542b4eb06b1de5f98a87e34c1adc20d0691"/>
 		<Metadata name="CommonModule.ar_ИнструментыПакеты" id="525763ce-84c8-4c99-a818-5cc5c33974c0" configVersion="045c60aa318627047b055e112774157d410e94c3"/>
@@ -555,10 +549,6 @@
 		<Metadata name="DataProcessor.ar_ПресетыВстроенные" id="7591f99b-49ab-4fbe-8f97-7fe7bfceccc1" configVersion="e40952169200263900d45e0ef4742d96b2409d81"/>
 		<Metadata name="DataProcessor.ar_ПресетыВстроенные.ManagerModule" id="7591f99b-49ab-4fbe-8f97-7fe7bfceccc1.2" configVersion="96f10685995978d285b7110ad48995b8d4cb3f62"/>
 		<Metadata name="DataProcessor.ar_ПресетыВстроенные.ObjectModule" id="7591f99b-49ab-4fbe-8f97-7fe7bfceccc1.0" configVersion="ba8ce7ee991e8465f20027cf34914310910e4bb2"/>
-		<Metadata name="DataProcessor.ar_ПресетыВстроенные.Template.ar_Пресет_КонтрольОплатыСчетов" id="95af2d98-0f33-4e20-8114-112a027dd27b" configVersion="afe9c95676827dcf5611745da3a6a5230dcf0435"/>
-		<Metadata name="DataProcessor.ar_ПресетыВстроенные.Template.ar_Пресет_КонтрольОплатыСчетов.Template" id="95af2d98-0f33-4e20-8114-112a027dd27b.0" configVersion="f1d4d6465edf277ccacae53d0ea51bcbdaec68ea"/>
-		<Metadata name="DataProcessor.ar_ПресетыВстроенные.Template.ar_Пресет_МенеджерПоДебиторке" id="63a29024-ed6e-4b5e-b935-37e6b3e04723" configVersion="a612035578668f74cf80b66b6ad13dbf641d62bd"/>
-		<Metadata name="DataProcessor.ar_ПресетыВстроенные.Template.ar_Пресет_МенеджерПоДебиторке.Template" id="63a29024-ed6e-4b5e-b935-37e6b3e04723.0" configVersion="060d3453718938fb37ea9875cf909fccb515d8aa"/>
 		<Metadata name="DataProcessor.ar_ТестТулов" id="8e4d469a-3050-4062-bbc4-95d4302edc8c" configVersion="5ab21c62f72649fe6c8463c8c7bcbcbdbb13bdf3"/>
 		<Metadata name="DataProcessor.ar_ТестТулов.Form.Форма" id="32b7d50b-c883-4428-8f45-219991fc3626" configVersion="38afc23fe0cc8f462f98cb2f4faa05ab20a58242"/>
 		<Metadata name="DataProcessor.ar_ТестТулов.Form.Форма.Form" id="32b7d50b-c883-4428-8f45-219991fc3626.0" configVersion="70e7b288107a600c32783c9100658ef0b5d52d20"/>
@@ -747,13 +737,6 @@
 			<Metadata name="HTTPService.ar_RunsAPI.URLTemplate.v1_runs_id" id="efbe9627-f8dd-42c6-9740-6e524ab574d2"/>
 		</Metadata>
 		<Metadata name="HTTPService.ar_RunsAPI.Module" id="13bb3868-df4e-4587-a585-025f3023ec6c.0" configVersion="b738a17b39633fce154da950e3265b1609790dbb"/>
-		<Metadata name="InformationRegister.ar_Адаптеры" id="2c8dbf1d-afe3-4688-85f1-e5d94178d097" configVersion="ba0ccae26ea3ea90c2b651159936ca4ee6f49929">
-			<Metadata name="InformationRegister.ar_Адаптеры.Dimension.ar_Конфигурация" id="3d95b41c-45f2-428b-98de-ad35bcc149a6"/>
-			<Metadata name="InformationRegister.ar_Адаптеры.Resource.ar_ИсточникРасширение" id="587f7d3a-c65b-4909-8f34-6303598c8669"/>
-			<Metadata name="InformationRegister.ar_Адаптеры.Resource.ar_ОбщийМодуль" id="a09a8f88-f19c-4a39-83fa-7d8b4f5ccc15"/>
-			<Metadata name="InformationRegister.ar_Адаптеры.Resource.ar_Включён" id="ff6f5267-0147-4328-aeff-3761fcd658b2"/>
-		</Metadata>
-		<Metadata name="InformationRegister.ar_Адаптеры.RecordSetModule" id="2c8dbf1d-afe3-4688-85f1-e5d94178d097.1" configVersion="f2c3bf6b78283e8e9273dee6baa3488b31e75e0d"/>
 		<Metadata name="InformationRegister.ar_ДействияАгента" id="c19d4215-43db-42b2-b438-3d6547443e3a" configVersion="0240780a90f7456ec0355f03607ad68251fd014e">
 			<Metadata name="InformationRegister.ar_ДействияАгента.Resource.ar_КемПодтверждено" id="036b2276-3835-469c-8345-796fd7efce10"/>
 			<Metadata name="InformationRegister.ar_ДействияАгента.Resource.ar_СсылкаНаРезультат" id="62ea3a2c-a984-44ec-b1f1-1aa8db97d4de"/>

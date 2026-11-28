@@ -86,18 +86,18 @@
 `get_object_structure`, `search_text`, `find_references`, `aggregate`,
 `get_recent_changes`, `get_object_history`, `run_report`, `get_print_form`.
 
-**Прикладные** (ориентированы на БП 3.0):
-`search_clients`, `list_unpaid_invoices`, `get_invoice`,
-`find_overdue_receivables`, `create_invoice_draft`,
-`create_reconciliation_act`, `prepare_reconciliation_email`,
-`prepare_payment_reminder_email`.
+**Прикладные** (бухгалтерия, ориентированы на БП 3.0) — пакет инструментов
+`ar_ПакетБухгалтерия`, в ядро не входят: `buh_search_clients`,
+`buh_list_unpaid_invoices`, `buh_get_invoice`, `buh_find_overdue_receivables`,
+`buh_create_invoice_draft`, `buh_create_reconciliation_act`,
+`buh_prepare_reconciliation_email`, `buh_prepare_payment_reminder_email`,
+`buh_get_invoice_reminder_history`.
 
 **Служебные:** `remember`, `recall_memory`, `get_settings`, `set_setting`,
 `ask_user`, `get_current_context`.
 
 **Пока не реализованы** (зарегистрированы, но возвращают `not_implemented`):
-`get_inventory`, `get_balance`, `query_payments`, `get_sales_report`,
-`send_email_draft`, `notify_telegram`, `create_task`.
+`get_inventory`, `get_balance`, `query_payments`, `get_sales_report`.
 
 Свои инструменты добавляются через `ar_ToolПереопределяемый` — без правки
 ядра.
