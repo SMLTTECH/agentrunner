@@ -2,7 +2,7 @@
 
 Каталог — исходники расширения **`Smoke`** для движка тестирования [YAxUnit 25.12](../YAxUnit/README.md).
 Расширение ставится в тестовую базу вместе с движком `YAXUNIT` и проверяемым расширением `AgentRunner`
-(на стенде все три установлены; актуальное состояние базы: `sd-1ctest03\BitFinans_Barabanov_Empty`).
+(на стенде все три установлены; актуальное состояние базы: `sd-1ctest01\BitFinans_Barabanov_Empty`).
 
 - `src/` — исходники расширения (префикс объектов `ДТ`):
   - `ДТОткрытиеФорм` + служебные — официальный дымовый модуль YAxUnit «ОткрытиеФорм» (без изменений);
@@ -52,9 +52,9 @@
    у стенда это `AgentRunner`).
 3. Прогон (см. также `../YAxUnit/README.md`):
    - загрузить обновлённый Smoke в базу:
-     `powershell -File .claude\skills\db-load-xml\scripts\db-load-xml.ps1 -V8Path "C:\Program Files\1cv8\8.3.27.2325\bin" -InfoBaseServer sd-1ctest03 -InfoBaseRef BitFinans_Barabanov_Empty -UserName Администратор -ConfigDir tests\smoke\src -Mode Full -Extension Smoke -UpdateDB`
+     `powershell -File .claude\skills\db-load-xml\scripts\db-load-xml.ps1 -V8Path "C:\Program Files\1cv8\8.3.27.2325\bin" -InfoBaseServer sd-1ctest01 -InfoBaseRef BitFinans_Barabanov_Empty -UserName Администратор -ConfigDir tests\smoke\src -Mode Full -Extension Smoke -UpdateDB`
    - запустить тесты (обязательно с MSYS-префиксом из Git Bash):
-     `MSYS2_ARG_CONV_EXCL="*" MSYS_NO_PATHCONV=1 "C:\Program Files\1cv8\8.3.27.2325\bin\1cv8c.exe" ENTERPRISE /S "sd-1ctest03\BitFinans_Barabanov_Empty" /N "Администратор" /C "RunUnitTests=D:\ba\dev\agentrunner\YAxUnit\smoke-ar.json"`
+     `MSYS2_ARG_CONV_EXCL="*" MSYS_NO_PATHCONV=1 "C:\Program Files\1cv8\8.3.27.2325\bin\1cv8c.exe" ENTERPRISE /S "sd-1ctest01\BitFinans_Barabanov_Empty" /N "Администратор" /C "RunUnitTests=D:\ba\dev\agentrunner\YAxUnit\smoke-ar.json"`
    - результат: `YAxUnit\reports\smoke-ar-exitcode.txt` (0 = зелёный), детали — `smoke-ar-junit.xml`, лог — `smoke-ar-tests.log`.
 
 ## Найденные баги (прогон 2026-10-02: 41 тест, 38 OK / 3 ошибки)

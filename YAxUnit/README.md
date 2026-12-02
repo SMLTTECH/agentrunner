@@ -88,7 +88,7 @@
 Запуск (конфиг `smoke-ar.json`, отчёты и exitcode — в `reports\`):
 
 ```
-MSYS2_ARG_CONV_EXCL="*" MSYS_NO_PATHCONV=1 "C:\Program Files\1cv8\8.3.27.2325\bin\1cv8c.exe" ENTERPRISE /S "sd-1ctest03\BitFinans_Barabanov_Empty" /N "Администратор" /C "RunUnitTests=D:\ba\dev\agentrunner\YAxUnit\smoke-ar.json"
+MSYS2_ARG_CONV_EXCL="*" MSYS_NO_PATHCONV=1 "C:\Program Files\1cv8\8.3.27.2325\bin\1cv8c.exe" ENTERPRISE /S "sd-1ctest01\BitFinans_Barabanov_Empty" /N "Администратор" /C "RunUnitTests=D:\ba\dev\agentrunner\YAxUnit\smoke-ar.json"
 ```
 
 Во время прогона не читать и не удалять файлы в `reports\` — YAxUnit падает с «Ошибка совместного доступа к файлу» и не пишет отчёты. Для отчётов junit/JSON обязательно заполнять `reportPath` + `reportFormat` (одного массива `reports` недостаточно — обработчик сохранения смотрит только `reportPath`).
