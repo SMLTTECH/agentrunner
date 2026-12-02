@@ -59,18 +59,17 @@
 						</Title>
 					</ExtendedTooltip>
 				</InputField>
-				<PeriodField name="Период" id="7">
+				<InputField name="Период" id="20">
 					<DataPath>Период</DataPath>
-					<ContextMenu name="ПериодКонтекстноеМеню" id="8"/>
-					<ExtendedTooltip name="ПериодРасширеннаяПодсказка" id="13">
-						<Title formatted="false">
-							<v8:item>
-								<v8:lang>ru</v8:lang>
-								<v8:content>Период поступлений по дате документа в 1С; по умолчанию - прошлый квартал</v8:content>
-							</v8:item>
-						</Title>
-					</ExtendedTooltip>
-				</PeriodField>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Период поступлений по дате документа в 1С; по умолчанию - прошлый квартал</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ContextMenu name="ПериодКонтекстноеМеню" id="21"/>
+					<ExtendedTooltip name="ПериодРасширеннаяПодсказка" id="22"/>
+				</InputField>
 				<InputField name="Каталог" id="14">
 					<DataPath>Каталог</DataPath>
 					<Title>
@@ -85,6 +84,7 @@
 							<v8:content>Файлы должны лежать на диске T: - он доступен серверу 1С. Укажите папку на T:, например T:\Акты\СтройМонтаж</v8:content>
 						</v8:item>
 					</ToolTip>
+					<ChoiceButton>true</ChoiceButton>
 					<ContextMenu name="КаталогКонтекстноеМеню" id="15"/>
 					<ExtendedTooltip name="КаталогРасширеннаяПодсказка" id="16">
 						<Title formatted="false">
@@ -94,6 +94,9 @@
 							</v8:item>
 						</Title>
 					</ExtendedTooltip>
+					<Events>
+						<Event name="StartChoice">КаталогНачалоВыбора</Event>
+					</Events>
 				</InputField>
 				<LabelDecoration name="НадписьДиск" id="17">
 					<Title formatted="false">
