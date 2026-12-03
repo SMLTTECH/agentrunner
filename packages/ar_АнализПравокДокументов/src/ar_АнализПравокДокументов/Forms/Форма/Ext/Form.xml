@@ -43,7 +43,8 @@
 									<v8:content>Период анализа</v8:content>
 								</v8:item>
 							</Title>
-							<ExtendedTooltip name="ПолеПериодРасширеннаяПодсказка" id="6"/>
+							
+							<ContextMenu name="ПолеПериодКонтекстноеМеню" id="1001"/><ExtendedTooltip name="ПолеПериодРасширеннаяПодсказка" id="6"/>
 						</InputField>
 						<InputField name="ПолеВидДокумента" id="7">
 							<DataPath>ВидДокумента</DataPath>
@@ -53,7 +54,8 @@
 									<v8:content>Вид документа</v8:content>
 								</v8:item>
 							</Title>
-							<ExtendedTooltip name="ПолеВидДокументаРасширеннаяПодсказка" id="8"/>
+							
+							<ContextMenu name="ПолеВидДокументаКонтекстноеМеню" id="1002"/><ExtendedTooltip name="ПолеВидДокументаРасширеннаяПодсказка" id="8"/>
 							<Events>
 								<Event name="OnChange">ВидДокументаПриИзменении</Event>
 							</Events>
@@ -67,7 +69,8 @@
 									<v8:content>Все организации</v8:content>
 								</v8:item>
 							</Title>
-							<ExtendedTooltip name="ФлажокВсеОрганизацииРасширеннаяПодсказка" id="10"/>
+							
+							<ContextMenu name="ФлажокВсеОрганизацииКонтекстноеМеню" id="1003"/><ExtendedTooltip name="ФлажокВсеОрганизацииРасширеннаяПодсказка" id="10"/>
 							<Events>
 								<Event name="OnChange">ВсеОрганизацииПриИзменении</Event>
 							</Events>
@@ -84,19 +87,20 @@
 							<ChildItems>
 								<Table name="ТаблицаОрганизаций" id="13">
 									<Representation>List</Representation>
+									<Autofill>false</Autofill>
+									<DataPath>Организации</DataPath>
 									<Title>
 										<v8:item>
 											<v8:lang>ru</v8:lang>
 											<v8:content>Организации</v8:content>
 										</v8:item>
 									</Title>
-									<AutoFill>false</AutoFill>
-									<AutoCreateColumns>false</AutoCreateColumns>
-									<DataPath>Организации</DataPath>
 									<RowFilter xsi:nil="true"/>
-									<InitialListViewValue xsi:nil="true"/>
+									<ContextMenu name="ТаблицаОрганизацийКонтекстноеМеню" id="1001"/>
 									<AutoCommandBar name="ТаблицаОрганизацийКоманднаяПанель" id="14">
 										<Autofill>false</Autofill>
+									<Events>										<Event name="ChoiceProcessing">ТаблицаОрганизацийОбработкаВыбора</Event>
+									</Events>
 										<ChildItems>
 											<Button name="ТаблицаОрганизацийПодобрать" id="15">
 												<Type>CommandBarButton</Type>
@@ -116,21 +120,24 @@
 											<Item>ТаблицаОрганизаций</Item>
 											<Type>SearchStringRepresentation</Type>
 										</AdditionSource>
-										<ExtendedTooltip name="ТаблицаОрганизацийСтрокаПоискаРасширеннаяПодсказка" id="21"/>
+										
+										<ContextMenu name="ТаблицаОрганизацийСтрокаПоискаКонтекстноеМеню" id="1045"/><ExtendedTooltip name="ТаблицаОрганизацийСтрокаПоискаРасширеннаяПодсказка" id="21"/>
 									</SearchStringAddition>
 									<ViewStatusAddition name="ТаблицаОрганизацийСостояниеПросмотра" id="22">
 										<AdditionSource>
 											<Item>ТаблицаОрганизаций</Item>
 											<Type>ViewStatusRepresentation</Type>
 										</AdditionSource>
-										<ExtendedTooltip name="ТаблицаОрганизацийСостояниеПросмотраРасширеннаяПодсказка" id="23"/>
+										
+										<ContextMenu name="ТаблицаОрганизацийСостояниеПросмотраКонтекстноеМеню" id="1046"/><ExtendedTooltip name="ТаблицаОрганизацийСостояниеПросмотраРасширеннаяПодсказка" id="23"/>
 									</ViewStatusAddition>
 									<SearchControlAddition name="ТаблицаОрганизацийУправлениеПоиском" id="24">
 										<AdditionSource>
 											<Item>ТаблицаОрганизаций</Item>
 											<Type>SearchControl</Type>
 										</AdditionSource>
-										<ExtendedTooltip name="ТаблицаОрганизацийУправлениеПоискомРасширеннаяПодсказка" id="25"/>
+										
+										<ContextMenu name="ТаблицаОрганизацийУправлениеПоискомКонтекстноеМеню" id="1047"/><ExtendedTooltip name="ТаблицаОрганизацийУправлениеПоискомРасширеннаяПодсказка" id="25"/>
 									</SearchControlAddition>
 									<ChildItems>
 										<InputField name="ОрганизацииОрганизация" id="26">
@@ -141,7 +148,8 @@
 													<v8:content>Организация</v8:content>
 												</v8:item>
 											</Title>
-											<ExtendedTooltip name="ОрганизацииОрганизацияРасширеннаяПодсказка" id="27"/>
+											
+											<ContextMenu name="ОрганизацииОрганизацияКонтекстноеМеню" id="1004"/><ExtendedTooltip name="ОрганизацииОрганизацияРасширеннаяПодсказка" id="27"/>
 										</InputField>
 									</ChildItems>
 								</Table>
@@ -156,7 +164,8 @@
 									<v8:content>Обезличить пользователей и физлиц</v8:content>
 								</v8:item>
 							</Title>
-							<ExtendedTooltip name="ФлажокОбезличитьРасширеннаяПодсказка" id="29"/>
+							
+							<ContextMenu name="ФлажокОбезличитьКонтекстноеМеню" id="1005"/><ExtendedTooltip name="ФлажокОбезличитьРасширеннаяПодсказка" id="29"/>
 						</CheckBoxField>
 						<CheckBoxField name="ФлажокСнимкиБезПравок" id="30">
 							<DataPath>СнимкиБезПравок</DataPath>
@@ -167,7 +176,8 @@
 									<v8:content>Снимки документов без правок</v8:content>
 								</v8:item>
 							</Title>
-							<ExtendedTooltip name="ФлажокСнимкиБезПравокРасширеннаяПодсказка" id="31"/>
+							
+							<ContextMenu name="ФлажокСнимкиБезПравокКонтекстноеМеню" id="1006"/><ExtendedTooltip name="ФлажокСнимкиБезПравокРасширеннаяПодсказка" id="31"/>
 						</CheckBoxField>
 						<UsualGroup name="ГруппаИсключения" id="32">
 							<Title>
@@ -181,19 +191,20 @@
 							<ChildItems>
 								<Table name="ТаблицаПользователей" id="34">
 									<Representation>List</Representation>
+									<Autofill>false</Autofill>
+									<DataPath>ПользователиИсключения</DataPath>
 									<Title>
 										<v8:item>
 											<v8:lang>ru</v8:lang>
 											<v8:content>Исключения</v8:content>
 										</v8:item>
 									</Title>
-									<AutoFill>false</AutoFill>
-									<AutoCreateColumns>false</AutoCreateColumns>
-									<DataPath>ПользователиИсключения</DataPath>
 									<RowFilter xsi:nil="true"/>
-									<InitialListViewValue xsi:nil="true"/>
+									<ContextMenu name="ТаблицаПользователейКонтекстноеМеню" id="1001"/>
 									<AutoCommandBar name="ТаблицаПользователейКоманднаяПанель" id="35">
 										<Autofill>false</Autofill>
+									<Events>										<Event name="ChoiceProcessing">ТаблицаПользователейОбработкаВыбора</Event>
+									</Events>
 										<ChildItems>
 											<Button name="ТаблицаПользователейПодобрать" id="36">
 												<Type>CommandBarButton</Type>
@@ -213,21 +224,24 @@
 											<Item>ТаблицаПользователей</Item>
 											<Type>SearchStringRepresentation</Type>
 										</AdditionSource>
-										<ExtendedTooltip name="ТаблицаПользователейСтрокаПоискаРасширеннаяПодсказка" id="42"/>
+										
+										<ContextMenu name="ТаблицаПользователейСтрокаПоискаКонтекстноеМеню" id="1048"/><ExtendedTooltip name="ТаблицаПользователейСтрокаПоискаРасширеннаяПодсказка" id="42"/>
 									</SearchStringAddition>
 									<ViewStatusAddition name="ТаблицаПользователейСостояниеПросмотра" id="43">
 										<AdditionSource>
 											<Item>ТаблицаПользователей</Item>
 											<Type>ViewStatusRepresentation</Type>
 										</AdditionSource>
-										<ExtendedTooltip name="ТаблицаПользователейСостояниеПросмотраРасширеннаяПодсказка" id="44"/>
+										
+										<ContextMenu name="ТаблицаПользователейСостояниеПросмотраКонтекстноеМеню" id="1049"/><ExtendedTooltip name="ТаблицаПользователейСостояниеПросмотраРасширеннаяПодсказка" id="44"/>
 									</ViewStatusAddition>
 									<SearchControlAddition name="ТаблицаПользователейУправлениеПоиском" id="45">
 										<AdditionSource>
 											<Item>ТаблицаПользователей</Item>
 											<Type>SearchControl</Type>
 										</AdditionSource>
-										<ExtendedTooltip name="ТаблицаПользователейУправлениеПоискомРасширеннаяПодсказка" id="46"/>
+										
+										<ContextMenu name="ТаблицаПользователейУправлениеПоискомКонтекстноеМеню" id="1050"/><ExtendedTooltip name="ТаблицаПользователейУправлениеПоискомРасширеннаяПодсказка" id="46"/>
 									</SearchControlAddition>
 									<ChildItems>
 										<InputField name="ПользователиИсключенияПользователь" id="47">
@@ -238,7 +252,8 @@
 													<v8:content>Пользователь</v8:content>
 												</v8:item>
 											</Title>
-											<ExtendedTooltip name="ПользователиИсключенияПользовательРасширеннаяПодсказка" id="48"/>
+											
+											<ContextMenu name="ПользователиИсключенияПользовательКонтекстноеМеню" id="1007"/><ExtendedTooltip name="ПользователиИсключенияПользовательРасширеннаяПодсказка" id="48"/>
 										</InputField>
 									</ChildItems>
 								</Table>
@@ -264,7 +279,8 @@
 									<v8:content>Потоков (1 - 8, в рабочей базе меньше)</v8:content>
 								</v8:item>
 							</Title>
-							<ExtendedTooltip name="ПолеЧислоПотоковРасширеннаяПодсказка" id="52"/>
+							
+							<ContextMenu name="ПолеЧислоПотоковКонтекстноеМеню" id="1008"/><ExtendedTooltip name="ПолеЧислоПотоковРасширеннаяПодсказка" id="52"/>
 						</InputField>
 						<InputField name="ПолеПределЧасти" id="53">
 							<DataPath>ПределЧасти</DataPath>
@@ -274,7 +290,8 @@
 									<v8:content>Документов в части</v8:content>
 								</v8:item>
 							</Title>
-							<ExtendedTooltip name="ПолеПределЧастиРасширеннаяПодсказка" id="54"/>
+							
+							<ContextMenu name="ПолеПределЧастиКонтекстноеМеню" id="1009"/><ExtendedTooltip name="ПолеПределЧастиРасширеннаяПодсказка" id="54"/>
 						</InputField>
 						<InputField name="ПолеПределДокументов" id="55">
 							<DataPath>ПределДокументов</DataPath>
@@ -284,7 +301,8 @@
 									<v8:content>Предел документов (0 - все)</v8:content>
 								</v8:item>
 							</Title>
-							<ExtendedTooltip name="ПолеПределДокументовРасширеннаяПодсказка" id="56"/>
+							
+							<ContextMenu name="ПолеПределДокументовКонтекстноеМеню" id="1010"/><ExtendedTooltip name="ПолеПределДокументовРасширеннаяПодсказка" id="56"/>
 						</InputField>
 						<InputField name="ПолеИгнорируемыеПоля" id="57">
 							<DataPath>ИгнорируемыеПоля</DataPath>
@@ -294,7 +312,8 @@
 									<v8:content>Игнорировать поля (через запятую)</v8:content>
 								</v8:item>
 							</Title>
-							<ExtendedTooltip name="ПолеИгнорируемыеПоляРасширеннаяПодсказка" id="58"/>
+							
+							<ContextMenu name="ПолеИгнорируемыеПоляКонтекстноеМеню" id="1011"/><ExtendedTooltip name="ПолеИгнорируемыеПоляРасширеннаяПодсказка" id="58"/>
 						</InputField>
 						<Button name="КнопкаОбновитьИтогПлана" id="59">
 							<Type>UsualButton</Type>
@@ -330,7 +349,8 @@
 					<v8:content>Состояние</v8:content>
 				</v8:item>
 			</Title>
-			<ExtendedTooltip name="ПолеСостоянияРасширеннаяПодсказка" id="68"/>
+			
+			<ContextMenu name="ПолеСостоянияКонтекстноеМеню" id="1012"/><ExtendedTooltip name="ПолеСостоянияРасширеннаяПодсказка" id="68"/>
 		</InputField>
 		<Pages name="ГруппаСтраницы" id="69">
 			<Title>
@@ -360,21 +380,21 @@
 									<v8:content>Итог плана</v8:content>
 								</v8:item>
 							</Title>
-							<ExtendedTooltip name="ПолеИтогПланаРасширеннаяПодсказка" id="74"/>
+							
+							<ContextMenu name="ПолеИтогПланаКонтекстноеМеню" id="1013"/><ExtendedTooltip name="ПолеИтогПланаРасширеннаяПодсказка" id="74"/>
 						</InputField>
 						<Table name="ТаблицаЧасти" id="75">
 							<Representation>List</Representation>
+							<Autofill>false</Autofill>
+							<DataPath>Части</DataPath>
 							<Title>
 								<v8:item>
 									<v8:lang>ru</v8:lang>
 									<v8:content>Части</v8:content>
 								</v8:item>
 							</Title>
-							<AutoFill>false</AutoFill>
-							<AutoCreateColumns>false</AutoCreateColumns>
-							<DataPath>Части</DataPath>
 							<RowFilter xsi:nil="true"/>
-							<InitialListViewValue xsi:nil="true"/>
+							<ContextMenu name="ТаблицаЧастиКонтекстноеМеню" id="1001"/>
 							<AutoCommandBar name="ТаблицаЧастиКоманднаяПанель" id="76"/>
 							<ExtendedTooltip name="ТаблицаЧастиРасширеннаяПодсказка" id="77"/>
 							<SearchStringAddition name="ТаблицаЧастиСтрокаПоиска" id="78">
@@ -382,42 +402,50 @@
 									<Item>ТаблицаЧасти</Item>
 									<Type>SearchStringRepresentation</Type>
 								</AdditionSource>
-								<ExtendedTooltip name="ТаблицаЧастиСтрокаПоискаРасширеннаяПодсказка" id="79"/>
+								
+								<ContextMenu name="ТаблицаЧастиСтрокаПоискаКонтекстноеМеню" id="1051"/><ExtendedTooltip name="ТаблицаЧастиСтрокаПоискаРасширеннаяПодсказка" id="79"/>
 							</SearchStringAddition>
 							<ViewStatusAddition name="ТаблицаЧастиСостояниеПросмотра" id="80">
 								<AdditionSource>
 									<Item>ТаблицаЧасти</Item>
 									<Type>ViewStatusRepresentation</Type>
 								</AdditionSource>
-								<ExtendedTooltip name="ТаблицаЧастиСостояниеПросмотраРасширеннаяПодсказка" id="81"/>
+								
+								<ContextMenu name="ТаблицаЧастиСостояниеПросмотраКонтекстноеМеню" id="1052"/><ExtendedTooltip name="ТаблицаЧастиСостояниеПросмотраРасширеннаяПодсказка" id="81"/>
 							</ViewStatusAddition>
 							<SearchControlAddition name="ТаблицаЧастиУправлениеПоиском" id="82">
 								<AdditionSource>
 									<Item>ТаблицаЧасти</Item>
 									<Type>SearchControl</Type>
 								</AdditionSource>
-								<ExtendedTooltip name="ТаблицаЧастиУправлениеПоискомРасширеннаяПодсказка" id="83"/>
+								
+								<ContextMenu name="ТаблицаЧастиУправлениеПоискомКонтекстноеМеню" id="1053"/><ExtendedTooltip name="ТаблицаЧастиУправлениеПоискомРасширеннаяПодсказка" id="83"/>
 							</SearchControlAddition>
 							<ChildItems>
 								<InputField name="ЧастиНомер" id="84">
 									<DataPath>Части.Номер</DataPath>
-									<ExtendedTooltip name="ЧастиНомерРасширеннаяПодсказка" id="85"/>
+									
+									<ContextMenu name="ЧастиНомерКонтекстноеМеню" id="1014"/><ExtendedTooltip name="ЧастиНомерРасширеннаяПодсказка" id="85"/>
 								</InputField>
 								<InputField name="ЧастиПредставление" id="86">
 									<DataPath>Части.Представление</DataPath>
-									<ExtendedTooltip name="ЧастиПредставлениеРасширеннаяПодсказка" id="87"/>
+									
+									<ContextMenu name="ЧастиПредставлениеКонтекстноеМеню" id="1015"/><ExtendedTooltip name="ЧастиПредставлениеРасширеннаяПодсказка" id="87"/>
 								</InputField>
 								<InputField name="ЧастиДокументов" id="88">
 									<DataPath>Части.Документов</DataPath>
-									<ExtendedTooltip name="ЧастиДокументовРасширеннаяПодсказка" id="89"/>
+									
+									<ContextMenu name="ЧастиДокументовКонтекстноеМеню" id="1016"/><ExtendedTooltip name="ЧастиДокументовРасширеннаяПодсказка" id="89"/>
 								</InputField>
 								<InputField name="ЧастиСтатус" id="90">
 									<DataPath>Части.Статус</DataPath>
-									<ExtendedTooltip name="ЧастиСтатусРасширеннаяПодсказка" id="91"/>
+									
+									<ContextMenu name="ЧастиСтатусКонтекстноеМеню" id="1017"/><ExtendedTooltip name="ЧастиСтатусРасширеннаяПодсказка" id="91"/>
 								</InputField>
 								<InputField name="ЧастиОшибка" id="92">
 									<DataPath>Части.Ошибка</DataPath>
-									<ExtendedTooltip name="ЧастиОшибкаРасширеннаяПодсказка" id="93"/>
+									
+									<ContextMenu name="ЧастиОшибкаКонтекстноеМеню" id="1018"/><ExtendedTooltip name="ЧастиОшибкаРасширеннаяПодсказка" id="93"/>
 								</InputField>
 							</ChildItems>
 						</Table>
@@ -431,7 +459,8 @@
 									<v8:content>Итог</v8:content>
 								</v8:item>
 							</Title>
-							<ExtendedTooltip name="ПолеТекстИтогаРасширеннаяПодсказка" id="95"/>
+							
+							<ContextMenu name="ПолеТекстИтогаКонтекстноеМеню" id="1019"/><ExtendedTooltip name="ПолеТекстИтогаРасширеннаяПодсказка" id="95"/>
 						</InputField>
 					</ChildItems>
 				</Page>
@@ -446,17 +475,16 @@
 					<ChildItems>
 						<Table name="ТаблицаСводка" id="98">
 							<Representation>List</Representation>
+							<Autofill>false</Autofill>
+							<DataPath>Сводка</DataPath>
 							<Title>
 								<v8:item>
 									<v8:lang>ru</v8:lang>
 									<v8:content>Сводка правок</v8:content>
 								</v8:item>
 							</Title>
-							<AutoFill>false</AutoFill>
-							<AutoCreateColumns>false</AutoCreateColumns>
-							<DataPath>Сводка</DataPath>
 							<RowFilter xsi:nil="true"/>
-							<InitialListViewValue xsi:nil="true"/>
+							<ContextMenu name="ТаблицаСводкаКонтекстноеМеню" id="1001"/>
 							<AutoCommandBar name="ТаблицаСводкаКоманднаяПанель" id="99"/>
 							<ExtendedTooltip name="ТаблицаСводкаРасширеннаяПодсказка" id="100"/>
 							<SearchStringAddition name="ТаблицаСводкаСтрокаПоиска" id="101">
@@ -464,70 +492,80 @@
 									<Item>ТаблицаСводка</Item>
 									<Type>SearchStringRepresentation</Type>
 								</AdditionSource>
-								<ExtendedTooltip name="ТаблицаСводкаСтрокаПоискаРасширеннаяПодсказка" id="102"/>
+								
+								<ContextMenu name="ТаблицаСводкаСтрокаПоискаКонтекстноеМеню" id="1054"/><ExtendedTooltip name="ТаблицаСводкаСтрокаПоискаРасширеннаяПодсказка" id="102"/>
 							</SearchStringAddition>
 							<ViewStatusAddition name="ТаблицаСводкаСостояниеПросмотра" id="103">
 								<AdditionSource>
 									<Item>ТаблицаСводка</Item>
 									<Type>ViewStatusRepresentation</Type>
 								</AdditionSource>
-								<ExtendedTooltip name="ТаблицаСводкаСостояниеПросмотраРасширеннаяПодсказка" id="104"/>
+								
+								<ContextMenu name="ТаблицаСводкаСостояниеПросмотраКонтекстноеМеню" id="1055"/><ExtendedTooltip name="ТаблицаСводкаСостояниеПросмотраРасширеннаяПодсказка" id="104"/>
 							</ViewStatusAddition>
 							<SearchControlAddition name="ТаблицаСводкаУправлениеПоиском" id="105">
 								<AdditionSource>
 									<Item>ТаблицаСводка</Item>
 									<Type>SearchControl</Type>
 								</AdditionSource>
-								<ExtendedTooltip name="ТаблицаСводкаУправлениеПоискомРасширеннаяПодсказка" id="106"/>
+								
+								<ContextMenu name="ТаблицаСводкаУправлениеПоискомКонтекстноеМеню" id="1056"/><ExtendedTooltip name="ТаблицаСводкаУправлениеПоискомРасширеннаяПодсказка" id="106"/>
 							</SearchControlAddition>
 							<ChildItems>
 								<InputField name="СводкаРаздел" id="107">
 									<DataPath>Сводка.Раздел</DataPath>
-									<ExtendedTooltip name="СводкаРазделРасширеннаяПодсказка" id="108"/>
+									
+									<ContextMenu name="СводкаРазделКонтекстноеМеню" id="1020"/><ExtendedTooltip name="СводкаРазделРасширеннаяПодсказка" id="108"/>
 								</InputField>
 								<InputField name="СводкаПоле" id="109">
 									<DataPath>Сводка.Поле</DataPath>
-									<ExtendedTooltip name="СводкаПолеРасширеннаяПодсказка" id="110"/>
+									
+									<ContextMenu name="СводкаПолеКонтекстноеМеню" id="1021"/><ExtendedTooltip name="СводкаПолеРасширеннаяПодсказка" id="110"/>
 								</InputField>
 								<InputField name="СводкаБыло" id="111">
 									<DataPath>Сводка.Было</DataPath>
-									<ExtendedTooltip name="СводкаБылоРасширеннаяПодсказка" id="112"/>
+									
+									<ContextMenu name="СводкаБылоКонтекстноеМеню" id="1022"/><ExtendedTooltip name="СводкаБылоРасширеннаяПодсказка" id="112"/>
 								</InputField>
 								<InputField name="СводкаСтало" id="113">
 									<DataPath>Сводка.Стало</DataPath>
-									<ExtendedTooltip name="СводкаСталоРасширеннаяПодсказка" id="114"/>
+									
+									<ContextMenu name="СводкаСталоКонтекстноеМеню" id="1023"/><ExtendedTooltip name="СводкаСталоРасширеннаяПодсказка" id="114"/>
 								</InputField>
 								<InputField name="СводкаБухгалтеры" id="115">
 									<DataPath>Сводка.Бухгалтеры</DataPath>
-									<ExtendedTooltip name="СводкаБухгалтерыРасширеннаяПодсказка" id="116"/>
+									
+									<ContextMenu name="СводкаБухгалтерыКонтекстноеМеню" id="1024"/><ExtendedTooltip name="СводкаБухгалтерыРасширеннаяПодсказка" id="116"/>
 								</InputField>
 								<InputField name="СводкаПрочие" id="117">
 									<DataPath>Сводка.Прочие</DataPath>
-									<ExtendedTooltip name="СводкаПрочиеРасширеннаяПодсказка" id="118"/>
+									
+									<ContextMenu name="СводкаПрочиеКонтекстноеМеню" id="1025"/><ExtendedTooltip name="СводкаПрочиеРасширеннаяПодсказка" id="118"/>
 								</InputField>
 								<InputField name="СводкаЗагрузка" id="119">
 									<DataPath>Сводка.Загрузка</DataPath>
-									<ExtendedTooltip name="СводкаЗагрузкаРасширеннаяПодсказка" id="120"/>
+									
+									<ContextMenu name="СводкаЗагрузкаКонтекстноеМеню" id="1026"/><ExtendedTooltip name="СводкаЗагрузкаРасширеннаяПодсказка" id="120"/>
 								</InputField>
 								<InputField name="СводкаВсего" id="121">
 									<DataPath>Сводка.Всего</DataPath>
-									<ExtendedTooltip name="СводкаВсегоРасширеннаяПодсказка" id="122"/>
+									
+									<ContextMenu name="СводкаВсегоКонтекстноеМеню" id="1027"/><ExtendedTooltip name="СводкаВсегоРасширеннаяПодсказка" id="122"/>
 								</InputField>
 							</ChildItems>
 						</Table>
 						<Table name="ТаблицаЗаменГрупп" id="123">
 							<Representation>List</Representation>
+							<Autofill>false</Autofill>
+							<DataPath>ЗаменыГрупп</DataPath>
 							<Title>
 								<v8:item>
 									<v8:lang>ru</v8:lang>
 									<v8:content>Замены ссылок по группам</v8:content>
 								</v8:item>
 							</Title>
-							<AutoFill>false</AutoFill>
-							<AutoCreateColumns>false</AutoCreateColumns>
-							<DataPath>ЗаменыГрупп</DataPath>
 							<RowFilter xsi:nil="true"/>
-							<InitialListViewValue xsi:nil="true"/>
+							<ContextMenu name="ТаблицаЗаменГруппКонтекстноеМеню" id="1001"/>
 							<AutoCommandBar name="ТаблицаЗаменГруппКоманднаяПанель" id="124"/>
 							<ExtendedTooltip name="ТаблицаЗаменГруппРасширеннаяПодсказка" id="125"/>
 							<SearchStringAddition name="ТаблицаЗаменГруппСтрокаПоиска" id="126">
@@ -535,38 +573,45 @@
 									<Item>ТаблицаЗаменГрупп</Item>
 									<Type>SearchStringRepresentation</Type>
 								</AdditionSource>
-								<ExtendedTooltip name="ТаблицаЗаменГруппСтрокаПоискаРасширеннаяПодсказка" id="127"/>
+								
+								<ContextMenu name="ТаблицаЗаменГруппСтрокаПоискаКонтекстноеМеню" id="1057"/><ExtendedTooltip name="ТаблицаЗаменГруппСтрокаПоискаРасширеннаяПодсказка" id="127"/>
 							</SearchStringAddition>
 							<ViewStatusAddition name="ТаблицаЗаменГруппСостояниеПросмотра" id="128">
 								<AdditionSource>
 									<Item>ТаблицаЗаменГрупп</Item>
 									<Type>ViewStatusRepresentation</Type>
 								</AdditionSource>
-								<ExtendedTooltip name="ТаблицаЗаменГруппСостояниеПросмотраРасширеннаяПодсказка" id="129"/>
+								
+								<ContextMenu name="ТаблицаЗаменГруппСостояниеПросмотраКонтекстноеМеню" id="1058"/><ExtendedTooltip name="ТаблицаЗаменГруппСостояниеПросмотраРасширеннаяПодсказка" id="129"/>
 							</ViewStatusAddition>
 							<SearchControlAddition name="ТаблицаЗаменГруппУправлениеПоиском" id="130">
 								<AdditionSource>
 									<Item>ТаблицаЗаменГрупп</Item>
 									<Type>SearchControl</Type>
 								</AdditionSource>
-								<ExtendedTooltip name="ТаблицаЗаменГруппУправлениеПоискомРасширеннаяПодсказка" id="131"/>
+								
+								<ContextMenu name="ТаблицаЗаменГруппУправлениеПоискомКонтекстноеМеню" id="1059"/><ExtendedTooltip name="ТаблицаЗаменГруппУправлениеПоискомРасширеннаяПодсказка" id="131"/>
 							</SearchControlAddition>
 							<ChildItems>
 								<InputField name="ЗаменыГруппПоле" id="132">
 									<DataPath>ЗаменыГрупп.Поле</DataPath>
-									<ExtendedTooltip name="ЗаменыГруппПолеРасширеннаяПодсказка" id="133"/>
+									
+									<ContextMenu name="ЗаменыГруппПолеКонтекстноеМеню" id="1028"/><ExtendedTooltip name="ЗаменыГруппПолеРасширеннаяПодсказка" id="133"/>
 								</InputField>
 								<InputField name="ЗаменыГруппБыло" id="134">
 									<DataPath>ЗаменыГрупп.Было</DataPath>
-									<ExtendedTooltip name="ЗаменыГруппБылоРасширеннаяПодсказка" id="135"/>
+									
+									<ContextMenu name="ЗаменыГруппБылоКонтекстноеМеню" id="1029"/><ExtendedTooltip name="ЗаменыГруппБылоРасширеннаяПодсказка" id="135"/>
 								</InputField>
 								<InputField name="ЗаменыГруппСтало" id="136">
 									<DataPath>ЗаменыГрупп.Стало</DataPath>
-									<ExtendedTooltip name="ЗаменыГруппСталоРасширеннаяПодсказка" id="137"/>
+									
+									<ContextMenu name="ЗаменыГруппСталоКонтекстноеМеню" id="1030"/><ExtendedTooltip name="ЗаменыГруппСталоРасширеннаяПодсказка" id="137"/>
 								</InputField>
 								<InputField name="ЗаменыГруппЧисло" id="138">
 									<DataPath>ЗаменыГрупп.Число</DataPath>
-									<ExtendedTooltip name="ЗаменыГруппЧислоРасширеннаяПодсказка" id="139"/>
+									
+									<ContextMenu name="ЗаменыГруппЧислоКонтекстноеМеню" id="1031"/><ExtendedTooltip name="ЗаменыГруппЧислоРасширеннаяПодсказка" id="139"/>
 								</InputField>
 							</ChildItems>
 						</Table>
@@ -583,17 +628,16 @@
 					<ChildItems>
 						<Table name="ТаблицаПравкиИтоговые" id="142">
 							<Representation>List</Representation>
+							<Autofill>false</Autofill>
+							<DataPath>ПравкиИтоговые</DataPath>
 							<Title>
 								<v8:item>
 									<v8:lang>ru</v8:lang>
 									<v8:content>Итоговые правки (первые 5000)</v8:content>
 								</v8:item>
 							</Title>
-							<AutoFill>false</AutoFill>
-							<AutoCreateColumns>false</AutoCreateColumns>
-							<DataPath>ПравкиИтоговые</DataPath>
 							<RowFilter xsi:nil="true"/>
-							<InitialListViewValue xsi:nil="true"/>
+							<ContextMenu name="ТаблицаПравкиИтоговыеКонтекстноеМеню" id="1001"/>
 							<AutoCommandBar name="ТаблицаПравкиИтоговыеКоманднаяПанель" id="143"/>
 							<ExtendedTooltip name="ТаблицаПравкиИтоговыеРасширеннаяПодсказка" id="144"/>
 							<SearchStringAddition name="ТаблицаПравкиИтовыеСтрокаПоиска" id="145">
@@ -601,58 +645,70 @@
 									<Item>ТаблицаПравкиИтоговые</Item>
 									<Type>SearchStringRepresentation</Type>
 								</AdditionSource>
-								<ExtendedTooltip name="ТаблицаПравкиИтовыеСтрокаПоискаРасширеннаяПодсказка" id="146"/>
+								
+								<ContextMenu name="ТаблицаПравкиИтовыеСтрокаПоискаКонтекстноеМеню" id="1060"/><ExtendedTooltip name="ТаблицаПравкиИтовыеСтрокаПоискаРасширеннаяПодсказка" id="146"/>
 							</SearchStringAddition>
 							<ViewStatusAddition name="ТаблицаПравкиИтоговыеСостояниеПросмотра" id="147">
 								<AdditionSource>
 									<Item>ТаблицаПравкиИтоговые</Item>
 									<Type>ViewStatusRepresentation</Type>
 								</AdditionSource>
-								<ExtendedTooltip name="ТаблицаПравкиИтоговыеСостояниеПросмотраРасширеннаяПодсказка" id="148"/>
+								
+								<ContextMenu name="ТаблицаПравкиИтоговыеСостояниеПросмотраКонтекстноеМеню" id="1061"/><ExtendedTooltip name="ТаблицаПравкиИтоговыеСостояниеПросмотраРасширеннаяПодсказка" id="148"/>
 							</ViewStatusAddition>
 							<SearchControlAddition name="ТаблицаПравкиИтоговыеУправлениеПоиском" id="149">
 								<AdditionSource>
 									<Item>ТаблицаПравкиИтоговые</Item>
 									<Type>SearchControl</Type>
 								</AdditionSource>
-								<ExtendedTooltip name="ТаблицаПравкиИтоговыеУправлениеПоискомРасширеннаяПодсказка" id="150"/>
+								
+								<ContextMenu name="ТаблицаПравкиИтоговыеУправлениеПоискомКонтекстноеМеню" id="1062"/><ExtendedTooltip name="ТаблицаПравкиИтоговыеУправлениеПоискомРасширеннаяПодсказка" id="150"/>
 							</SearchControlAddition>
 							<ChildItems>
 								<InputField name="ПравкиИтовыеРаздел" id="151">
 									<DataPath>ПравкиИтоговые.Раздел</DataPath>
-									<ExtendedTooltip name="ПравкиИтовыеРазделРасширеннаяПодсказка" id="152"/>
+									
+									<ContextMenu name="ПравкиИтовыеРазделКонтекстноеМеню" id="1032"/><ExtendedTooltip name="ПравкиИтовыеРазделРасширеннаяПодсказка" id="152"/>
 								</InputField>
 								<InputField name="ПравкиИтовыеПоле" id="153">
 									<DataPath>ПравкиИтоговые.Поле</DataPath>
-									<ExtendedTooltip name="ПравкиИтовыеПолеРасширеннаяПодсказка" id="154"/>
+									
+									<ContextMenu name="ПравкиИтовыеПолеКонтекстноеМеню" id="1033"/><ExtendedTooltip name="ПравкиИтовыеПолеРасширеннаяПодсказка" id="154"/>
 								</InputField>
 								<InputField name="ПравкиИтовыеКлючСтроки" id="155">
 									<DataPath>ПравкиИтоговые.КлючСтроки</DataPath>
-									<ExtendedTooltip name="ПравкиИтовыеКлючСтрокиРасширеннаяПодсказка" id="156"/>
+									
+									<ContextMenu name="ПравкиИтовыеКлючСтрокиКонтекстноеМеню" id="1034"/><ExtendedTooltip name="ПравкиИтовыеКлючСтрокиРасширеннаяПодсказка" id="156"/>
 								</InputField>
 								<InputField name="ПравкиИтовыеБыло" id="157">
 									<DataPath>ПравкиИтоговые.Было</DataPath>
-									<ExtendedTooltip name="ПравкиИтовыеБылоРасширеннаяПодсказка" id="158"/>
+									
+									<ContextMenu name="ПравкиИтовыеБылоКонтекстноеМеню" id="1035"/><ExtendedTooltip name="ПравкиИтовыеБылоРасширеннаяПодсказка" id="158"/>
 								</InputField>
 								<InputField name="ПравкиИтовыеСтало" id="159">
 									<DataPath>ПравкиИтоговые.Стало</DataPath>
-									<ExtendedTooltip name="ПравкиИтовыеСталоРасширеннаяПодсказка" id="160"/>
+									
+									<ContextMenu name="ПравкиИтовыеСталоКонтекстноеМеню" id="1036"/><ExtendedTooltip name="ПравкиИтовыеСталоРасширеннаяПодсказка" id="160"/>
 								</InputField>
 								<InputField name="ПравкиИтовыеДатаПравки" id="161">
 									<DataPath>ПравкиИтоговые.ДатаПравки</DataPath>
-									<ExtendedTooltip name="ПравкиИтовыеДатаПравкиРасширеннаяПодсказка" id="162"/>
+									
+									<ContextMenu name="ПравкиИтовыеДатаПравкиКонтекстноеМеню" id="1037"/><ExtendedTooltip name="ПравкиИтовыеДатаПравкиРасширеннаяПодсказка" id="162"/>
 								</InputField>
 								<InputField name="ПравкиИтовыеАвтор" id="163">
 									<DataPath>ПравкиИтоговые.Автор</DataPath>
-									<ExtendedTooltip name="ПравкиИтовыеАвторРасширеннаяПодсказка" id="164"/>
+									
+									<ContextMenu name="ПравкиИтовыеАвторКонтекстноеМеню" id="1038"/><ExtendedTooltip name="ПравкиИтовыеАвторРасширеннаяПодсказка" id="164"/>
 								</InputField>
 								<InputField name="ПравкиИтовыеКатегория" id="165">
 									<DataPath>ПравкиИтоговые.Категория</DataPath>
-									<ExtendedTooltip name="ПравкиИтовыеКатегорияРасширеннаяПодсказка" id="166"/>
+									
+									<ContextMenu name="ПравкиИтовыеКатегорияКонтекстноеМеню" id="1039"/><ExtendedTooltip name="ПравкиИтовыеКатегорияРасширеннаяПодсказка" id="166"/>
 								</InputField>
 								<CheckBoxField name="ПравкиИтовыеПриблизительно" id="167">
 									<DataPath>ПравкиИтоговые.Приблизительно</DataPath>
-									<ExtendedTooltip name="ПравкиИтовыеПриблизительноРасширеннаяПодсказка" id="168"/>
+									
+									<ContextMenu name="ПравкиИтовыеПриблизительноКонтекстноеМеню" id="1040"/><ExtendedTooltip name="ПравкиИтовыеПриблизительноРасширеннаяПодсказка" id="168"/>
 								</CheckBoxField>
 							</ChildItems>
 						</Table>
@@ -674,17 +730,16 @@
 						</Button>
 						<Table name="ТаблицаСамопроверка" id="173">
 							<Representation>List</Representation>
+							<Autofill>false</Autofill>
+							<DataPath>СамопроверкаТаблица</DataPath>
 							<Title>
 								<v8:item>
 									<v8:lang>ru</v8:lang>
 									<v8:content>Самопроверка</v8:content>
 								</v8:item>
 							</Title>
-							<AutoFill>false</AutoFill>
-							<AutoCreateColumns>false</AutoCreateColumns>
-							<DataPath>СамопроверкаТаблица</DataPath>
 							<RowFilter xsi:nil="true"/>
-							<InitialListViewValue xsi:nil="true"/>
+							<ContextMenu name="ТаблицаСамопроверкаКонтекстноеМеню" id="1001"/>
 							<AutoCommandBar name="ТаблицаСамопроверкаКоманднаяПанель" id="174"/>
 							<ExtendedTooltip name="ТаблицаСамопроверкаРасширеннаяПодсказка" id="175"/>
 							<SearchStringAddition name="ТаблицаСамопроверкаСтрокаПоиска" id="176">
@@ -692,38 +747,45 @@
 									<Item>ТаблицаСамопроверка</Item>
 									<Type>SearchStringRepresentation</Type>
 								</AdditionSource>
-								<ExtendedTooltip name="ТаблицаСамопроверкаСтрокаПоискаРасширеннаяПодсказка" id="177"/>
+								
+								<ContextMenu name="ТаблицаСамопроверкаСтрокаПоискаКонтекстноеМеню" id="1063"/><ExtendedTooltip name="ТаблицаСамопроверкаСтрокаПоискаРасширеннаяПодсказка" id="177"/>
 							</SearchStringAddition>
 							<ViewStatusAddition name="ТаблицаСамопроверкаСостояниеПросмотра" id="178">
 								<AdditionSource>
 									<Item>ТаблицаСамопроверка</Item>
 									<Type>ViewStatusRepresentation</Type>
 								</AdditionSource>
-								<ExtendedTooltip name="ТаблицаСамопроверкаСостояниеПросмотраРасширеннаяПодсказка" id="179"/>
+								
+								<ContextMenu name="ТаблицаСамопроверкаСостояниеПросмотраКонтекстноеМеню" id="1064"/><ExtendedTooltip name="ТаблицаСамопроверкаСостояниеПросмотраРасширеннаяПодсказка" id="179"/>
 							</ViewStatusAddition>
 							<SearchControlAddition name="ТаблицаСамопроверкаУправлениеПоиском" id="180">
 								<AdditionSource>
 									<Item>ТаблицаСамопроверка</Item>
 									<Type>SearchControl</Type>
 								</AdditionSource>
-								<ExtendedTooltip name="ТаблицаСамопроверкаУправлениеПоискомРасширеннаяПодсказка" id="181"/>
+								
+								<ContextMenu name="ТаблицаСамопроверкаУправлениеПоискомКонтекстноеМеню" id="1065"/><ExtendedTooltip name="ТаблицаСамопроверкаУправлениеПоискомРасширеннаяПодсказка" id="181"/>
 							</SearchControlAddition>
 							<ChildItems>
 								<InputField name="СамопроверкаСлучай" id="182">
 									<DataPath>СамопроверкаТаблица.Случай</DataPath>
-									<ExtendedTooltip name="СамопроверкаСлучайРасширеннаяПодсказка" id="183"/>
+									
+									<ContextMenu name="СамопроверкаСлучайКонтекстноеМеню" id="1041"/><ExtendedTooltip name="СамопроверкаСлучайРасширеннаяПодсказка" id="183"/>
 								</InputField>
 								<InputField name="СамопроверкаОжидалось" id="184">
 									<DataPath>СамопроверкаТаблица.Ожидалось</DataPath>
-									<ExtendedTooltip name="СамопроверкаОжидалосьРасширеннаяПодсказка" id="185"/>
+									
+									<ContextMenu name="СамопроверкаОжидалосьКонтекстноеМеню" id="1042"/><ExtendedTooltip name="СамопроверкаОжидалосьРасширеннаяПодсказка" id="185"/>
 								</InputField>
 								<InputField name="СамопроверкаПолучено" id="186">
 									<DataPath>СамопроверкаТаблица.Получено</DataPath>
-									<ExtendedTooltip name="СамопроверкаПолученоРасширеннаяПодсказка" id="187"/>
+									
+									<ContextMenu name="СамопроверкаПолученоКонтекстноеМеню" id="1043"/><ExtendedTooltip name="СамопроверкаПолученоРасширеннаяПодсказка" id="187"/>
 								</InputField>
 								<CheckBoxField name="СамопроверкаОк" id="188">
 									<DataPath>СамопроверкаТаблица.Ок</DataPath>
-									<ExtendedTooltip name="СамопроверкаОкРасширеннаяПодсказка" id="189"/>
+									
+									<ContextMenu name="СамопроверкаОкКонтекстноеМеню" id="1044"/><ExtendedTooltip name="СамопроверкаОкРасширеннаяПодсказка" id="189"/>
 								</CheckBoxField>
 							</ChildItems>
 						</Table>
@@ -755,6 +817,12 @@
 		</UsualGroup>
 	</ChildItems>
 	<Attributes>
+		<Attribute name="Объект" id="26">
+			<Type>
+				<v8:Type>cfg:ExternalDataProcessorObject.ar_АнализПравокДокументов</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
 		<Attribute name="Период" id="1">
 			<Title>
 				<v8:item>
