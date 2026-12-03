@@ -14,6 +14,7 @@
 	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
+		<Event name="AfterWriteAtServer">ПослеЗаписиНаСервере</Event>
 		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
 	</Events>
 	<ChildItems>
@@ -29,6 +30,16 @@
 					<v8:content>Description</v8:content>
 				</v8:item>
 			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Если оставить пустым, наименование заполнится автоматически: «агент — событие»</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>en</v8:lang>
+					<v8:content>If left empty, the description is generated automatically: "agent — event"</v8:content>
+				</v8:item>
+			</ToolTip>
 			<ContextMenu name="ПолеНаименованиеКонтекстноеМеню" id="2"/>
 			<ExtendedTooltip name="ПолеНаименованиеРасширеннаяПодсказка" id="3"/>
 		</InputField>
