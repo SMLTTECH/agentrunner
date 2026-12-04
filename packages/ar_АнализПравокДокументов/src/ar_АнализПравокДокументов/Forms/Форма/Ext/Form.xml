@@ -96,11 +96,9 @@
 										</v8:item>
 									</Title>
 									<RowFilter xsi:nil="true"/>
-									<ContextMenu name="ТаблицаОрганизацийКонтекстноеМеню" id="1001"/>
+									<ContextMenu name="ТаблицаОрганизацийКонтекстноеМеню" id="2001"/>
 									<AutoCommandBar name="ТаблицаОрганизацийКоманднаяПанель" id="14">
 										<Autofill>false</Autofill>
-									<Events>										<Event name="ChoiceProcessing">ТаблицаОрганизацийОбработкаВыбора</Event>
-									</Events>
 										<ChildItems>
 											<Button name="ТаблицаОрганизацийПодобрать" id="15">
 												<Type>CommandBarButton</Type>
@@ -139,6 +137,9 @@
 										
 										<ContextMenu name="ТаблицаОрганизацийУправлениеПоискомКонтекстноеМеню" id="1047"/><ExtendedTooltip name="ТаблицаОрганизацийУправлениеПоискомРасширеннаяПодсказка" id="25"/>
 									</SearchControlAddition>
+									<Events>
+										<Event name="ChoiceProcessing">ТаблицаОрганизацийОбработкаВыбора</Event>
+									</Events>
 									<ChildItems>
 										<InputField name="ОрганизацииОрганизация" id="26">
 											<DataPath>Организации.Организация</DataPath>
@@ -200,11 +201,9 @@
 										</v8:item>
 									</Title>
 									<RowFilter xsi:nil="true"/>
-									<ContextMenu name="ТаблицаПользователейКонтекстноеМеню" id="1001"/>
+									<ContextMenu name="ТаблицаПользователейКонтекстноеМеню" id="2002"/>
 									<AutoCommandBar name="ТаблицаПользователейКоманднаяПанель" id="35">
 										<Autofill>false</Autofill>
-									<Events>										<Event name="ChoiceProcessing">ТаблицаПользователейОбработкаВыбора</Event>
-									</Events>
 										<ChildItems>
 											<Button name="ТаблицаПользователейПодобрать" id="36">
 												<Type>CommandBarButton</Type>
@@ -243,6 +242,9 @@
 										
 										<ContextMenu name="ТаблицаПользователейУправлениеПоискомКонтекстноеМеню" id="1050"/><ExtendedTooltip name="ТаблицаПользователейУправлениеПоискомРасширеннаяПодсказка" id="46"/>
 									</SearchControlAddition>
+									<Events>
+										<Event name="ChoiceProcessing">ТаблицаПользователейОбработкаВыбора</Event>
+									</Events>
 									<ChildItems>
 										<InputField name="ПользователиИсключенияПользователь" id="47">
 											<DataPath>ПользователиИсключения.Пользователь</DataPath>
@@ -394,7 +396,7 @@
 								</v8:item>
 							</Title>
 							<RowFilter xsi:nil="true"/>
-							<ContextMenu name="ТаблицаЧастиКонтекстноеМеню" id="1001"/>
+							<ContextMenu name="ТаблицаЧастиКонтекстноеМеню" id="2003"/>
 							<AutoCommandBar name="ТаблицаЧастиКоманднаяПанель" id="76"/>
 							<ExtendedTooltip name="ТаблицаЧастиРасширеннаяПодсказка" id="77"/>
 							<SearchStringAddition name="ТаблицаЧастиСтрокаПоиска" id="78">
@@ -484,7 +486,7 @@
 								</v8:item>
 							</Title>
 							<RowFilter xsi:nil="true"/>
-							<ContextMenu name="ТаблицаСводкаКонтекстноеМеню" id="1001"/>
+							<ContextMenu name="ТаблицаСводкаКонтекстноеМеню" id="2004"/>
 							<AutoCommandBar name="ТаблицаСводкаКоманднаяПанель" id="99"/>
 							<ExtendedTooltip name="ТаблицаСводкаРасширеннаяПодсказка" id="100"/>
 							<SearchStringAddition name="ТаблицаСводкаСтрокаПоиска" id="101">
@@ -565,7 +567,7 @@
 								</v8:item>
 							</Title>
 							<RowFilter xsi:nil="true"/>
-							<ContextMenu name="ТаблицаЗаменГруппКонтекстноеМеню" id="1001"/>
+							<ContextMenu name="ТаблицаЗаменГруппКонтекстноеМеню" id="2005"/>
 							<AutoCommandBar name="ТаблицаЗаменГруппКоманднаяПанель" id="124"/>
 							<ExtendedTooltip name="ТаблицаЗаменГруппРасширеннаяПодсказка" id="125"/>
 							<SearchStringAddition name="ТаблицаЗаменГруппСтрокаПоиска" id="126">
@@ -637,7 +639,7 @@
 								</v8:item>
 							</Title>
 							<RowFilter xsi:nil="true"/>
-							<ContextMenu name="ТаблицаПравкиИтоговыеКонтекстноеМеню" id="1001"/>
+							<ContextMenu name="ТаблицаПравкиИтоговыеКонтекстноеМеню" id="2006"/>
 							<AutoCommandBar name="ТаблицаПравкиИтоговыеКоманднаяПанель" id="143"/>
 							<ExtendedTooltip name="ТаблицаПравкиИтоговыеРасширеннаяПодсказка" id="144"/>
 							<SearchStringAddition name="ТаблицаПравкиИтовыеСтрокаПоиска" id="145">
@@ -739,7 +741,7 @@
 								</v8:item>
 							</Title>
 							<RowFilter xsi:nil="true"/>
-							<ContextMenu name="ТаблицаСамопроверкаКонтекстноеМеню" id="1001"/>
+							<ContextMenu name="ТаблицаСамопроверкаКонтекстноеМеню" id="2007"/>
 							<AutoCommandBar name="ТаблицаСамопроверкаКоманднаяПанель" id="174"/>
 							<ExtendedTooltip name="ТаблицаСамопроверкаРасширеннаяПодсказка" id="175"/>
 							<SearchStringAddition name="ТаблицаСамопроверкаСтрокаПоиска" id="176">
