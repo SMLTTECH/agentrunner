@@ -23,6 +23,8 @@
 			<DefaultForm/>
 			<AuxiliaryForm/>
 		</Properties>
-		<ChildObjects/>
+		<ChildObjects>
+			<Template>ОтчетОПроделаннойРаботе</Template>
+		</ChildObjects>
 	</ExternalDataProcessor>
 </MetaDataObject>
