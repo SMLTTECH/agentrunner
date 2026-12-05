@@ -448,10 +448,10 @@
 
 	Оповещение = Новый ОписаниеОповещения("ПоказатьСлужебныйЛогЗавершение", ЭтотОбъект);
 	ПоказатьВопрос(Оповещение,
-		НСтр("ru='Будет выгружен служебный лог AgentRunner целиком - все запуски, сессии, действия и вызовы всех
-			|пользователей, не только этого диалога. Продолжить?';
-			|en='The whole AgentRunner service log will be exported - all runs, sessions, actions and calls of all
-			|users, not only this dialog. Continue?'"),
+		НСтр("ru='Будет выгружен служебный лог AgentRunner целиком -
+			|все запуски, сессии, действия и вызовы всех пользователей, не только этого диалога. Продолжить?';
+			|en='The whole AgentRunner service log will be exported - all runs, sessions, actions and
+			|calls of all users, not only this dialog. Continue?'"),
 		РежимДиалогаВопрос.ДаНет);
 
 КонецПроцедуры
