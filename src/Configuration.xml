@@ -198,7 +198,6 @@
 			<ScheduledJob>ar_КомпакцияAudit</ScheduledJob>
 			<ScheduledJob>ar_ОбновлениеПамятиAuto</ScheduledJob>
 			<ScheduledJob>ar_ОпросПодписокАгентов</ScheduledJob>
-			<ScheduledJob>ar_ПроверкаВерсии</ScheduledJob>
 			<ScheduledJob>ar_ОчисткаСлужебногоЛога</ScheduledJob>
 			<DefinedType>ar_ПрикладнойОбъект</DefinedType>
 			<DefinedType>ar_ПрикладнойОбъектОбъект</DefinedType>
