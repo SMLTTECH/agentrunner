@@ -55,10 +55,13 @@
 						</v8:item>
 					</Title>
 					<DropListButton>true</DropListButton>
+					<ListChoiceMode>true</ListChoiceMode>
+					<TextEdit>false</TextEdit>
 					<ContextMenu name="ФильтрКатегорияЭлементКонтекстноеМеню" id="7"/>
 					<ExtendedTooltip name="ФильтрКатегорияЭлементРасширеннаяПодсказка" id="8"/>
 					<Events>
 						<Event name="OnChange">ФильтрКатегорияПриИзменении</Event>
+						<Event name="ChoiceProcessing">ФильтрКатегорияОбработкаВыбора</Event>
 					</Events>
 				</InputField>
 				<CheckBoxField name="ФильтрТолькоЯдроЭлемент" id="9">
