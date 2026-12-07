@@ -961,8 +961,6 @@
 		<Metadata name="ScheduledJob.ar_ОчисткаЗависших.Schedule" id="b2c4a6e0-7f3d-4d8a-9e1c-3a5f8c2b1d4e.0" configVersion="dc94e4342b198f27008b32178ef8a7b7be3f35cc"/>
 		<Metadata name="ScheduledJob.ar_ПланировщикАгентов" id="ed0b47d4-b6f4-4cf2-b371-036700678409" configVersion="f3ebc9ed058e7e2179d0a5d5ee9ba1946a1fd59c"/>
 		<Metadata name="ScheduledJob.ar_ПланировщикАгентов.Schedule" id="ed0b47d4-b6f4-4cf2-b371-036700678409.0" configVersion="dc94e4342b198f27008b32178ef8a7b7be3f35cc"/>
-		<Metadata name="ScheduledJob.ar_ПроверкаВерсии" id="2aa37170-b7d9-4983-af29-33014dc91bed" configVersion="8b5bde561104259b31c7414e15c27c1f263fd733"/>
-		<Metadata name="ScheduledJob.ar_ПроверкаВерсии.Schedule" id="2aa37170-b7d9-4983-af29-33014dc91bed.0" configVersion="1c6dab3732d009121211dfcbb108442439d6e19a"/>
 		<Metadata name="ScheduledJob.ar_РотацияСессий" id="d6044a83-5219-434e-a3f0-f2f0301d15ef" configVersion="5f726a9c3789cd31403c51ba26380109fbefd5ba"/>
 		<Metadata name="ScheduledJob.ar_РотацияСессий.Schedule" id="d6044a83-5219-434e-a3f0-f2f0301d15ef.0" configVersion="d65accc90be33491400cd9ee69d72d7e3b2592fc"/>
 		<Metadata name="SessionParameter.ТекущийПользователь" id="a540451e-6076-47d5-ae60-114b847027aa" configVersion="42641c303a8b1f7862d857477cd76e0322e7dc00"/>
