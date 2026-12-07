@@ -1512,9 +1512,6 @@
 			"ar_ОпросПодписокАгентов",
 			НСтр("ru='AgentRunner Опрос подписок агентов'; en='AgentRunner Agent Subscription Poll'")));
 		ОписанияРЗ.Добавить(ОписаниеРЗ(
-			"ar_ПроверкаВерсии",
-			НСтр("ru='AgentRunner Проверка версии'; en='AgentRunner Version Check'")));
-		ОписанияРЗ.Добавить(ОписаниеРЗ(
 			"ar_ОчисткаСлужебногоЛога",
 			НСтр("ru='AgentRunner Очистка служебного лога'; en='AgentRunner Service Log Cleanup'")));
 
