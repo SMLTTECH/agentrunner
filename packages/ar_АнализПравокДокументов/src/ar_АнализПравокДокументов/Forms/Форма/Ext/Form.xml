@@ -210,6 +210,11 @@
 												<CommandName>Form.Command.ПодобратьПользователей</CommandName>
 												<ExtendedTooltip name="ТаблицаПользователейПодобратьРасширеннаяПодсказка" id="37"/>
 											</Button>
+											<Button name="ТаблицаПользователейДобавитьОбмен" id="2008">
+												<Type>CommandBarButton</Type>
+												<CommandName>Form.Command.ДобавитьПользователейОбмена</CommandName>
+												<ExtendedTooltip name="ТаблицаПользователейДобавитьОбменРасширеннаяПодсказка" id="2009"/>
+											</Button>
 											<Button name="ТаблицаПользователейУдалить" id="38">
 												<Type>CommandBarButton</Type>
 												<CommandName>Form.Command.УдалитьПользователя</CommandName>
@@ -1909,6 +1914,21 @@
 				</v8:item>
 			</Title>
 			<Action>ОбновитьИтогПлана</Action>
+		</Command>
+		<Command name="ДобавитьПользователейОбмена" id="12">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить «Обмен»</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить в исключения всех пользователей, в наименовании которых есть слово «Обмен»</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ДобавитьПользователейОбмена</Action>
 		</Command>
 	</Commands>
 </Form>
