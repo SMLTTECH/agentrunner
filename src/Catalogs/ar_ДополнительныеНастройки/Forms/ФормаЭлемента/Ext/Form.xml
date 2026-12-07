@@ -42,6 +42,21 @@
 					<ContextMenu name="НаименованиеКонтекстноеМеню" id="7"/>
 					<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="8"/>
 				</InputField>
+				<InputField name="Родитель" id="73">
+					<DataPath>Объект.Родитель</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>en</v8:lang>
+							<v8:content>Folder</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="РодительКонтекстноеМеню" id="74"/>
+					<ExtendedTooltip name="РодительРасширеннаяПодсказка" id="75"/>
+				</InputField>
 				<RadioButtonField name="ВидНастройки" id="15">
 					<DataPath>ВидНастройки</DataPath>
 					<Title>
