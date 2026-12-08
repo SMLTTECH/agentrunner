@@ -257,6 +257,9 @@
 			<CommonModule>ОМ_ar_Уведомления</CommonModule>
 			<CommonModule>ОМ_ar_ОчисткаДанных</CommonModule>
 			<CommonModule>ОМ_ar_ОбновлениеРасширения</CommonModule>
+			<CommonModule>ОМ_ar_ПроверкаОбновлений</CommonModule>
+			<CommonModule>ОМ_ar_Настройки</CommonModule>
+			<CommonModule>ОМ_ar_ДиагностикаОчистка</CommonModule>
 			<DataProcessor>ЮТHTTPServiceRequest</DataProcessor>
 			<DataProcessor>ЮТHTTPОтвет</DataProcessor>
 			<DataProcessor>ЮТHTTPСервисЗапрос</DataProcessor>
