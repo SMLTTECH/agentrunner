@@ -367,6 +367,12 @@
 								</v8:item>
 							</Title>
 							
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Каталог на сервере для результатов прогонов (каталог прогона ar_edit_analysis, ~1,1 x размер JSON). Пусто - временный каталог сервера. В кластере из нескольких серверов - общий сетевой каталог, доступный службе 1С</v8:content>
+								</v8:item>
+							</ToolTip>
 							<ContextMenu name="ПолеКаталогРезультатовКонтекстноеМеню" id="2110"/><ExtendedTooltip name="ПолеКаталогРезультатовРасширеннаяПодсказка" id="2111"/>
 						</InputField>
 						<InputField name="ПолеДнейХраненияПрогонов" id="2112">
@@ -378,6 +384,8 @@
 								</v8:item>
 							</Title>
 							
+							<MinValue xsi:type="xs:decimal">0</MinValue>
+							<MaxValue xsi:type="xs:decimal">30</MaxValue>
 							<ContextMenu name="ПолеДнейХраненияПрогоновКонтекстноеМеню" id="2113"/><ExtendedTooltip name="ПолеДнейХраненияПрогоновРасширеннаяПодсказка" id="2114"/>
 						</InputField>
 						<Button name="КнопкаОбновитьИтогПлана" id="59">
