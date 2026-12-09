@@ -75,30 +75,48 @@
 
 // Обновляет текст надписи под полем Base URL в зависимости от типа провайдера.
 //
-// Главное, что должен понять пользователь: путь достраивается автоматически
-// только для типовых эндпоинтов. Если сервер отдаёт chat completions по
-// нестандартному пути (напр. /api/chat/completions вместо /v1/chat/completions),
-// адрес надо указать целиком - иначе запрос уйдёт не туда и вернётся 404/405.
-// Правила достраивания - в ar_LLMLocalCompatible.ПостроитьURL.
+// Подсказка описывает фактические правила адреса (635): тест соединения идёт
+// по тому же адресу, что чат; http разрешён только для сервера модели на этой
+// же машине (SEC/HTTP-01). Правила достраивания пути - в ПостроитьURL модулей
+// ar_LLMLocalCompatible и ar_LLMOpenAI.
+//
+// Параметры:
+//  Форма - ФормаКлиентскогоПриложения - форма элемента (Элементы.ПодсказкаБазовыйURL).
+//  Тип   - EnumRef.ar_ТипПровайдера - тип провайдера карточки.
 //
 &НаКлиентеНаСервереБезКонтекста
 Процедура УстановитьПодсказкуBaseURL(Форма, Знач Тип)
 
 	Если Тип = ПредопределенноеЗначение("Перечисление.ar_ТипПровайдера.Локальный") Тогда
-		Текст = НСтр("ru = 'Стандартный путь достраивается сам - достаточно домена с портом:
-			|http://192.168.1.50:1234 (запрос уйдёт на /v1/chat/completions).
-			|Нестандартный путь указывайте полностью: http://192.168.1.50:1234/api/chat/completions';
-			|en = 'The standard path is appended automatically - host and port are enough:
-			|http://192.168.1.50:1234 (the request goes to /v1/chat/completions).
-			|Specify a non-standard path in full: http://192.168.1.50:1234/api/chat/completions'");
+		Текст = НСтр("ru = 'Достаточно адреса сервера: https://llm.example.ru - запрос уйдёт на /v1/chat/completions;
+			|адрес, оканчивающийся на /v1, дополняется /chat/completions.
+			|Нестандартный путь укажите полностью (https://llm.example.ru/api/chat/completions) - он используется как есть.
+			|http - только для сервера модели на этой же машине: http://localhost:1234.
+			|Тест соединения идёт по тому же адресу.';
+			|en = 'The server address is enough: https://llm.example.ru - the request goes to /v1/chat/completions;
+			|an address ending with /v1 gets /chat/completions appended.
+			|Specify a non-standard path in full (https://llm.example.ru/api/chat/completions) - it is used as is.
+			|http is allowed only for a model server on this same machine: http://localhost:1234.
+			|The connection test uses the same address.'");
 	ИначеЕсли Тип = ПредопределенноеЗначение("Перечисление.ar_ТипПровайдера.AgentRunnerCloud") Тогда
 		Текст = НСтр("ru = 'Адрес шлюза AgentRunner Cloud - менять не нужно.';
 			|en = 'AgentRunner Cloud gateway address - no need to change it.'");
+	ИначеЕсли Тип = ПредопределенноеЗначение("Перечисление.ar_ТипПровайдера.YandexGPT")
+		Или Тип = ПредопределенноеЗначение("Перечисление.ar_ТипПровайдера.GigaChat") Тогда
+		// ПостроитьURL этих провайдеров всегда дописывает свой путь - указывать
+		// полный путь бессмысленно (это и было ошибкой прежней подсказки).
+		Текст = НСтр("ru = 'Адрес сервиса подставлен по типу провайдера; путь запроса достраивается
+			|автоматически - менять нужно только при работе через свой прокси или шлюз
+			|(адрес шлюза без пути).';
+			|en = 'The service address is set by provider type; the request path is appended
+			|automatically - change it only when working through your own proxy or gateway
+			|(gateway address without path).'");
 	Иначе
-		Текст = НСтр("ru = 'Адрес эндпоинта провайдера. Меняйте только при работе через
-			|собственный прокси или шлюз - тогда указывайте полный путь.';
-			|en = 'Provider endpoint address. Change it only when working through your own
-			|proxy or gateway - in that case specify the full path.'");
+		// OpenAI и прочие: адрес, оканчивающийся на completions, используется как есть.
+		Текст = НСтр("ru = 'Адрес эндпоинта провайдера; полный путь до эндпоинта (.../v1/chat/completions)
+			|используется как есть. Меняйте только при работе через собственный прокси или шлюз.';
+			|en = 'Provider endpoint address; the full endpoint path (.../v1/chat/completions)
+			|is used as is. Change it only when working through your own proxy or gateway.'");
 	КонецЕсли;
 
 	Форма.Элементы.ПодсказкаБазовыйURL.Заголовок = Текст;

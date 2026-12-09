@@ -1638,33 +1638,37 @@
 
 // Подсказка к полю "BaseURL" (шаг 3).
 //
-// Главное, что должен понять пользователь: путь достраивается автоматически
-// только для типовых эндпоинтов. Если сервер отдаёт chat completions по
-// нестандартному пути (напр. /api/chat/completions вместо /v1/chat/completions),
-// адрес надо указать целиком - иначе запрос уйдёт не туда и вернётся 404/405.
-// Правила достраивания - в ar_LLMLocalCompatible.ПостроитьURL.
+// Подсказка описывает фактические правила адреса (635) - тот же смысл, что
+// в карточке провайдера (УстановитьПодсказкуBaseURL): тест соединения идёт по
+// тому же адресу, что чат; http разрешён только для сервера модели на этой же
+// машине (SEC/HTTP-01). Правила достраивания пути - в ПостроитьURL модулей
+// ar_LLMLocalCompatible и ar_LLMOpenAI.
 &НаСервере
 Функция ПодсказкаBaseURL()
 
 	Если ТипНовогоПровайдера = Перечисления.ar_ТипПровайдера.Локальный Тогда
-		Текст = НСтр("ru='Если сервер отвечает по стандартному пути - достаточно домена с портом:
-			|http://192.168.1.50:1234 (запрос уйдёт на /v1/chat/completions).
-			|Если путь нестандартный - укажите его полностью, например
-			|http://192.168.1.50:1234/api/chat/completions';
-			|en='If the server uses the standard path, the host and port are enough:
-			|http://192.168.1.50:1234 (the request goes to /v1/chat/completions).
-			|For a non-standard path, specify it in full, e.g.
-			|http://192.168.1.50:1234/api/chat/completions'");
+		Текст = НСтр("ru='Достаточно адреса сервера: https://llm.example.ru - запрос уйдёт на /v1/chat/completions;
+			|адрес, оканчивающийся на /v1, дополняется /chat/completions.
+			|Нестандартный путь укажите полностью (https://llm.example.ru/api/chat/completions) - он используется как есть.
+			|http - только для сервера модели на этой же машине: http://localhost:1234.
+			|Тест соединения идёт по тому же адресу.';
+			|en='The server address is enough: https://llm.example.ru - the request goes to /v1/chat/completions;
+			|an address ending with /v1 gets /chat/completions appended.
+			|Specify a non-standard path in full (https://llm.example.ru/api/chat/completions) - it is used as is.
+			|http is allowed only for a model server on this same machine: http://localhost:1234.
+			|The connection test uses the same address.'");
 	ИначеЕсли ТипНовогоПровайдера = Перечисления.ar_ТипПровайдера.AgentRunnerCloud Тогда
 		Текст = НСтр("ru='Адрес шлюза подставлен автоматически - менять не нужно.';
 			|en='The gateway address is filled in automatically - no need to change it.'");
 	Иначе
-		Текст = НСтр("ru='Адрес подставлен по типу провайдера. Менять нужно только
-			|при работе через собственный прокси или шлюз - тогда указывайте
-			|полный путь до эндпоинта.';
-			|en='The address is filled in by provider type. Change it only when
-			|working through your own proxy or gateway - in that case specify
-			|the full endpoint path.'");
+		// В мастере предлагаются только YandexGPT и GigaChat: их ПостроитьURL
+		// всегда дописывает свой путь, полный путь указывать не нужно.
+		Текст = НСтр("ru='Адрес сервиса подставлен по типу провайдера; путь запроса достраивается
+			|автоматически - менять нужно только при работе через свой прокси или шлюз
+			|(адрес шлюза без пути).';
+			|en='The service address is set by provider type; the request path is appended
+			|automatically - change it only when working through your own proxy or gateway
+			|(gateway address without path).'");
 	КонецЕсли;
 
 	// Переносы строк в НСтр несут смысл (примеры адресов отделены от текста),
