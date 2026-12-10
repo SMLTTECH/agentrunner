@@ -811,8 +811,10 @@
 		ПоказатьОповещениеПользователя(НСтр("ru = 'Захват снят'; en = 'Capture released'"));
 	Иначе
 		ПоказатьОповещениеПользователя(НСтр(
-			"ru = 'Снять захват не удалось: запуск ещё стартует (менее 5 минут) или захват уже снят. Повторите позже; причина - в служебном логе (capture_release_refused)';
-			|en = 'Failed to release capture: the run is still starting (under 5 minutes) or the capture is already released. Try again later; see the service log (capture_release_refused)'"));
+			"ru = 'Снять захват не удалось: запуск ещё стартует (менее 5 минут) или захват уже снят.
+			|Повторите позже; причина - в служебном логе (capture_release_refused)';
+			|en = 'Failed to release capture: the run is still starting (under 5 minutes)
+			|or the capture is already released. Try again later; see the service log (capture_release_refused)'"));
 	КонецЕсли;
 
 	ОбновитьВсё();
