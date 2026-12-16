@@ -1170,7 +1170,7 @@
 		|фактически выполненных действий (инструмент + признак, был ли получен
 		|результат) и ответ агента на предыдущем проходе, если продолжений было
 		|несколько. Классифицируй исход СТРОГО одним JSON-объектом без пояснений
-		|снаружи JSON: {""class"": ""выполнено""} - цель полностью достигнута
+		|снаружи JSON и без обрамления блоком кода ```: {""class"": ""выполнено""} - цель полностью достигнута
 		|фактическими действиями или ответом, В ТОМ ЧИСЛЕ обоснованный
 		|отрицательный результат: агент выполнил поиск или проверку, действия
 		|дали результат, а ответ сообщает, что искомого нет или задачу выполнить
@@ -1188,7 +1188,7 @@
 		|list of actions it actually performed (tool name + whether a result was
 		|produced), and the agent''s answer from the previous pass, if there were
 		|continuations. Classify the outcome as STRICTLY one JSON object with no
-		|text outside the JSON: {""class"": ""выполнено""} - the goal was fully
+		|text outside the JSON and no ``` code fence: {""class"": ""выполнено""} - the goal was fully
 		|achieved by actual actions or the answer, INCLUDING a justified negative
 		|result: the agent performed the search or check, the actions produced a
 		|result, and the answer reports that nothing was found or the task cannot
@@ -1314,7 +1314,7 @@
 	КонтентОтвета = ?(ТипЗнч(КонтентОтвета) = Тип("Строка"), КонтентОтвета, "");
 	Результат.ОтветТекст = КонтентОтвета;
 
-	Разобрано = ar_JSON.ИзJSON(КонтентОтвета);
+	Разобрано = ar_JSON.РазобратьОтветМодели(КонтентОтвета, Истина);
 	Если Разобрано = Неопределено Тогда
 		Возврат Результат;
 	КонецЕсли;
