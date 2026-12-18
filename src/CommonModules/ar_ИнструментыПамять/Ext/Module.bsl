@@ -1454,8 +1454,10 @@
 	// неудачное исполнение, новых состояний нет.
 	Если ЭтоЗащищённыйКлючНастройки(Ключ) Тогда
 		Итог.Сообщения.Добавить(
-			НСтр("ru = 'Настройка ядра ПромптНадзора не меняется через set_setting - только в справочнике дополнительных настроек.';
-				|en = 'The core setting ПромптНадзора is not changed via set_setting - only in the additional settings catalog.'"));
+			НСтр("ru = 'Настройка ядра ПромптНадзора не меняется через set_setting
+				|- только в справочнике дополнительных настроек.';
+				|en = 'The core setting ПромптНадзора is not changed via set_setting
+				|- only in the additional settings catalog.'"));
 		ar_СлужебныйЛог.Записать("ar_ИнструментыПамять.ИсполнитьУстановкуНастройки",
 			"set_setting_write_failed",
 			"ApprovalId=" + ApprovalId + "; key=" + Ключ + ": setting_protected", "Ошибка");
