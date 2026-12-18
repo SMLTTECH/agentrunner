@@ -314,6 +314,34 @@
 			|is cleared. Empty, disabled or 0 - 30 days. A change applies from the next job run.'"),
 		30));
 
+	// agentrunner-655: общий (внеагентский) промпт надзора. Без значения по
+	// умолчанию - создаётся выключенной: встроенный текст значением по умолчанию
+	// не кладём, иначе настройка стала бы «общей» с копией текста и после
+	// следующего обновления встроенного промпта молча действовала бы старая
+	// копия. Читает ar_Надзор.ОбщийПромптНадзора; ключ закрыт для агента
+	// (ar_ИнструментыПамять: set_setting/get_settings отвечают setting_protected).
+	ТиповыеНастройки.Добавить(Новый Структура("Ключ, Наименование, Описание",
+		"ПромптНадзора",
+		НСтр("ru = 'Промпт надзора'; en = 'Supervisor prompt'"),
+		НСтр("ru = 'Системный промпт надзора для всех агентов. Пусто или выключено - встроенный текст.
+			|Агент с заполненным промптом надзора в карточке использует свой. Тип значения - Строка,
+			|до 10 000 символов. Встроенный текст - кнопка «Заполнить встроенным» в карточке агента
+			|(вкладка «Инструкция») или «Показать промпт» у решения надзора в просмотре запуска.
+			|Ответ модели должен остаться JSON {""class"": ...} с классами строго: «выполнено»;
+			|«нечего_делать» с «reason»; «не_выполнено» с «missing». Другой класс или не JSON -
+			|запуск будет продолжен. После обновления расширения, менявшего встроенный текст,
+			|пересоберите свой текст. Изменение действует со следующей проверки надзора.
+			|Агенты эту настройку не видят и не меняют.';
+			|en = 'System supervisor prompt for all agents. Empty or disabled - the built-in text.
+			|An agent with a supervisor prompt filled in its card uses its own. Value type - String,
+			|up to 10,000 characters. Built-in text - the «Fill with built-in» button in the agent
+			|card (the «Instruction» tab) or «Show prompt» at the supervisor decision in the run viewer.
+			|The model answer must remain JSON {""class"": ...} with classes exactly: «выполнено»;
+			|«нечего_делать» with «reason»; «не_выполнено» with «missing». Any other class or non-JSON -
+			|the run will continue. After an extension update that changed the built-in text,
+			|rebuild your text. A change applies from the next supervisor check.
+			|Agents do not see and cannot change this setting.'")));
+
 	Возврат ТиповыеНастройки;
 
 КонецФункции
