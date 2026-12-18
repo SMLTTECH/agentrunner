@@ -303,6 +303,7 @@
 			<InformationRegister>ar_ПредметыАгентов</InformationRegister>
 			<InformationRegister>ar_ОчередьРаспознавания</InformationRegister>
 			<InformationRegister>ar_ОчередьСобытийПодписок</InformationRegister>
+			<InformationRegister>ar_ВызовыИнструментов</InformationRegister>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
