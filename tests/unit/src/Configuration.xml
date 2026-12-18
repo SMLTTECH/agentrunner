@@ -260,6 +260,8 @@
 			<CommonModule>ОМ_ar_ПроверкаОбновлений</CommonModule>
 			<CommonModule>ОМ_ar_Настройки</CommonModule>
 			<CommonModule>ОМ_ar_ДиагностикаОчистка</CommonModule>
+			<CommonModule>ОМ_ar_ИнструментыВсе</CommonModule>
+			<CommonModule>ТестИнструментовОбщий</CommonModule>
 			<DataProcessor>ЮТHTTPServiceRequest</DataProcessor>
 			<DataProcessor>ЮТHTTPОтвет</DataProcessor>
 			<DataProcessor>ЮТHTTPСервисЗапрос</DataProcessor>
