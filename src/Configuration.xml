@@ -55,7 +55,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Role.ar_РольЧитатель</xr:Item>
 			</DefaultRoles>
 			<Vendor>Samolet</Vendor>
-			<Version>0.2.0.074</Version>
+			<Version>0.2.0.075</Version>
 			<DefaultLanguage>Language.Русский</DefaultLanguage>
 			<BriefInformation>
 				<v8:item>
@@ -303,6 +303,7 @@
 			<InformationRegister>ar_ПредметыАгентов</InformationRegister>
 			<InformationRegister>ar_ОчередьРаспознавания</InformationRegister>
 			<InformationRegister>ar_ОчередьСобытийПодписок</InformationRegister>
+			<InformationRegister>ar_ВызовыИнструментов</InformationRegister>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
