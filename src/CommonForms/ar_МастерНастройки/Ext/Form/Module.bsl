@@ -101,7 +101,8 @@
 	ПоказатьОповещениеПользователя(
 		НСтр("ru = 'Мастер настройки уже пройден'; en = 'Setup wizard already completed'"),
 		,
-		НСтр("ru = 'Открыты «Настройки AgentRunner». Параметры меняются там.'; en = 'AgentRunner settings are open. Change parameters there.'"));
+		НСтр("ru = 'Открыты «Настройки AgentRunner». Параметры меняются там.';
+			|en = 'AgentRunner settings are open. Change parameters there.'"));
 	ОткрытьФорму("ОбщаяФорма.ar_Настройки");
 
 КонецПроцедуры
