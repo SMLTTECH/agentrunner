@@ -622,8 +622,8 @@
 	Конфигурация = ar_ПрофильКонфигурации.ОпределитьКонфигурацию();
 
 	ТекстПредупрежденияНеизвестногоТипа = НСтр(
-		"ru='Тип конфигурации не распознан - универсальный слой tools работает,
-		|предметные тулы могут быть недоступны.';
+		"ru='Тип конфигурации не распознан - универсальный слой инструментов работает,
+		|предметные инструменты могут быть недоступны.';
 		|en='Configuration type not recognized - the universal tools layer works,
 		|domain-specific tools may be unavailable.'");
 
@@ -835,11 +835,11 @@
 	// Таблица «Агент / Доступно инструментов / Правил» под свёрнутым
 	// «Подробнее» (agentrunner-680, п.13); блок не удаляется, комментарий
 	// «ВРЕМЕННО» над функцией остаётся.
-	СтрокиТаблицы = "";
+	СтрокиТаблицы = Новый Массив;
 	Для Каждого СтрокаДиагностики Из СтрокиТаблицыДанных Цикл
-		СтрокиТаблицы = СтрокиТаблицы + "<tr><td>" + ar_ЭкранироватьHTML(СтрокаДиагностики.Агент) + "</td>"
+		СтрокиТаблицы.Добавить("<tr><td>" + ar_ЭкранироватьHTML(СтрокаДиагностики.Агент) + "</td>"
 			+ "<td>" + Формат(СтрокаДиагностики.Доступных, "ЧГ=0") + "</td>"
-			+ "<td>" + Формат(СтрокаДиагностики.Правил, "ЧГ=0") + "</td></tr>";
+			+ "<td>" + Формат(СтрокаДиагностики.Правил, "ЧГ=0") + "</td></tr>");
 	КонецЦикла;
 
 	Возврат
@@ -854,7 +854,7 @@
 		+ "<tr><th>" + ar_ЭкранироватьHTML(НСтр("ru='Агент'; en='Agent'")) + "</th>"
 		+ "<th>" + ar_ЭкранироватьHTML(НСтр("ru='Доступно инструментов'; en='Tools available'")) + "</th>"
 		+ "<th>" + ar_ЭкранироватьHTML(НСтр("ru='Правил'; en='Rules'")) + "</th></tr>"
-		+ СтрокиТаблицы
+		+ СтрСоединить(СтрокиТаблицы)
 		+ "</table>"
 		+ "</details>"
 		+ "</div>";
@@ -869,7 +869,7 @@
 	КонецЕсли;
 
 	ТекстСводки = СтрШаблон(
-		НСтр("ru='Отключено %1 tool(s) в режиме «Код» при удалении механизма (SEC-TOOL-02).
+		НСтр("ru='Отключено %1 инструмент(ов) в режиме «Код» при удалении механизма (SEC-TOOL-02).
 			|Переоформите нужные как пакет инструментов - см. .docs/Tutorial-свой-tool.md.';
 			|en='%1 tool(s) in ""Code"" mode were disabled when the mechanism was removed (SEC-TOOL-02).
 			|Re-implement the needed ones as a tool package - see .docs/Tutorial-свой-tool.md.'"),
@@ -878,7 +878,7 @@
 	Возврат
 		"<div class=""ar-card"">"
 		+ "<div class=""ar-card-head"">"
-		+ "<h2>" + ar_ЭкранироватьHTML(НСтр("ru='Tools в режиме «Код» отключены'; en='""Code"" mode tools disabled'")) + "</h2>"
+		+ "<h2>" + ar_ЭкранироватьHTML(НСтр("ru='Инструменты в режиме «Код» отключены'; en='""Code"" mode tools disabled'")) + "</h2>"
 		+ ССылкаДействие("code-tools-log-open", "", НСтр("ru='Открыть лог'; en='Open log'"), "ar-btn ar-btn-small")
 		+ "</div>"
 		+ "<div class=""ar-banner"">"
@@ -1274,6 +1274,11 @@
 		+ "a.ar-toggle-off{background:#d0d7de;color:#57606a;}"
 		+ ".ar-reg-grid{display:flex;flex-wrap:wrap;gap:8px;}"
 		+ "a.ar-btn-reg{background:#f0f4fb;}"
+		+ "details.ar-details{margin:6px 0;} details.ar-details summary{cursor:pointer;"
+		+ "color:#3a5ba0;font-weight:600;padding:4px 0;}"
+		+ ".ar-diag-table{border-collapse:collapse;width:100%;font-size:12px;margin-top:6px;}"
+		+ ".ar-diag-table th,.ar-diag-table td{border:1px solid #e1e6eb;padding:4px 8px;text-align:left;}"
+		+ ".ar-diag-table th{background:#f0f4fb;color:#3a4a5b;}"
 		+ "</style></head><body><div class=""ar-wrap"">"
 		+ Содержимое
 		+ "</div></body></html>";
@@ -1336,7 +1341,7 @@
 		ar_Константы.ТаймаутLLM()));
 	НастройкиLLM.Добавить(НастройкаЧисло("ar_МаксРазмерОтветаHTTP",
 		НСтр("ru='Макс. размер HTTP-ответа (байт)'; en='Max HTTP response size (bytes)'"),
-		НСтр("ru='Верхний предел размера ответа LLM/tools; защита от переполнения памяти.';
+		НСтр("ru='Верхний предел размера ответа LLM и инструментов; защита от переполнения памяти.';
 			|en='Upper limit on LLM/tool response size; guards against memory overflow.'"),
 		ar_Константы.МаксРазмерОтветаHTTP()));
 	НастройкиLLM.Добавить(НастройкаЧисло("ar_МаксРазмерРезультатаПакета",
@@ -1345,7 +1350,7 @@
 			|en='A larger package tool response is truncated before it reaches the model.'"),
 		ar_Константы.МаксРазмерРезультатаПакета()));
 	НастройкиLLM.Добавить(НастройкаМногострочная("ar_LLM_AllowList_URL",
-		НСтр("ru='Allowlist хостов LLM'; en='LLM host allowlist'"),
+		НСтр("ru='Разрешённые хосты LLM'; en='LLM host allowlist'"),
 		НСтр("ru='Разрешённые хосты LLM, по одному в строке. Пусто — стандартный список.';
 			|en='Allowed LLM hosts, one per line. Empty — default list.'"),
 		Константы.ar_LLM_AllowList_URL.Получить()));
@@ -1374,7 +1379,7 @@
 			|en='Overall cap on active runs across all agents.'"),
 		ar_Константы.МаксСуммарныхЗапусков()));
 	НастройкиЛимиты.Добавить(НастройкаЧисло("ar_ПорогПрогрессивнойВыдачи",
-		НСтр("ru='Порог прогрессивной выдачи tools'; en='Progressive tool disclosure threshold'"),
+		НСтр("ru='Порог прогрессивной выдачи инструментов'; en='Progressive tool disclosure threshold'"),
 		НСтр("ru='Если инструментов, доступных агенту, больше этого числа - в контекст модели кладутся только помеченные «Всегда в контексте», остальное агент дозывает через find_tools/describe_tool. Меньше или равно порогу - весь набор как раньше.';
 			|en='If an agent has more tools available than this number, only those flagged ""always in context"" are sent to the model; the rest are fetched on demand via find_tools/describe_tool. At or below the threshold the full set is sent as before.'"),
 		ar_Константы.ПорогПрогрессивнойВыдачи()));
@@ -1391,16 +1396,16 @@
 		НСтр("ru='Сколько живёт запись в очереди подтверждений.'; en='How long an approval queue entry lives.'"),
 		ar_Константы.ApprovalExpirationЧасов()));
 	НастройкиАудит.Добавить(НастройкаЧисло("ar_HeartbeatПорогСек",
-		НСтр("ru='Порог heartbeat (сек)'; en='Heartbeat threshold (sec)'"),
+		НСтр("ru='Порог пульса (сек)'; en='Heartbeat threshold (sec)'"),
 		НСтр("ru='Через сколько молчания запуск считается зависшим. Не влияет на запуски, ждущие подтверждения оператора - для них отдельный порог ниже.'; en='Silence after which a run is deemed stalled. Does not affect runs awaiting operator approval - see the separate threshold below.'"),
 		ar_Константы.HeartbeatПорогСек()));
 	НастройкиАудит.Добавить(НастройкаЧисло("ar_ПорогОжиданияApprovalСек",
 		НСтр("ru='Ожидание подтверждения (сек)'; en='Approval wait (sec)'"),
-		НСтр("ru='Сколько запуск может ждать решения оператора, прежде чем будет прерван как брошенный. Отдельно от порога heartbeat: здесь ждём человека, а не фоновое задание. По умолчанию сутки.'; en='How long a run may await an operator decision before being interrupted as abandoned. Separate from the heartbeat threshold: here we wait for a human, not a background job. Defaults to one day.'"),
+		НСтр("ru='Сколько запуск может ждать решения оператора, прежде чем будет прерван как брошенный. Отдельно от порога пульса: здесь ждём человека, а не фоновое задание. По умолчанию сутки.'; en='How long a run may await an operator decision before being interrupted as abandoned. Separate from the heartbeat threshold: here we wait for a human, not a background job. Defaults to one day.'"),
 		ar_Константы.ПорогОжиданияApprovalСек()));
 	НастройкиАудит.Добавить(НастройкаЧисло("ar_ПорогПредупрежденияПланировщикаСек",
 		НСтр("ru='Порог предупреждения планировщика (сек)'; en='Scheduler warning threshold (sec)'"),
-		НСтр("ru='Через сколько простоя РЗ диагностика показывает предупреждение.'; en='Idle time after which diagnostics warn.'"),
+		НСтр("ru='Через сколько простоя регламентного задания диагностика показывает предупреждение.'; en='Idle time after which diagnostics warn.'"),
 		ar_Константы.ПорогПредупрежденияПланировщика()));
 	НастройкиАудит.Добавить(НастройкаЧисло("ar_КомпакцияAuditДней",
 		НСтр("ru='Компакция аудита (дней)'; en='Audit compaction (days)'"),
@@ -1436,7 +1441,7 @@
 	НастройкиБезопасность = Новый Массив;
 	НастройкиБезопасность.Добавить(НастройкаБулево("ar_ComplianceРежим",
 		НСтр("ru='Режим соответствия требованиям'; en='Compliance mode'"),
-		НСтр("ru='Маскирует ПДн и секреты в данных для LLM: значения полей в наблюдениях tool (в т.ч. по правилам маскирования ПДн) и паттерны значений (СНИЛС, паспорт, ИНН, email) во всех отправляемых сообщениях. Выключено — данные уходят в LLM без маскирования.';
+		НСтр("ru='Маскирует ПДн и секреты в данных для LLM: значения полей в наблюдениях инструментов (в т.ч. по правилам маскирования ПДн) и паттерны значений (СНИЛС, паспорт, ИНН, email) во всех отправляемых сообщениях. Выключено — данные уходят в LLM без маскирования.';
 			|en='Masks PII and secrets in data sent to the LLM: field values in tool observations (incl. PII masking rules) and value patterns (SNILS, passport, INN, email) in all outgoing messages. When off, data is sent unmasked.'"),
 		ar_Константы.ComplianceРежим()));
 	НастройкиБезопасность.Добавить(НастройкаБулево("ar_ВключитьCriticLLM",
@@ -1448,8 +1453,8 @@
 	// --- Промпт ---
 	НастройкиПромпт = Новый Массив;
 	НастройкиПромпт.Добавить(НастройкаМногострочная("ar_ОбщийСистемныйPrompt",
-		НСтр("ru='Общий системный prompt'; en='Global system prompt'"),
-		НСтр("ru='Workspace-инструкция, подмешиваемая в каждого агента. Пусто — дефолт из макета.';
+		НСтр("ru='Общий системный промпт'; en='Global system prompt'"),
+		НСтр("ru='Инструкция рабочей области, подмешиваемая в каждого агента. Пусто — дефолт из макета.';
 			|en='Workspace instruction mixed into every agent. Empty — template default.'"),
 		Константы.ar_ОбщийСистемныйPrompt.Получить()));
 	Разделы.Добавить(Раздел(НСтр("ru='Промпт'; en='Prompt'"), НастройкиПромпт));
@@ -1552,10 +1557,10 @@
 &НаКлиентеНаСервереБезКонтекста
 Функция СпискиРеестров()
 	Список = Новый Массив;
-	Список.Добавить(Новый Структура("Ключ, Заголовок", "llm_providers", НСтр("ru='LLM-провайдеры'; en='LLM providers'")));
-	Список.Добавить(Новый Структура("Ключ, Заголовок", "tools",         НСтр("ru='Инструменты (tools)'; en='Tools'")));
-	Список.Добавить(Новый Структура("Ключ, Заголовок", "skills",        НСтр("ru='Skills'; en='Skills'")));
-	Список.Добавить(Новый Структура("Ключ, Заголовок", "hooks",         НСтр("ru='Hooks'; en='Hooks'")));
+	Список.Добавить(Новый Структура("Ключ, Заголовок", "llm_providers", НСтр("ru='LLM Провайдеры'; en='LLM providers'")));
+	Список.Добавить(Новый Структура("Ключ, Заголовок", "tools",         НСтр("ru='Инструменты агента'; en='Tools'")));
+	Список.Добавить(Новый Структура("Ключ, Заголовок", "skills",        НСтр("ru='Навыки'; en='Skills'")));
+	Список.Добавить(Новый Структура("Ключ, Заголовок", "hooks",         НСтр("ru='Обработчики событий'; en='Hook Handlers'")));
 	Список.Добавить(Новый Структура("Ключ, Заголовок", "presets",       НСтр("ru='Пресеты'; en='Presets'")));
 	Список.Добавить(Новый Структура("Ключ, Заголовок", "denied",        НСтр("ru='Запрещённые объекты'; en='Denied objects'")));
 	Список.Добавить(Новый Структура("Ключ, Заголовок", "pii",           НСтр("ru='Правила маскирования ПДн'; en='PII masking rules'")));

@@ -920,7 +920,7 @@
 
 		ПоследнийИдентификаторЗапуска = Результат.RunId;
 		Если ПробныйЗапуск Тогда
-			СтатусПоследнегоЗапуска = НСтр("ru='Dry-run запущен'; en='Dry-run started'");
+			СтатусПоследнегоЗапуска = НСтр("ru='Пробный запуск запущен'; en='Dry-run started'");
 		Иначе
 			СтатусПоследнегоЗапуска = НСтр("ru='Агент запущен'; en='Agent started'");
 		КонецЕсли;
@@ -4525,7 +4525,7 @@
 	Если N = 0 Тогда
 		Если ЕстьБарьерНамespaceДляВсех() Тогда
 			Пояснение = "<div class=""ar-note ar-note-warn"">" + ar_ЭкранироватьHTML(
-				НСтр("ru='Агент не может вызвать ни один инструмент - действует запрещающее правило по всем пространствам имён («Пространство имён» = «*», Разрешить = Нет). Такое правило-барьер заводится автоматически при обновлении расширения, чтобы не расширить права агента молча (SCALE-07). Удалите или сузьте это правило, если агенту нужны инструменты.';
+				НСтр("ru='Агент не может вызвать ни один инструмент - действует запрещающее правило по всем пространствам имён («Пространство имён» = «*», Разрешить = Нет). Такое правило-барьер заводится автоматически при обновлении расширения, чтобы не расширить права агента молча. Удалите или сузьте это правило, если агенту нужны инструменты.';
 					|en='The agent cannot call any tool - a deny rule for all namespaces is active (Namespace = «*», Allow = No). This barrier rule is added automatically during extension update so agent rights are never silently widened (SCALE-07). Remove or narrow this rule if the agent needs tools.'"))
 				+ "</div>";
 		Иначе
@@ -4536,7 +4536,7 @@
 		КонецЕсли;
 	ИначеЕсли НЕ ЕстьЯвныйСписокИлиПравила Тогда
 		Пояснение = "<div class=""ar-note"">" + ar_ЭкранироватьHTML(
-			НСтр("ru='Явный список и правила доступа пусты - агенту доступен весь реестр (текущее решение SCALE-07 для пустой настройки, а не ошибка).';
+			НСтр("ru='Явный список и правила доступа пусты - агенту доступен весь реестр (текущее решение для пустой настройки, а не ошибка).';
 				|en='The explicit list and access rules are empty - the agent gets the whole registry (SCALE-07 behaviour for an empty configuration, not an error).'"))
 			+ "</div>";
 	КонецЕсли;
@@ -5048,7 +5048,7 @@
 		+ ?(ТолькоПросмотр, "", СсылкаДействие("kv-add", "", НСтр("ru='+ Строка'; en='+ Row'"), "ar-btn ar-btn-small"))
 		+ "</div>"
 		+ "<div class=""ar-note"">" + ar_ЭкранироватьHTML(
-			НСтр("ru='Каждая пара добавляется в системный prompt отдельным блоком «[Ключ]» с текстом значения - удобно дописать или переопределить отдельное правило, не трогая основную инструкцию.';
+			НСтр("ru='Каждая пара добавляется в системный промпт отдельным блоком «[Ключ]» с текстом значения - удобно дописать или переопределить отдельное правило, не трогая основную инструкцию.';
 				|en='Each pair is appended to the system prompt as a separate «[Key]» block with the value text - handy for adding or overriding a single rule without touching the main instruction.'")) + "</div>"
 		+ "<table class=""ar-table""><thead><tr>"
 		+ "<th>" + ar_ЭкранироватьHTML(НСтр("ru='Ключ'; en='Key'")) + "</th>"
@@ -5096,7 +5096,7 @@
 			+ КнопкаПамяти
 			+ "</div>"
 			+ "<div class=""ar-note"">" + ar_ЭкранироватьHTML(
-				НСтр("ru='Долгосрочная память: факты и выводы, которые подмешиваются в промпт при каждом запуске (Memory Index). Записи создаёт сам агент или пользователь вручную; показаны последние 50.';
+				НСтр("ru='Долгосрочная память: факты и выводы, которые подмешиваются в промпт при каждом запуске (индекс памяти). Записи создаёт сам агент или пользователь вручную; показаны последние 50.';
 					|en='Long-term memory: facts and conclusions mixed into the prompt on every run (Memory Index). Records are created by the agent itself or manually; the latest 50 are shown.'")) + "</div>"
 			+ "<table class=""ar-table""><thead><tr>"
 			+ "<th>" + ar_ЭкранироватьHTML(НСтр("ru='Тип'; en='Type'")) + "</th>"
@@ -5172,7 +5172,8 @@
 	Если НЕ ПустаяСтрока(СтатусПоследнегоЗапуска) Тогда
 		СсылкаНаViewer = "";
 		Если НЕ ПустаяСтрока(ПоследнийИдентификаторЗапуска) Тогда
-			СсылкаНаViewer = "<div>RunId: <code>" + ar_ЭкранироватьHTML(ПоследнийИдентификаторЗапуска) + "</code> "
+			СсылкаНаViewer = "<div>" + ar_ЭкранироватьHTML(НСтр("ru='Идентификатор запуска:'; en='Run ID:'"))
+				+ " <code>" + ar_ЭкранироватьHTML(ПоследнийИдентификаторЗапуска) + "</code> "
 				+ СсылкаДействие("open-run", "", НСтр("ru='Открыть просмотр запуска'; en='Open run viewer'"),
 					"ar-btn ar-btn-small") + "</div>";
 		КонецЕсли;
@@ -5187,14 +5188,14 @@
 		"<div class=""ar-card"">"
 		+ "<h2>" + ar_ЭкранироватьHTML(НСтр("ru='Тестовый запуск'; en='Test run'")) + "</h2>"
 		+ "<div class=""ar-note"">" + ar_ЭкранироватьHTML(
-			НСтр("ru='Проверка агента без ожидания триггера: текст ниже уходит как сообщение пользователя. Dry-run - пробный прогон: цикл и выбор инструментов работают, но реальные изменения не применяются (запреты безопасности действуют как обычно). Ход запуска смотрите в просмотре запуска.';
+			НСтр("ru='Проверка агента без ожидания триггера: текст ниже уходит как сообщение пользователя. Пробный запуск - пробный прогон: цикл и выбор инструментов работают, но реальные изменения не применяются (запреты безопасности действуют как обычно). Ход запуска смотрите в просмотре запуска.';
 				|en='Check the agent without waiting for a trigger: the text below is sent as a user message. Dry-run is a rehearsal: the loop and tool selection work, but no real changes are applied (safety denials still apply). Watch the run in the Run Viewer.'")) + "</div>"
 		+ "<textarea id=""fld_testreq"" class=""ar-textarea ar-textarea-instr"" rows=""6"" placeholder="""
 		+ ar_ЭкранироватьHTML(НСтр("ru='Текст запроса к агенту...'; en='Request text for the agent...'")) + """>"
 		+ ar_ЭкранироватьHTML(ТестовыйЗапрос) + "</textarea>"
 		+ "<div class=""ar-toolbar"">"
 		+ СсылкаДействие("toggle", "key=dryrun",
-			?(ПробныйЗапуск, НСтр("ru='Dry-run: Вкл'; en='Dry-run: On'"), НСтр("ru='Dry-run: Выкл'; en='Dry-run: Off'")),
+			?(ПробныйЗапуск, НСтр("ru='Пробный запуск: Вкл'; en='Dry-run: On'"), НСтр("ru='Пробный запуск: Выкл'; en='Dry-run: Off'")),
 			"ar-toggle " + ?(ПробныйЗапуск, "ar-toggle-on", "ar-toggle-off"))
 		+ СсылкаДействие("test-run", "", НСтр("ru='▶ Выполнить'; en='▶ Execute'"), "ar-btn ar-btn-primary")
 		+ "</div>"
@@ -6229,7 +6230,7 @@
 		Возврат НСтр("ru='В пресете нет ни одного корректного инструмента.';
 			|en='The preset contains no valid tools.'");
 	ИначеЕсли Причина = "tool_code_import_forbidden" Тогда
-		Возврат НСтр("ru='Импорт запрещён: пресет содержит код реализации tool (code_implementation). Режим «Код» настраивается только вручную в карточке инструмента.';
+		Возврат НСтр("ru='Импорт запрещён: пресет содержит код реализации инструмента (code_implementation). Режим «Код» настраивается только вручную в карточке инструмента.';
 			|en='Import forbidden: the preset contains tool implementation code (code_implementation). ""Code"" mode can only be set manually in the tool card.'");
 	КонецЕсли;
 
