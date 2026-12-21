@@ -185,6 +185,7 @@
 			<CommonModule>ar_ОчередьРаспознаванияФон</CommonModule>
 			<CommonModule>ar_ОбработчикПодписокПовтИсп</CommonModule>
 			<CommonModule>ar_ЗапросыАгентам</CommonModule>
+			<CommonModule>ar_ПомощникПромпта</CommonModule>
 			<HTTPService>ar_AgentsAPI</HTTPService>
 			<HTTPService>ar_RunsAPI</HTTPService>
 			<HTTPService>ar_HealthAPI</HTTPService>
