@@ -286,7 +286,6 @@
 			<Enum>ar_ОснованияУчастияВДиалоге</Enum>
 			<Enum>ar_ВидыСообщенийДиалога</Enum>
 			<DataProcessor>ar_ПресетыВстроенные</DataProcessor>
-			<DataProcessor>ar_ТестТулов</DataProcessor>
 			<InformationRegister>ar_Запуски</InformationRegister>
 			<InformationRegister>ar_СобытияЗапуска</InformationRegister>
 			<InformationRegister>ar_ДействияАгента</InformationRegister>
