@@ -91,6 +91,12 @@
 				</InputField>
 				<InputField name="ПолеОбновлено" id="19">
 					<DataPath>Список.ar_Обновлено</DataPath>
+					<Format>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ДЛФ=DT; ДП=' '</v8:content>
+						</v8:item>
+					</Format>
 					<ContextMenu name="ПолеОбновленоКонтекстноеМеню" id="20"/>
 					<ExtendedTooltip name="ПолеОбновленоРасширеннаяПодсказка" id="21"/>
 				</InputField>
@@ -131,7 +137,7 @@
 			<ToolTip>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Импортировать skill из .md-файла</v8:content>
+					<v8:content>Импортировать навык из файла .md</v8:content>
 				</v8:item>
 				<v8:item>
 					<v8:lang>en</v8:lang>

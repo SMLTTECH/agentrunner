@@ -987,8 +987,8 @@
 		ОткрытьФорму("ОбщаяФорма.ar_ПросмотрЗапуска", ПараметрыФормы, ЭтотОбъект);
 	Исключение
 		// Форма Run Viewer (UI-10) может быть не установлена в базе - не падаем.
-		ПоказатьПредупреждение(, НСтр("ru='Форма Run Viewer недоступна.';
-			|en='The Run Viewer form is unavailable.'"));
+		ПоказатьПредупреждение(, НСтр("ru='Форма просмотра запуска недоступна.';
+			|en='The run viewer form is unavailable.'"));
 	КонецПопытки;
 
 КонецПроцедуры
@@ -1092,7 +1092,7 @@
 	ПрименитьВводНаСервере(ЗначенияВвода);
 
 	Если Объект.ar_ДоступныеИнструменты.Количество() = 0 Тогда
-		ПоказатьПредупреждение(, НСтр("ru='Список Tools пуст - нечего экспортировать.';
+		ПоказатьПредупреждение(, НСтр("ru='Список инструментов пуст - нечего экспортировать.';
 			|en='Tools list is empty - nothing to export.'"));
 		Возврат;
 	КонецЕсли;
@@ -3297,7 +3297,7 @@
 	ТокенЗадан = НЕ ПустаяСтрока(Объект.ar_ТокенИдентификатор);
 	Если ТокенЗадан Тогда
 		СтатусТокена = "<span class=""ar-badge-on"">" + ar_ЭкранироватьHTML(
-			НСтр("ru='Токен задан'; en='Token is set'")) + "</span> <code>"
+			НСтр("ru='Идентификатор токена:'; en='Token id:'")) + "</span> <code>"
 			+ ar_ЭкранироватьHTML(Объект.ar_ТокенИдентификатор) + "</code>";
 	Иначе
 		СтатусТокена = "<span class=""ar-badge-off"">" + ar_ЭкранироватьHTML(
@@ -3314,7 +3314,7 @@
 		"<div class=""ar-card"">"
 		+ СтрокаПоля(НСтр("ru='Наименование'; en='Name'"),
 			ПолеВвода("fld_name", Объект.Наименование, "ar-input ar-input-wide"),
-			НСтр("ru='Отображаемое имя агента: показывается в списках, журнале запусков и подставляется в системный prompt.';
+			НСтр("ru='Отображаемое имя агента: показывается в списках, журнале запусков и подставляется в системный промпт.';
 				|en='Display name of the agent: shown in lists, the run log, and injected into the system prompt.'"))
 		+ СтрокаПоля(НСтр("ru='Активен'; en='Active'"),
 			Переключатель("agent_active", Объект.ar_Активен),
@@ -3323,7 +3323,7 @@
 		+ СтрокаПоля(НСтр("ru='Режим автономии'; en='Autonomy mode'"), СелектРежимаАвтономии(),
 			ПодсказкаРежимовАвтономии())
 		+ СтрокаПоля(НСтр("ru='Роль 1С'; en='1C role'"), СелектРолей(),
-			НСтр("ru='Роль, ограничивающая права агента при выполнении tools. Пусто - роль не проверяется.';
+			НСтр("ru='Роль, ограничивающая права агента при выполнении инструментов. Пусто - роль не проверяется.';
 				|en='Role that limits the agent''s permissions when executing tools. Empty - the role is not checked.'"))
 		+ СтрокаПоля(НСтр("ru='Пользователь'; en='User'"),
 			"<span class=""ar-refval"">" + ar_ЭкранироватьHTML(ПредставлениеПользователя) + "</span>"
@@ -3348,9 +3348,10 @@
 		+ "<div class=""ar-token-row"">" + СтатусТокена + КнопкаТокена + "</div>"
 		+ "<div class=""ar-note"">" + ar_ЭкранироватьHTML(
 			НСтр("ru='Токен аутентифицирует внешние обращения к агенту через HTTP-сервисы.
-				|Его значение не отображается в интерфейсе и не хранится в открытом виде -
-				|проверить токен может только серверная проверка при обращении. При компрометации
-				|перевыпустите токен: старый перестанет действовать сразу.';
+				|Показан идентификатор токена; сам токен в интерфейсе не показывается
+				|и не хранится в открытом виде - проверить токен может только серверная
+				|проверка при обращении. При компрометации перевыпустите токен: старый
+				|перестанет действовать сразу.';
 				|en='The token authenticates external calls to the agent via HTTP services.
 				|Its value is never shown in the UI and is never stored in plain text - only
 				|the server-side check validates it on a call. If compromised, rotate the token:
@@ -3400,7 +3401,7 @@
 		+ СсылкаПомощника
 		+ "</div>"
 		+ "<div class=""ar-note"">" + ar_ЭкранироватьHTML(
-			НСтр("ru='Главный текст роли агента: кто он, что делает, каких правил придерживается. Попадает в системный prompt после общего prompt воркспейса (из Настроек). Поддерживается markdown: заголовки, списки, **жирный**, `код`.';
+			НСтр("ru='Главный текст роли агента: кто он, что делает, каких правил придерживается. Попадает в системный промпт после общего промпта воркспейса (из Настроек). Поддерживается markdown: заголовки, списки, **жирный**, `код`.';
 				|en='The core role text of the agent: who it is, what it does, what rules it follows. Goes into the system prompt after the workspace-wide prompt (from Settings). Markdown supported: headings, lists, **bold**, `code`.'")) + "</div>"
 		+ "<textarea id=""fld_instruction"" class=""ar-textarea ar-textarea-instr"" rows=""14"""
 		+ ?(ТолькоПросмотр, " readonly", "") + ">"
@@ -4105,14 +4106,14 @@
 		+ "<span class=""ar-counter"">" + ar_ЭкранироватьHTML(Счетчик) + "</span>"
 		+ "</div>"
 		+ "<div class=""ar-note"">" + ar_ЭкранироватьHTML(
-			НСтр("ru='Что агенту разрешено делать: LLM видит только включённые (Вкл) инструменты. Риск и «Approval» берутся из реестра ar_Инструменты - чем выше риск, тем строже режим автономии, а действия с «Approval: Да» всегда идут через очередь подтверждений. Фильтр слева сужает подбор из реестра.';
+			НСтр("ru='Что агенту разрешено делать: LLM видит только включённые (Вкл) инструменты. Риск и «Подтверждение» берутся из реестра ar_Инструменты - чем выше риск, тем строже режим автономии, а действия с «Подтверждение: Да» всегда идут через очередь подтверждений. Отбор сверху сужает подбор из реестра.';
 				|en='What the agent is allowed to do: the LLM only sees enabled (On) tools. Risk and «Approval» come from the ar_Инструменты registry - the higher the risk, the stricter the autonomy mode, and «Approval: Yes» actions always go through the approval queue. The filter narrows registry selection.'")) + "</div>"
 		+ "<div class=""ar-toolbar"">" + КнопкиПанели + "</div>"
 		+ "<table class=""ar-table""><thead><tr>"
 		+ "<th></th>"
-		+ "<th>" + ar_ЭкранироватьHTML(НСтр("ru='Tool'; en='Tool'")) + "</th>"
+		+ "<th>" + ar_ЭкранироватьHTML(НСтр("ru='Инструмент'; en='Tool'")) + "</th>"
 		+ "<th>" + ar_ЭкранироватьHTML(НСтр("ru='Риск'; en='Risk'")) + "</th>"
-		+ "<th>" + ar_ЭкранироватьHTML(НСтр("ru='Approval'; en='Approval'")) + "</th>"
+		+ "<th>" + ar_ЭкранироватьHTML(НСтр("ru='Подтверждение'; en='Approval'")) + "</th>"
 		+ "<th>" + ar_ЭкранироватьHTML(НСтр("ru='Описание'; en='Description'")) + "</th>"
 		+ "<th></th>"
 		+ "</tr></thead><tbody>" + Ряды + "</tbody></table>"
@@ -4151,7 +4152,7 @@
 
 	Если Всего = 0 Тогда
 		Ряды = "<tr><td colspan=""6"" class=""ar-empty"">" + ar_ЭкранироватьHTML(
-			НСтр("ru='Правил нет. Явный список вкладки «Tools» определяет доступ агента без изменений.';
+			НСтр("ru='Правил нет. Явный список вкладки «Инструменты» определяет доступ агента без изменений.';
 				|en='No rules. The explicit list on the «Tools» tab defines agent access unchanged.'")) + "</td></tr>";
 	КонецЕсли;
 
@@ -4165,11 +4166,11 @@
 	Возврат
 		"<div class=""ar-card"">"
 		+ "<div class=""ar-card-head"">"
-		+ "<h2>" + ar_ЭкранироватьHTML(НСтр("ru='Правила доступа к tools'; en='Tool access rules'")) + "</h2>"
+		+ "<h2>" + ar_ЭкранироватьHTML(НСтр("ru='Правила доступа к инструментам'; en='Tool access rules'")) + "</h2>"
 		+ КнопкаДобавления
 		+ "</div>"
 		+ "<div class=""ar-note"">" + ar_ЭкранироватьHTML(
-			НСтр("ru='Разрешающие правила объединяются (union) и расширяют набор поверх вкладки «Tools». Запрещающее правило всегда исключает tool, даже если он разрешён явным списком или другим правилом. Пустое значение правила не совпадает ни с чем. Если и явный список, и правила пусты - агенту доступен весь реестр. Строки с красной пометкой ссылаются на значение, которого нет в реестре, или не дают никакого эффекта - см. подсказку в строке.';
+			НСтр("ru='Разрешающие правила объединяются (union) и расширяют набор поверх вкладки «Инструменты». Запрещающее правило всегда исключает инструмент, даже если он разрешён явным списком или другим правилом. Пустое значение правила не совпадает ни с чем. Если и явный список, и правила пусты - агенту доступен весь реестр. Строки с красной пометкой ссылаются на значение, которого нет в реестре, или не дают никакого эффекта - см. подсказку в строке.';
 				|en='Allow rules are combined by union and extend the set on top of the «Tools» tab. A deny rule always excludes a tool, even if it is allowed by the explicit list or another rule. An empty rule value matches nothing. If both the explicit list and the rules are empty, the agent gets the whole registry. Rows marked in red reference a value missing from the registry, or have no effect - see the row hint.'")) + "</div>"
 		+ "<table class=""ar-table""><thead><tr>"
 		+ "<th></th>"
@@ -4259,7 +4260,7 @@
 				+ ar_ЭкранироватьHTML(КлючЗначение.Ключ) + "</option>";
 		КонецЦикла;
 		Опции = Опции + "<option value=""*""" + ?(ТекущееЗначение = "*", " selected", "") + ">"
-			+ ar_ЭкранироватьHTML(НСтр("ru='* (все namespace - только для запрещающих правил)'; en='* (all namespaces - deny rules only)'"))
+			+ ar_ЭкранироватьHTML(НСтр("ru='* (все пространства имён - только для запрещающих правил)'; en='* (all namespaces - deny rules only)'"))
 			+ "</option>";
 	ИначеЕсли ТипПравила = "Инструмент" Тогда
 		Для Каждого КлючЗначение Из КартаРеестраTools Цикл
@@ -4395,7 +4396,7 @@
 	ИначеЕсли ИмяТипа = "Пространство" Тогда
 		Если ИзвестныеNamespace.Получить(Значение) = Неопределено Тогда
 			Результат.Висячее = Истина;
-			Результат.Текст = НСтр("ru='Namespace не встречается ни у одного зарегистрированного пакета.';
+			Результат.Текст = НСтр("ru='Пространство имён не встречается ни у одного зарегистрированного пакета.';
 				|en='Namespace is not used by any registered package.'");
 		КонецЕсли;
 	ИначеЕсли ИмяТипа = "Инструмент" Тогда
@@ -4524,12 +4525,12 @@
 	Если N = 0 Тогда
 		Если ЕстьБарьерНамespaceДляВсех() Тогда
 			Пояснение = "<div class=""ar-note ar-note-warn"">" + ar_ЭкранироватьHTML(
-				НСтр("ru='Агент не может вызвать ни один инструмент - действует запрещающее правило по всем namespace (Namespace = «*», Разрешить = Нет). Такое правило-барьер заводится автоматически при обновлении расширения, чтобы не расширить права агента молча (SCALE-07). Удалите или сузьте это правило, если агенту нужны инструменты.';
+				НСтр("ru='Агент не может вызвать ни один инструмент - действует запрещающее правило по всем пространствам имён («Пространство имён» = «*», Разрешить = Нет). Такое правило-барьер заводится автоматически при обновлении расширения, чтобы не расширить права агента молча (SCALE-07). Удалите или сузьте это правило, если агенту нужны инструменты.';
 					|en='The agent cannot call any tool - a deny rule for all namespaces is active (Namespace = «*», Allow = No). This barrier rule is added automatically during extension update so agent rights are never silently widened (SCALE-07). Remove or narrow this rule if the agent needs tools.'"))
 				+ "</div>";
 		Иначе
 			Пояснение = "<div class=""ar-note ar-note-warn"">" + ar_ЭкранироватьHTML(
-				НСтр("ru='Набор пуст. Проверьте правила и явный список вкладки «Tools».';
+				НСтр("ru='Набор пуст. Проверьте правила и явный список вкладки «Инструменты».';
 					|en='The set is empty. Check the rules and the explicit list on the «Tools» tab.'"))
 				+ "</div>";
 		КонецЕсли;
@@ -4589,7 +4590,7 @@
 				|en='Data strictly from ar_ИнструментыПравилаДоступа.ЭффективныйНаборTools - exactly what the runtime will actually see and allow the agent.'")) + "</div>"
 		+ Пояснение
 		+ "<table class=""ar-table""><thead><tr>"
-		+ "<th>" + ar_ЭкранироватьHTML(НСтр("ru='Tool'; en='Tool'")) + "</th>"
+		+ "<th>" + ar_ЭкранироватьHTML(НСтр("ru='Инструмент'; en='Tool'")) + "</th>"
 		+ "<th>" + ar_ЭкранироватьHTML(НСтр("ru='Категория'; en='Category'")) + "</th>"
 		+ "<th>" + ar_ЭкранироватьHTML(НСтр("ru='Риск'; en='Risk'")) + "</th>"
 		+ "<th>" + ar_ЭкранироватьHTML(НСтр("ru='Всегда в контексте'; en='Always in context'")) + "</th>"
@@ -5034,7 +5035,7 @@
 				|en='Limit of LLM reasoning iterations per run - guards against infinite loops. The run stops when exhausted.'"))
 		+ СтрокаПоля(НСтр("ru='Макс. действий'; en='Max actions'"),
 			ПолеВвода("fld_maxactions", Формат(Объект.ar_МаксДействий, "ЧГ=0; ЧДЦ=0"), "ar-input"),
-			НСтр("ru='Предел вызовов инструментов (tools) за один запуск.';
+			НСтр("ru='Предел вызовов инструментов за один запуск.';
 				|en='Limit of tool calls per run.'"))
 		+ СтрокаПоля(НСтр("ru='Макс. сумма действия'; en='Max action amount'"),
 			ПолеВвода("fld_maxsum", Формат(Объект.ar_МаксСуммаДействия, "ЧГ=0; ЧДЦ=0"), "ar-input"),
@@ -5095,7 +5096,7 @@
 			+ КнопкаПамяти
 			+ "</div>"
 			+ "<div class=""ar-note"">" + ar_ЭкранироватьHTML(
-				НСтр("ru='Долгосрочная память: факты и выводы, которые подмешиваются в prompt при каждом запуске (Memory Index). Записи создаёт сам агент или пользователь вручную; показаны последние 50.';
+				НСтр("ru='Долгосрочная память: факты и выводы, которые подмешиваются в промпт при каждом запуске (Memory Index). Записи создаёт сам агент или пользователь вручную; показаны последние 50.';
 					|en='Long-term memory: facts and conclusions mixed into the prompt on every run (Memory Index). Records are created by the agent itself or manually; the latest 50 are shown.'")) + "</div>"
 			+ "<table class=""ar-table""><thead><tr>"
 			+ "<th>" + ar_ЭкранироватьHTML(НСтр("ru='Тип'; en='Type'")) + "</th>"
@@ -5137,22 +5138,22 @@
 
 	Если КоличествоSkills = 0 Тогда
 		РядыSkills = "<tr><td colspan=""4"" class=""ar-empty"">" + ar_ЭкранироватьHTML(
-			НСтр("ru='Skills не подключены.'; en='No skills attached.'")) + "</td></tr>";
+			НСтр("ru='Навыки не подключены.'; en='No skills attached.'")) + "</td></tr>";
 	КонецЕсли;
 
 	СекцияSkills =
 		"<div class=""ar-card"">"
 		+ "<div class=""ar-card-head"">"
-		+ "<h2>" + ar_ЭкранироватьHTML(НСтр("ru='Подключённые skills'; en='Attached skills'")) + "</h2>"
+		+ "<h2>" + ar_ЭкранироватьHTML(НСтр("ru='Подключённые навыки'; en='Attached skills'")) + "</h2>"
 		+ ?(ТолькоПросмотр, "", СсылкаДействие("skill-add", "",
-			НСтр("ru='+ Добавить skill'; en='+ Add skill'"), "ar-btn ar-btn-small"))
+			НСтр("ru='+ Добавить навык'; en='+ Add skill'"), "ar-btn ar-btn-small"))
 		+ "</div>"
 		+ "<div class=""ar-note"">" + ar_ЭкранироватьHTML(
-			НСтр("ru='Skills - готовые блоки инструкций из реестра ar_Навыки. Включённые добавляются в prompt по возрастанию колонки «Порядок»: меньше число - выше по тексту.';
+			НСтр("ru='Навыки - готовые блоки инструкций из реестра ar_Навыки. Включённые добавляются в промпт по возрастанию колонки «Порядок»: меньше число - выше по тексту.';
 				|en='Skills are reusable instruction blocks from the ar_Навыки registry. Enabled ones are appended to the prompt in ascending «Order»: lower number - higher in the text.'")) + "</div>"
 		+ "<table class=""ar-table""><thead><tr>"
 		+ "<th></th>"
-		+ "<th>" + ar_ЭкранироватьHTML(НСтр("ru='Skill'; en='Skill'")) + "</th>"
+		+ "<th>" + ar_ЭкранироватьHTML(НСтр("ru='Навык'; en='Skill'")) + "</th>"
 		+ "<th>" + ar_ЭкранироватьHTML(НСтр("ru='Порядок'; en='Order'")) + "</th>"
 		+ "<th></th>"
 		+ "</tr></thead><tbody>" + РядыSkills + "</tbody></table>"
@@ -5172,7 +5173,7 @@
 		СсылкаНаViewer = "";
 		Если НЕ ПустаяСтрока(ПоследнийИдентификаторЗапуска) Тогда
 			СсылкаНаViewer = "<div>RunId: <code>" + ar_ЭкранироватьHTML(ПоследнийИдентификаторЗапуска) + "</code> "
-				+ СсылкаДействие("open-run", "", НСтр("ru='Открыть Run Viewer'; en='Open Run Viewer'"),
+				+ СсылкаДействие("open-run", "", НСтр("ru='Открыть просмотр запуска'; en='Open run viewer'"),
 					"ar-btn ar-btn-small") + "</div>";
 		КонецЕсли;
 		ПанельРезультата =
@@ -5186,7 +5187,7 @@
 		"<div class=""ar-card"">"
 		+ "<h2>" + ar_ЭкранироватьHTML(НСтр("ru='Тестовый запуск'; en='Test run'")) + "</h2>"
 		+ "<div class=""ar-note"">" + ar_ЭкранироватьHTML(
-			НСтр("ru='Проверка агента без ожидания триггера: текст ниже уходит как сообщение пользователя. Dry-run - пробный прогон: цикл и выбор инструментов работают, но реальные изменения не применяются (запреты безопасности действуют как обычно). Ход запуска смотрите в Run Viewer.';
+			НСтр("ru='Проверка агента без ожидания триггера: текст ниже уходит как сообщение пользователя. Dry-run - пробный прогон: цикл и выбор инструментов работают, но реальные изменения не применяются (запреты безопасности действуют как обычно). Ход запуска смотрите в просмотре запуска.';
 				|en='Check the agent without waiting for a trigger: the text below is sent as a user message. Dry-run is a rehearsal: the loop and tool selection work, but no real changes are applied (safety denials still apply). Watch the run in the Run Viewer.'")) + "</div>"
 		+ "<textarea id=""fld_testreq"" class=""ar-textarea ar-textarea-instr"" rows=""6"" placeholder="""
 		+ ar_ЭкранироватьHTML(НСтр("ru='Текст запроса к агенту...'; en='Request text for the agent...'")) + """>"

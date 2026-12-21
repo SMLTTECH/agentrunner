@@ -20,7 +20,7 @@
 			<Synonym>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>{'ru': 'Тип правила доступа', 'en': 'Access rule type'}</v8:content>
+					<v8:content>Тип правила доступа</v8:content>
 				</v8:item>
 			</Synonym>
 			<Comment/>
@@ -100,7 +100,7 @@
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>{'ru': 'Категория', 'en': 'Category'}</v8:content>
+							<v8:content>Категория</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>
@@ -112,7 +112,7 @@
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>{'ru': 'Пакет', 'en': 'Package'}</v8:content>
+							<v8:content>Пакет</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>
@@ -124,7 +124,7 @@
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>{'ru': 'Namespace', 'en': 'Namespace'}</v8:content>
+							<v8:content>Пространство имён</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>
@@ -136,7 +136,7 @@
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>{'ru': 'Tool', 'en': 'Tool'}</v8:content>
+							<v8:content>Инструмент</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>
@@ -148,7 +148,7 @@
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>{'ru': 'Уровень риска', 'en': 'Risk level'}</v8:content>
+							<v8:content>Уровень риска</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>

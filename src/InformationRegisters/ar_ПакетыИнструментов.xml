@@ -36,7 +36,7 @@
 			<Synonym>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Пакеты Tools</v8:content>
+					<v8:content>Пакеты инструментов</v8:content>
 				</v8:item>
 				<v8:item>
 					<v8:lang>en</v8:lang>
@@ -184,11 +184,11 @@
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Namespace</v8:content>
+							<v8:content>Пространство имён</v8:content>
 						</v8:item>
 						<v8:item>
 							<v8:lang>en</v8:lang>
-							<v8:content>Namespace</v8:content>
+							<v8:content>Пространство имён</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment>Префикс имён tools пакета из манифеста (namespace). Уникален по всем зарегистрированным пакетам — коллизия проверяется при регистрации (PKG-03).</Comment>
@@ -278,11 +278,11 @@
 					<Synonym>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Schema version</v8:content>
+							<v8:content>Версия схемы</v8:content>
 						</v8:item>
 						<v8:item>
 							<v8:lang>en</v8:lang>
-							<v8:content>Schema version</v8:content>
+							<v8:content>Версия схемы</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment>Версия схемы контракта манифеста (schema_version). Ядро поддерживает значение ≤ текущей поддерживаемой; больше — пакет отклоняется.</Comment>

@@ -256,6 +256,12 @@
 									<v8:content>Value</v8:content>
 								</v8:item>
 							</Title>
+							<Format>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>ДП=' '</v8:content>
+								</v8:item>
+							</Format>
 							<ContextMenu name="ЗначениеОтображениеКонтекстноеМеню" id="24"/>
 							<ExtendedTooltip name="ЗначениеОтображениеРасширеннаяПодсказка" id="25"/>
 							<Events>
