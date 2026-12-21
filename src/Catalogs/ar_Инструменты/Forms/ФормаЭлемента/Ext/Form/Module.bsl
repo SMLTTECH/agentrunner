@@ -465,8 +465,9 @@
 				|package registration (the ""Tool packages"" form) and are not editable here.'"))
 		+ "</div>"
 		+ HTMLСтрокаПоля(
-			НСтр("ru='Namespace'; en='Namespace'"),
-			НСтр("ru='Префикс имени инструмента, общий для всех инструментов пакета.'; en='Tool name prefix shared by all tools of the package.'"),
+			НСтр("ru='Пространство имён'; en='Namespace'"),
+			НСтр("ru='Префикс имени инструмента, общий для всех инструментов пакета.';
+				|en='Tool name prefix shared by all tools of the package.'"),
 			"<span class=""ar-refval"">" + ar_ЭкранироватьHTML(Объект.ar_Namespace) + "</span>")
 		+ HTMLСтрокаПоля(
 			НСтр("ru='Обработка (внешняя)'; en='External data processor'"),
@@ -566,12 +567,14 @@
 		+ "<h2>" + ar_ЭкранироватьHTML(НСтр("ru='Основное'; en='General'")) + "</h2>"
 		+ HTMLСтрокаПоля(
 			НСтр("ru='Имя (идентификатор инструмента)'; en='Name (tool id)'"),
-			НСтр("ru='Идентификатор инструмента в snake_case (например search_clients). Уникален.'; en='Tool id in snake_case (e.g. search_clients). Unique.'"),
+			НСтр("ru='Идентификатор инструмента в snake_case (например search_clients). Уникален.';
+				|en='Tool id in snake_case (e.g. search_clients). Unique.'"),
 			"<input id=""fld_toolname"" class=""ar-input ar-input-wide"" type=""text"" value="""
 				+ ar_ЭкранироватьHTML(Объект.ar_Имя) + """>")
 		+ HTMLСтрокаПоля(
 			НСтр("ru='Наименование'; en='Description'"),
-			НСтр("ru='Пусто — заполнится автоматически из имени инструмента.'; en='Empty — generated from the tool name automatically.'"),
+			НСтр("ru='Пусто — заполнится автоматически из имени инструмента.';
+				|en='Empty — generated from the tool name automatically.'"),
 			"<input id=""fld_name"" class=""ar-input ar-input-wide"" type=""text"" value="""
 				+ ar_ЭкранироватьHTML(Объект.Наименование) + """>")
 		+ HTMLСтрокаПоля(
