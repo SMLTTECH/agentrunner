@@ -20,7 +20,7 @@
 			<Explanation/>
 			<Picture/>
 			<Content>
-				<xr:Item xsi:type="xr:MDObjectRef">CommonForm.ar_ПросмотрЗапуска</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">CommonForm.ar_КонсольАгентов</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ar_МетрикиLLM</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.ar_Сессии</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">CommonForm.ar_ОчередьПодтверждений</xr:Item>

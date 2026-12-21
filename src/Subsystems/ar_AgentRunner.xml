@@ -6,7 +6,7 @@
 			<Synonym>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Agent runner</v8:content>
+					<v8:content>AgentRunner</v8:content>
 				</v8:item>
 			</Synonym>
 			<Comment>Расширение AgentRunner — ядро агентского рантайма</Comment>
@@ -19,8 +19,7 @@
 				<xr:LoadTransparent>true</xr:LoadTransparent>
 			</Picture>
 			<Content>
-				<xr:Item xsi:type="xr:MDObjectRef">CommonForm.ar_КонсольАгентов</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">CommonForm.ar_Диалог</xr:Item>
+					<xr:Item xsi:type="xr:MDObjectRef">CommonForm.ar_Диалог</xr:Item>
 			<xr:Item xsi:type="xr:MDObjectRef">Catalog.ar_Диалоги.Command.МоиВопросы</xr:Item>
 			</Content>
 		</Properties>
