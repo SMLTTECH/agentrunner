@@ -55,7 +55,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Role.ar_РольЧитатель</xr:Item>
 			</DefaultRoles>
 			<Vendor>Samolet</Vendor>
-			<Version>0.2.0.080</Version>
+			<Version>0.2.0.081</Version>
 			<DefaultLanguage>Language.Русский</DefaultLanguage>
 			<BriefInformation>
 				<v8:item>
@@ -286,7 +286,6 @@
 			<Enum>ar_ОснованияУчастияВДиалоге</Enum>
 			<Enum>ar_ВидыСообщенийДиалога</Enum>
 			<DataProcessor>ar_ПресетыВстроенные</DataProcessor>
-			<DataProcessor>ar_ТестТулов</DataProcessor>
 			<InformationRegister>ar_Запуски</InformationRegister>
 			<InformationRegister>ar_СобытияЗапуска</InformationRegister>
 			<InformationRegister>ar_ДействияАгента</InformationRegister>

@@ -549,11 +549,6 @@
 		<Metadata name="DataProcessor.ar_ПресетыВстроенные" id="7591f99b-49ab-4fbe-8f97-7fe7bfceccc1" configVersion="e40952169200263900d45e0ef4742d96b2409d81"/>
 		<Metadata name="DataProcessor.ar_ПресетыВстроенные.ManagerModule" id="7591f99b-49ab-4fbe-8f97-7fe7bfceccc1.2" configVersion="96f10685995978d285b7110ad48995b8d4cb3f62"/>
 		<Metadata name="DataProcessor.ar_ПресетыВстроенные.ObjectModule" id="7591f99b-49ab-4fbe-8f97-7fe7bfceccc1.0" configVersion="ba8ce7ee991e8465f20027cf34914310910e4bb2"/>
-		<Metadata name="DataProcessor.ar_ТестТулов" id="8e4d469a-3050-4062-bbc4-95d4302edc8c" configVersion="5ab21c62f72649fe6c8463c8c7bcbcbdbb13bdf3"/>
-		<Metadata name="DataProcessor.ar_ТестТулов.Form.Форма" id="32b7d50b-c883-4428-8f45-219991fc3626" configVersion="38afc23fe0cc8f462f98cb2f4faa05ab20a58242"/>
-		<Metadata name="DataProcessor.ar_ТестТулов.Form.Форма.Form" id="32b7d50b-c883-4428-8f45-219991fc3626.0" configVersion="70e7b288107a600c32783c9100658ef0b5d52d20"/>
-		<Metadata name="DataProcessor.ar_ТестТулов.ManagerModule" id="8e4d469a-3050-4062-bbc4-95d4302edc8c.2" configVersion="cb5200aa6306a59562a1cc38cb2cf5ea553d975a"/>
-		<Metadata name="DataProcessor.ar_ТестТулов.ObjectModule" id="8e4d469a-3050-4062-bbc4-95d4302edc8c.0" configVersion="0b2ea6d390cb2e917a76204f0a14656f089a239e"/>
 		<Metadata name="DefinedType.ar_ПрикладнойОбъект" id="838ddd11-51b0-4bc5-bbdc-00f8a052421c" configVersion="0a9607867dcc757539c857f767bd4cb7f0413f0c"/>
 		<Metadata name="Document.бит_мдм_ЗаявкаНаИзменение" id="e075639d-c886-4384-b3fd-b42098a0b6ad" configVersion="3b9ab94a04ba69cb4fb028c461324ab6f1b74ffc"/>
 		<Metadata name="Enum.ar_ВердиктНадзора" id="886ee457-6c6d-4190-a08f-068680e5bacf" configVersion="f33525f6fb4d9d8d0c51a929005d852df42f6175">
