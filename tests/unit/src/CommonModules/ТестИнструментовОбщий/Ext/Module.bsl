@@ -471,11 +471,13 @@
 // в mcp.md задачи, раздел «Коды пакетов»): Консультант - not_a_request;
 // ПТиУ (ПодготовкаЗапуска) - not_counterparty, no_task, task_busy,
 // task_complete; Контрагент - no_files; НСИ - status_locked,
-// visa_reject_not_found, visa_not_active, use_actualize_request, not_found
-// (ЕГРЮЛ); файлы - unknown_file, no_version_history, owner_not_found_or_denied;
-// контракты ядра - subject_held_by_other_run, run_already_decided,
-// request_excluded_external_system; спека - no_recipient_email,
-// no_email_account, object_write_forbidden.
+// visa_reject_not_found, visa_not_active, visa_not_assigned_to_agent,
+// use_actualize_request, not_actualization (заявка не сценария),
+// return_limit_reached, concurrent_write, concurrent_write_deferred,
+// not_found (ЕГРЮЛ); файлы - unknown_file, no_version_history,
+// owner_not_found_or_denied; контракты ядра - subject_held_by_other_run,
+// run_already_decided, request_excluded_external_system; спека -
+// no_recipient_email, no_email_account, object_write_forbidden.
 //
 Функция КодыНетДанных()
 	
@@ -484,7 +486,9 @@
 		+ "unknown_file,no_version_history,subject_held_by_other_run,run_already_decided,"
 		+ "request_excluded_external_system,owner_not_found_or_denied,"
 		+ "not_counterparty,no_task,task_busy,task_complete,no_files,"
-		+ "status_locked,visa_reject_not_found,visa_not_active,use_actualize_request,not_found",
+		+ "status_locked,visa_reject_not_found,visa_not_active,visa_not_assigned_to_agent,"
+		+ "use_actualize_request,not_actualization,return_limit_reached,"
+		+ "concurrent_write,concurrent_write_deferred,not_found",
 		",");
 	
 КонецФункции
