@@ -3,34 +3,34 @@
 	<CommandsVisibility/>
 	<CommandsOrder>
 		<Command name="CommonForm.ar_КонсольАгентов.StandardCommand.Open">
-			<CommandGroup>NavigationRegular</CommandGroup>
+			<CommandGroup>NavigationPanelOrdinary</CommandGroup>
 		</Command>
 		<Command name="InformationRegister.ar_Запуски.StandardCommand.OpenList">
-			<CommandGroup>NavigationRegular</CommandGroup>
+			<CommandGroup>NavigationPanelOrdinary</CommandGroup>
 		</Command>
 		<Command name="CommonForm.ar_ОчередьПодтверждений.StandardCommand.Open">
-			<CommandGroup>NavigationRegular</CommandGroup>
+			<CommandGroup>NavigationPanelOrdinary</CommandGroup>
 		</Command>
 		<Command name="InformationRegister.ar_ОчередьApproval.StandardCommand.OpenList">
-			<CommandGroup>NavigationRegular</CommandGroup>
+			<CommandGroup>NavigationPanelOrdinary</CommandGroup>
 		</Command>
 		<Command name="InformationRegister.ar_СобытияЗапуска.StandardCommand.OpenList">
-			<CommandGroup>NavigationRegular</CommandGroup>
+			<CommandGroup>NavigationPanelOrdinary</CommandGroup>
 		</Command>
 		<Command name="InformationRegister.ar_ДействияАгента.StandardCommand.OpenList">
-			<CommandGroup>NavigationRegular</CommandGroup>
+			<CommandGroup>NavigationPanelOrdinary</CommandGroup>
 		</Command>
 		<Command name="InformationRegister.ar_Сессии.StandardCommand.OpenList">
-			<CommandGroup>NavigationRegular</CommandGroup>
+			<CommandGroup>NavigationPanelOrdinary</CommandGroup>
 		</Command>
 		<Command name="InformationRegister.ar_МетрикиLLM.StandardCommand.OpenList">
-			<CommandGroup>NavigationRegular</CommandGroup>
+			<CommandGroup>NavigationPanelOrdinary</CommandGroup>
 		</Command>
 		<Command name="InformationRegister.ar_СлужебныйЛог.StandardCommand.OpenList">
-			<CommandGroup>NavigationRegular</CommandGroup>
+			<CommandGroup>NavigationPanelOrdinary</CommandGroup>
 		</Command>
 		<Command name="InformationRegister.ar_ОчередьРаспознавания.StandardCommand.OpenList">
-			<CommandGroup>NavigationRegular</CommandGroup>
+			<CommandGroup>NavigationPanelOrdinary</CommandGroup>
 		</Command>
 	</CommandsOrder>
 	<SubsystemsOrder/>
