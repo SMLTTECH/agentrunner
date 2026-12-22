@@ -11,6 +11,12 @@
 		</v8:item>
 	</Title>
 	<AutoTitle>false</AutoTitle>
+	<CommandSet>
+		<ExcludedCommand>Change</ExcludedCommand>
+		<ExcludedCommand>Copy</ExcludedCommand>
+		<ExcludedCommand>Create</ExcludedCommand>
+		<ExcludedCommand>Delete</ExcludedCommand>
+	</CommandSet>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
 		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
@@ -231,7 +237,7 @@
 				<QueryText>ВЫБРАТЬ
 	Действия.ar_ИдентификаторЗапуска КАК ar_ИдентификаторЗапуска,
 	Действия.ar_Последовательность КАК ar_Последовательность,
-	Действия.ar_ИдентификаторЗапуска КАК Запуск,
+	ВЫРАЗИТЬ(Действия.ar_ИдентификаторЗапуска КАК СТРОКА(200)) КАК Запуск,
 	Действия.ar_ИмяИнструмента КАК ar_ИмяИнструмента,
 	Действия.ar_УровеньРиска КАК ar_УровеньРиска,
 	Действия.ar_ЗавершёнСОшибкой КАК ar_ЗавершёнСОшибкой,
