@@ -110,6 +110,12 @@
 				</InputField>
 				<InputField name="ar_ДатаИзменения" id="37">
 					<DataPath>Список.ar_ДатаИзменения</DataPath>
+					<Format>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ДЛФ=DT; ДП=' '</v8:content>
+						</v8:item>
+					</Format>
 					<ContextMenu name="ar_ДатаИзмененияКонтекстноеМеню" id="38"/>
 					<ExtendedTooltip name="ar_ДатаИзмененияРасширеннаяПодсказка" id="39"/>
 				</InputField>

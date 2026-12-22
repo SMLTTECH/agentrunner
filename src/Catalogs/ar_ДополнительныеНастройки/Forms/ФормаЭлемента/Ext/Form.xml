@@ -259,7 +259,7 @@
 							<Format>
 								<v8:item>
 									<v8:lang>ru</v8:lang>
-									<v8:content>ДП=' '</v8:content>
+									<v8:content>ДЛФ=DT; ДП=' '</v8:content>
 								</v8:item>
 							</Format>
 							<ContextMenu name="ЗначениеОтображениеКонтекстноеМеню" id="24"/>
@@ -284,6 +284,12 @@
 				</InputField>
 				<InputField name="ar_ДатаИзменения" id="48">
 					<DataPath>Объект.ar_ДатаИзменения</DataPath>
+					<Format>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ДЛФ=DT; ДП=' '</v8:content>
+						</v8:item>
+					</Format>
 					<ContextMenu name="ar_ДатаИзмененияКонтекстноеМеню" id="49"/>
 					<ExtendedTooltip name="ar_ДатаИзмененияРасширеннаяПодсказка" id="50"/>
 				</InputField>
@@ -342,6 +348,12 @@
 							<v8:content>Value</v8:content>
 						</v8:item>
 					</Title>
+					<Format>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ДЛФ=DT; ДП=' '</v8:content>
+						</v8:item>
+					</Format>
 					<ContextMenu name="ar_ЗначенияЗначениеКонтекстноеМеню" id="33"/>
 					<ExtendedTooltip name="ar_ЗначенияЗначениеРасширеннаяПодсказка" id="34"/>
 				</InputField>
@@ -422,6 +434,12 @@
 							<v8:content>Key</v8:content>
 						</v8:item>
 					</Title>
+					<Format>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ДЛФ=DT; ДП=' '</v8:content>
+						</v8:item>
+					</Format>
 					<ContextMenu name="ar_СоответствиеКлючКонтекстноеМеню" id="65"/>
 					<ExtendedTooltip name="ar_СоответствиеКлючРасширеннаяПодсказка" id="66"/>
 				</InputField>
@@ -437,6 +455,12 @@
 							<v8:content>Value</v8:content>
 						</v8:item>
 					</Title>
+					<Format>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ДЛФ=DT; ДП=' '</v8:content>
+						</v8:item>
+					</Format>
 					<ContextMenu name="ar_СоответствиеЗначениеКонтекстноеМеню" id="68"/>
 					<ExtendedTooltip name="ar_СоответствиеЗначениеРасширеннаяПодсказка" id="69"/>
 				</InputField>

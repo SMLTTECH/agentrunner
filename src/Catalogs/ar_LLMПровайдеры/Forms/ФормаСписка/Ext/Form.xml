@@ -17,7 +17,6 @@
 			<CommandBarLocation>None</CommandBarLocation>
 			<DataPath>Список</DataPath>
 			<RowPictureDataPath>Список.DefaultPicture</RowPictureDataPath>
-			<ViewStatusLocation>None</ViewStatusLocation>
 			<AutoRefresh>false</AutoRefresh>
 			<AutoRefreshPeriod>60</AutoRefreshPeriod>
 			<Period>
