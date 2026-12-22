@@ -547,7 +547,7 @@
 							<Synonym>
 								<v8:item>
 									<v8:lang>ru</v8:lang>
-									<v8:content>Email</v8:content>
+									<v8:content>Электронная почта</v8:content>
 								</v8:item>
 							</Synonym>
 							<Comment>Переопределение адреса; пусто - берётся из ar_Пользователь (контактная информация БСП).</Comment>

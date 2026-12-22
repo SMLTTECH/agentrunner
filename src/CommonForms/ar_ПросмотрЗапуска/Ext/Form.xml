@@ -601,7 +601,7 @@
 													<Title>
 														<v8:item>
 															<v8:lang>ru</v8:lang>
-															<v8:content>Run ID</v8:content>
+															<v8:content>Идентификатор запуска</v8:content>
 														</v8:item>
 													</Title>
 													<ContextMenu name="ДетальЗапускИдентификаторЗапускаКонтекстноеМеню" id="68"/>
@@ -613,7 +613,7 @@
 													<Title>
 														<v8:item>
 															<v8:lang>ru</v8:lang>
-															<v8:content>Родительский Run ID</v8:content>
+															<v8:content>Родительский запуск</v8:content>
 														</v8:item>
 														<v8:item>
 															<v8:lang>en</v8:lang>
@@ -676,7 +676,7 @@
 													<Title>
 														<v8:item>
 															<v8:lang>ru</v8:lang>
-															<v8:content>Payload</v8:content>
+															<v8:content>Данные</v8:content>
 														</v8:item>
 													</Title>
 													<AutoMaxWidth>false</AutoMaxWidth>
@@ -706,7 +706,7 @@
 													<Title>
 														<v8:item>
 															<v8:lang>ru</v8:lang>
-															<v8:content>Tool</v8:content>
+															<v8:content>Инструмент</v8:content>
 														</v8:item>
 														<v8:item>
 															<v8:lang>en</v8:lang>
@@ -1317,7 +1317,7 @@
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Run id</v8:content>
+					<v8:content>Идентификатор запуска</v8:content>
 				</v8:item>
 			</Title>
 			<Type>
@@ -1574,7 +1574,7 @@
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Деталь запуск run id</v8:content>
+					<v8:content>Идентификатор запуска</v8:content>
 				</v8:item>
 			</Title>
 			<Type>
@@ -1634,7 +1634,7 @@
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Деталь событие payload</v8:content>
+					<v8:content>Данные события</v8:content>
 				</v8:item>
 			</Title>
 			<Type>
@@ -1649,7 +1649,7 @@
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Деталь tool имя</v8:content>
+					<v8:content>Инструмент</v8:content>
 				</v8:item>
 			</Title>
 			<Type>
@@ -1664,7 +1664,7 @@
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Деталь tool risk level</v8:content>
+					<v8:content>Уровень риска</v8:content>
 				</v8:item>
 			</Title>
 			<Type>
@@ -1679,7 +1679,7 @@
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Деталь tool аргументы</v8:content>
+					<v8:content>Аргументы</v8:content>
 				</v8:item>
 			</Title>
 			<Type>
@@ -1694,7 +1694,7 @@
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Деталь tool result ref</v8:content>
+					<v8:content>Ссылка на результат</v8:content>
 				</v8:item>
 			</Title>
 			<Type>
@@ -1709,7 +1709,7 @@
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Деталь tool approved by</v8:content>
+					<v8:content>Кем подтверждено</v8:content>
 				</v8:item>
 			</Title>
 			<Type>
@@ -1724,7 +1724,7 @@
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Деталь tool approved at</v8:content>
+					<v8:content>Дата подтверждения</v8:content>
 				</v8:item>
 			</Title>
 			<Type>
@@ -1739,7 +1739,7 @@
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Деталь tool длительность мс</v8:content>
+					<v8:content>Длительность, мс</v8:content>
 				</v8:item>
 			</Title>
 			<Type>
@@ -1754,7 +1754,7 @@
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Деталь tool ответ</v8:content>
+					<v8:content>Ответ инструмента</v8:content>
 				</v8:item>
 			</Title>
 			<Type>
@@ -1769,7 +1769,7 @@
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Деталь tool есть ответ</v8:content>
+					<v8:content>Есть ответ</v8:content>
 				</v8:item>
 			</Title>
 			<Type>
@@ -2373,11 +2373,7 @@
 		</Parameter>
 		<Parameter name="Ключ">
 			<Type>
-				<v8:Type>xs:string</v8:Type>
-				<v8:StringQualifiers>
-					<v8:Length>0</v8:Length>
-					<v8:AllowedLength>Variable</v8:AllowedLength>
-				</v8:StringQualifiers>
+				<v8:Type>cfg:InformationRegisterRecordKey.ar_Запуски</v8:Type>
 			</Type>
 		</Parameter>
 	</Parameters>

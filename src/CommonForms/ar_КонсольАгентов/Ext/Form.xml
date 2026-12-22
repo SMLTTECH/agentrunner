@@ -37,6 +37,18 @@
 							<v8:content>Период с</v8:content>
 						</v8:item>
 					</Title>
+					<Format>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ДФ=dd.MM.yyyy</v8:content>
+						</v8:item>
+					</Format>
+					<EditFormat>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ДФ=dd.MM.yyyy</v8:content>
+						</v8:item>
+					</EditFormat>
 					<ContextMenu name="ОбщийПериодСКонтекстноеМеню" id="207"/>
 					<ExtendedTooltip name="ОбщийПериодСРасширеннаяПодсказка" id="208"/>
 					<Events>
@@ -51,6 +63,18 @@
 							<v8:content>по</v8:content>
 						</v8:item>
 					</Title>
+					<Format>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ДФ=dd.MM.yyyy</v8:content>
+						</v8:item>
+					</Format>
+					<EditFormat>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ДФ=dd.MM.yyyy</v8:content>
+						</v8:item>
+					</EditFormat>
 					<ContextMenu name="ОбщийПериодПоКонтекстноеМеню" id="210"/>
 					<ExtendedTooltip name="ОбщийПериодПоРасширеннаяПодсказка" id="211"/>
 					<Events>
@@ -204,6 +228,18 @@
 													<v8:content>Период с</v8:content>
 												</v8:item>
 											</Title>
+											<Format>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>ДФ=dd.MM.yyyy</v8:content>
+												</v8:item>
+											</Format>
+											<EditFormat>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>ДФ=dd.MM.yyyy</v8:content>
+												</v8:item>
+											</EditFormat>
 											<ContextMenu name="ОтборПериодСКонтекстноеМеню" id="19"/>
 											<ExtendedTooltip name="ОтборПериодСРасширеннаяПодсказка" id="20"/>
 											<Events>
@@ -218,6 +254,18 @@
 													<v8:content>по</v8:content>
 												</v8:item>
 											</Title>
+											<Format>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>ДФ=dd.MM.yyyy</v8:content>
+												</v8:item>
+											</Format>
+											<EditFormat>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>ДФ=dd.MM.yyyy</v8:content>
+												</v8:item>
+											</EditFormat>
 											<ContextMenu name="ОтборПериодПоКонтекстноеМеню" id="22"/>
 											<ExtendedTooltip name="ОтборПериодПоРасширеннаяПодсказка" id="23"/>
 											<Events>
@@ -822,6 +870,7 @@
 								</InputField>
 								<InputField name="СписокЗапусковИдентификаторЗапуска" id="436">
 									<DataPath>СписокЗапусков.ИдентификаторЗапуска</DataPath>
+									<Visible>false</Visible>
 									<ReadOnly>true</ReadOnly>
 									<Title>
 										<v8:item>

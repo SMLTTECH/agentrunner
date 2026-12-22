@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<CommandInterface xmlns="http://v8.1c.ru/8.3/xcf/extrnprops" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<CommandsVisibility/>
+	<CommandsOrder>
+		<Command name="CommonForm.ar_КонсольАгентов.StandardCommand.Open">
+			<CommandGroup>NavigationRegular</CommandGroup>
+		</Command>
+		<Command name="InformationRegister.ar_Запуски.StandardCommand.OpenList">
+			<CommandGroup>NavigationRegular</CommandGroup>
+		</Command>
+		<Command name="CommonForm.ar_ОчередьПодтверждений.StandardCommand.Open">
+			<CommandGroup>NavigationRegular</CommandGroup>
+		</Command>
+		<Command name="InformationRegister.ar_ОчередьApproval.StandardCommand.OpenList">
+			<CommandGroup>NavigationRegular</CommandGroup>
+		</Command>
+		<Command name="InformationRegister.ar_СобытияЗапуска.StandardCommand.OpenList">
+			<CommandGroup>NavigationRegular</CommandGroup>
+		</Command>
+		<Command name="InformationRegister.ar_ДействияАгента.StandardCommand.OpenList">
+			<CommandGroup>NavigationRegular</CommandGroup>
+		</Command>
+		<Command name="InformationRegister.ar_Сессии.StandardCommand.OpenList">
+			<CommandGroup>NavigationRegular</CommandGroup>
+		</Command>
+		<Command name="InformationRegister.ar_МетрикиLLM.StandardCommand.OpenList">
+			<CommandGroup>NavigationRegular</CommandGroup>
+		</Command>
+		<Command name="InformationRegister.ar_СлужебныйЛог.StandardCommand.OpenList">
+			<CommandGroup>NavigationRegular</CommandGroup>
+		</Command>
+		<Command name="InformationRegister.ar_ОчередьРаспознавания.StandardCommand.OpenList">
+			<CommandGroup>NavigationRegular</CommandGroup>
+		</Command>
+	</CommandsOrder>
+	<SubsystemsOrder/>
+</CommandInterface>
