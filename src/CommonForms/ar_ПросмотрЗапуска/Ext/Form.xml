@@ -2370,11 +2370,13 @@
 					<v8:AllowedLength>Variable</v8:AllowedLength>
 				</v8:StringQualifiers>
 			</Type>
+			<KeyParameter>true</KeyParameter>
 		</Parameter>
 		<Parameter name="Ключ">
 			<Type>
 				<v8:Type>cfg:InformationRegisterRecordKey.ar_Запуски</v8:Type>
 			</Type>
+			<KeyParameter>true</KeyParameter>
 		</Parameter>
 	</Parameters>
 </Form>
