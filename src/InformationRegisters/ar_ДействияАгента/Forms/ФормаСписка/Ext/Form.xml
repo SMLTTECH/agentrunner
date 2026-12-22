@@ -22,9 +22,9 @@
 			<DataPath>Список</DataPath>
 			<RowPictureDataPath>Список.DefaultPicture</RowPictureDataPath>
 			<CommandSet>
-				<ExcludedCommand>Create</ExcludedCommand>
+				<ExcludedCommand>Change</ExcludedCommand>
 				<ExcludedCommand>Copy</ExcludedCommand>
-				<ExcludedCommand>Edit</ExcludedCommand>
+				<ExcludedCommand>Create</ExcludedCommand>
 				<ExcludedCommand>Delete</ExcludedCommand>
 			</CommandSet>
 			<AutoRefresh>false</AutoRefresh>
@@ -226,8 +226,18 @@
 				<Field>Список.ar_Последовательность</Field>
 			</UseAlways>
 			<Settings xsi:type="DynamicList">
-				<ManualQuery>false</ManualQuery>
+				<ManualQuery>true</ManualQuery>
 				<DynamicDataRead>true</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ
+	Действия.ar_ИдентификаторЗапуска КАК ar_ИдентификаторЗапуска,
+	Действия.ar_Последовательность КАК ar_Последовательность,
+	Действия.ar_ИдентификаторЗапуска КАК Запуск,
+	Действия.ar_ИмяИнструмента КАК ar_ИмяИнструмента,
+	Действия.ar_УровеньРиска КАК ar_УровеньРиска,
+	Действия.ar_ЗавершёнСОшибкой КАК ar_ЗавершёнСОшибкой,
+	Действия.ar_ДлительностьМС КАК ar_ДлительностьМС
+ИЗ
+	РегистрСведений.ar_ДействияАгента КАК Действия</QueryText>
 				<MainTable>InformationRegister.ar_ДействияАгента</MainTable>
 				<ListSettings>
 					<dcsset:filter>

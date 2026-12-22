@@ -22,9 +22,9 @@
 			<DataPath>Список</DataPath>
 			<RowPictureDataPath>Список.DefaultPicture</RowPictureDataPath>
 			<CommandSet>
-				<ExcludedCommand>Create</ExcludedCommand>
+				<ExcludedCommand>Change</ExcludedCommand>
 				<ExcludedCommand>Copy</ExcludedCommand>
-				<ExcludedCommand>Edit</ExcludedCommand>
+				<ExcludedCommand>Create</ExcludedCommand>
 				<ExcludedCommand>Delete</ExcludedCommand>
 			</CommandSet>
 			<AutoRefresh>false</AutoRefresh>
@@ -283,8 +283,24 @@
 				<Field>Список.ar_Триггер</Field>
 			</UseAlways>
 			<Settings xsi:type="DynamicList">
-				<ManualQuery>false</ManualQuery>
+				<ManualQuery>true</ManualQuery>
 				<DynamicDataRead>true</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ
+	Запуски.ar_ИдентификаторЗапуска КАК ar_ИдентификаторЗапуска,
+	Запуски.ar_АгентРеф КАК ar_АгентРеф,
+	Запуски.ar_СтартовалВ КАК ar_СтартовалВ,
+	Запуски.ar_ЗавершенВ КАК ar_ЗавершенВ,
+	Запуски.ar_Статус КАК ar_Статус,
+	Запуски.ar_Триггер КАК Источник,
+	Запуски.ar_Триггер КАК ar_Триггер,
+	Запуски.ar_ПользовательРеф КАК ar_ПользовательРеф,
+	Запуски.ar_ШаговВсего КАК ar_ШаговВсего,
+	Запуски.ar_ТокеновВход КАК ar_ТокеновВход,
+	Запуски.ar_ТокеновВыход КАК ar_ТокеновВыход,
+	Запуски.ar_СтоимостьРуб КАК ar_СтоимостьРуб,
+	Запуски.ar_РодительскийИдентификаторЗапуска КАК ar_РодительскийИдентификаторЗапуска
+ИЗ
+	РегистрСведений.ar_Запуски КАК Запуски</QueryText>
 				<MainTable>InformationRegister.ar_Запуски</MainTable>
 				<ListSettings>
 					<dcsset:filter>
