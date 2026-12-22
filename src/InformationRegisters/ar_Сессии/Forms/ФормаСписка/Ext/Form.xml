@@ -11,6 +11,12 @@
 		</v8:item>
 	</Title>
 	<AutoTitle>false</AutoTitle>
+	<CommandSet>
+		<ExcludedCommand>Change</ExcludedCommand>
+		<ExcludedCommand>Copy</ExcludedCommand>
+		<ExcludedCommand>Create</ExcludedCommand>
+		<ExcludedCommand>Delete</ExcludedCommand>
+	</CommandSet>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
 		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
@@ -208,8 +214,18 @@
 				<Field>Список.ar_Пользователь</Field>
 			</UseAlways>
 			<Settings xsi:type="DynamicList">
-				<ManualQuery>false</ManualQuery>
+				<ManualQuery>true</ManualQuery>
 				<DynamicDataRead>true</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ
+	Сессии.ar_Агент КАК ar_Агент,
+	Сессии.ar_Якорь КАК ar_Якорь,
+	Сессии.ar_Активна КАК ar_Активна,
+	ВЫРАЗИТЬ(Сессии.ar_Пользователь КАК СТРОКА(200)) КАК ar_Пользователь,
+	Сессии.ar_Создана КАК ar_Создана,
+	Сессии.ar_Обновлена КАК ar_Обновлена,
+	Сессии.ar_ПоследнийИдентификаторЗапуска КАК ar_ПоследнийИдентификаторЗапуска
+ИЗ
+	РегистрСведений.ar_Сессии КАК Сессии</QueryText>
 				<MainTable>InformationRegister.ar_Сессии</MainTable>
 				<ListSettings>
 					<dcsset:filter>
