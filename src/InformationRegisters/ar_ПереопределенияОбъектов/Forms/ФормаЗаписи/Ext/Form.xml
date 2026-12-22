@@ -15,15 +15,15 @@
 			<ToolTip>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Стабильный псевдоним объекта метаданных, используемый в коде tool-модулей (например «Контрагенты», «Номенклатура»). Список построен по уже известным логическим именам.</v8:content>
+					<v8:content>Постоянное имя объекта, по которому инструменты агента находят объект метаданных (например, «Контрагенты»). Переопределение указывает, какой объект этой базы ему соответствует.</v8:content>
 				</v8:item>
 				<v8:item>
 					<v8:lang>en</v8:lang>
-					<v8:content>Stable metadata object alias used in tool-module code (e.g. "Контрагенты", "Номенклатура"). The list is built from already known logical names.</v8:content>
+					<v8:content>Permanent object name used by agent tools to find a metadata object (e.g. "Контрагенты"). The override points to the matching object of this infobase.</v8:content>
 				</v8:item>
 			</ToolTip>
 			<DropListButton>true</DropListButton>
-			<ListChoiceMode>true</ListChoiceMode>
+			<ListChoiceMode>false</ListChoiceMode>
 			<ContextMenu name="ПолеЛогическоеИмяКонтекстноеМеню" id="2"/>
 			<ExtendedTooltip name="ПолеЛогическоеИмяРасширеннаяПодсказка" id="3"/>
 		</InputField>

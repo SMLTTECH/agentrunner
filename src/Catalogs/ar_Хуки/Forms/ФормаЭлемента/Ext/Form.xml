@@ -3,7 +3,7 @@
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
-			<v8:content>Hook-обработчик</v8:content>
+			<v8:content>Обработчик события</v8:content>
 		</v8:item>
 		<v8:item>
 			<v8:lang>en</v8:lang>
@@ -41,7 +41,7 @@
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Строка HTML карточки hook</v8:content>
+					<v8:content>Строка HTML карточки обработчика события</v8:content>
 				</v8:item>
 				<v8:item>
 					<v8:lang>en</v8:lang>

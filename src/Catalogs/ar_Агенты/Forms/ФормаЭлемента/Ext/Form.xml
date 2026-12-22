@@ -164,7 +164,7 @@
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Dry run</v8:content>
+					<v8:content>Пробный запуск</v8:content>
 				</v8:item>
 			</Title>
 			<Type>
@@ -205,7 +205,7 @@
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Фильтр risk level</v8:content>
+					<v8:content>Фильтр уровня риска</v8:content>
 				</v8:item>
 			</Title>
 			<Type>
@@ -220,7 +220,7 @@
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Фильтр категория (подбор Tools)</v8:content>
+					<v8:content>Фильтр категории (подбор инструментов)</v8:content>
 				</v8:item>
 			</Title>
 			<Type>
@@ -235,7 +235,7 @@
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Фильтр пакет (подбор Tools)</v8:content>
+					<v8:content>Фильтр пакета (подбор инструментов)</v8:content>
 				</v8:item>
 			</Title>
 			<Type>

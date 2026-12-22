@@ -459,14 +459,15 @@
 		+ "<h2>" + ar_ЭкранироватьHTML(НСтр("ru='Пакет'; en='Package'")) + "</h2>"
 		+ "<div class=""ar-note"">"
 		+ ar_ЭкранироватьHTML(НСтр(
-			"ru='Tool унаследован от установленного пакета. Поля ниже управляются регистрацией
+			"ru='Инструмент унаследован от установленного пакета. Поля ниже управляются регистрацией
 				|пакета (форма «Пакеты инструментов») и здесь не редактируются.';
 			|en='This tool comes from an installed package. The fields below are managed by
 				|package registration (the ""Tool packages"" form) and are not editable here.'"))
 		+ "</div>"
 		+ HTMLСтрокаПоля(
-			НСтр("ru='Namespace'; en='Namespace'"),
-			НСтр("ru='Префикс имени tool, общий для всех инструментов пакета.'; en='Tool name prefix shared by all tools of the package.'"),
+			НСтр("ru='Пространство имён'; en='Namespace'"),
+			НСтр("ru='Префикс имени инструмента, общий для всех инструментов пакета.';
+				|en='Tool name prefix shared by all tools of the package.'"),
 			"<span class=""ar-refval"">" + ar_ЭкранироватьHTML(Объект.ar_Namespace) + "</span>")
 		+ HTMLСтрокаПоля(
 			НСтр("ru='Обработка (внешняя)'; en='External data processor'"),
@@ -474,7 +475,7 @@
 			"<span class=""ar-refval"">" + ar_ЭкранироватьHTML(СведенияОПакете.ИмяОбъекта) + "</span>")
 		+ HTMLСтрокаПоля(
 			НСтр("ru='Версия пакета'; en='Package version'"),
-			НСтр("ru='Версия пакета в целом (отличается от версии этого tool выше).'; en='Version of the package as a whole (differs from this tool''s version above).'"),
+			НСтр("ru='Версия пакета в целом (отличается от версии этого инструмента выше).'; en='Version of the package as a whole (differs from this tool''s version above).'"),
 			"<span class=""ar-refval"">" + ar_ЭкранироватьHTML(СведенияОПакете.ВерсияПакета) + "</span>")
 		+ "</div>";
 
@@ -565,18 +566,20 @@
 		"<div class=""ar-card"">"
 		+ "<h2>" + ar_ЭкранироватьHTML(НСтр("ru='Основное'; en='General'")) + "</h2>"
 		+ HTMLСтрокаПоля(
-			НСтр("ru='Имя (tool id)'; en='Name (tool id)'"),
-			НСтр("ru='Идентификатор tool в snake_case (например search_clients). Уникален.'; en='Tool id in snake_case (e.g. search_clients). Unique.'"),
+			НСтр("ru='Имя (идентификатор инструмента)'; en='Name (tool id)'"),
+			НСтр("ru='Идентификатор инструмента в snake_case (например search_clients). Уникален.';
+				|en='Tool id in snake_case (e.g. search_clients). Unique.'"),
 			"<input id=""fld_toolname"" class=""ar-input ar-input-wide"" type=""text"" value="""
 				+ ar_ЭкранироватьHTML(Объект.ar_Имя) + """>")
 		+ HTMLСтрокаПоля(
 			НСтр("ru='Наименование'; en='Description'"),
-			НСтр("ru='Пусто — заполнится автоматически из имени tool.'; en='Empty — generated from the tool name automatically.'"),
+			НСтр("ru='Пусто — заполнится автоматически из имени инструмента.';
+				|en='Empty — generated from the tool name automatically.'"),
 			"<input id=""fld_name"" class=""ar-input ar-input-wide"" type=""text"" value="""
 				+ ar_ЭкранироватьHTML(Объект.Наименование) + """>")
 		+ HTMLСтрокаПоля(
 			НСтр("ru='Описание'; en='Description text'"),
-			НСтр("ru='Краткое описание tool для списка и UI.'; en='Short tool description for lists and UI.'"),
+			НСтр("ru='Краткое описание инструмента для списка и UI.'; en='Short tool description for lists and UI.'"),
 			"<textarea id=""fld_description"" class=""ar-textarea ar-textarea-mid"" rows=""3"">"
 				+ ar_ЭкранироватьHTML(Объект.ar_Описание) + "</textarea>")
 		+ HTMLСтрокаПоля(
@@ -589,7 +592,7 @@
 			СсылкаДействие("toggle", "key=approval", МеткаApproval, "ar-toggle ar-toggle-" + СостояниеApproval))
 		+ HTMLСтрокаПоля(
 			НСтр("ru='Включён'; en='Enabled'"),
-			НСтр("ru='Ручной выключатель: выключенный tool не передаётся LLM. Отдельно от него действует расчётная доступность (см. «Совместимость»).'; en='Manual switch: a disabled tool is not sent to the LLM. Computed availability applies independently (see ""Compatibility"").'"),
+			НСтр("ru='Ручной выключатель: выключенный инструмент не передаётся LLM. Отдельно от него действует расчётная доступность (см. «Совместимость»).'; en='Manual switch: a disabled tool is not sent to the LLM. Computed availability applies independently (see ""Compatibility"").'"),
 			СсылкаДействие("toggle", "key=enabled", МеткаВкл, "ar-toggle ar-toggle-" + СостояниеВкл))
 		+ HTMLСтрокаПоля(
 			НСтр("ru='Замер производительности'; en='Performance measurement'"),
@@ -597,7 +600,7 @@
 			РедакторЗамера)
 		+ HTMLСтрокаПоля(
 			НСтр("ru='Версия'; en='Version'"),
-			НСтр("ru='SemVer реализации tool (например 1.0.0).'; en='SemVer of the tool implementation (e.g. 1.0.0).'"),
+			НСтр("ru='SemVer реализации инструмента (например 1.0.0).'; en='SemVer of the tool implementation (e.g. 1.0.0).'"),
 			"<input id=""fld_version"" class=""ar-input"" type=""text"" value="""
 				+ ar_ЭкранироватьHTML(Объект.ar_Версия) + """>")
 		+ HTMLСтрокаПоля(
@@ -639,7 +642,7 @@
 		Объект.ar_ПричинаНедоступности, Объект.ar_ПоддерживаемыеКонфигурации);
 
 	ТекстБаннера = НСтр(
-		"ru='Tool недоступен в текущей конфигурации и не передаётся LLM.';
+		"ru='Инструмент недоступен в текущей конфигурации и не передаётся LLM.';
 		|en='The tool is unavailable in the current configuration and is not sent to the LLM.'");
 
 	Если Не ПустаяСтрока(Причина) Тогда
@@ -652,7 +655,7 @@
 		+ ar_ЭкранироватьHTML(ТекстБаннера)
 		+ "<div class=""ar-banner-hint"">"
 		+ ar_ЭкранироватьHTML(НСтр(
-			"ru='Доступность пересчитывается при регистрации tools и при обновлении расширения — вручную не редактируется. Проверьте требуемые объекты и поддерживаемые конфигурации ниже.';
+			"ru='Доступность пересчитывается при регистрации инструментов и при обновлении расширения — вручную не редактируется. Проверьте требуемые объекты и поддерживаемые конфигурации ниже.';
 			|en='Availability is recalculated on tool registration and extension update — it is not editable manually. Check the required objects and supported configurations below.'"))
 		+ "</div>"
 		+ "</div>";
@@ -685,12 +688,12 @@
 		+ "<h2>" + ar_ЭкранироватьHTML(НСтр("ru='Совместимость'; en='Compatibility'")) + "</h2>"
 		+ "<div class=""ar-note"">"
 		+ ar_ЭкранироватьHTML(НСтр(
-			"ru='Определяет, доступен ли tool в текущей конфигурации. Изменения вступают в силу после пересчёта доступности (перерегистрация tools или обновление расширения).';
+			"ru='Определяет, доступен ли инструмент в текущей конфигурации. Изменения вступают в силу после пересчёта доступности (перерегистрация инструментов или обновление расширения).';
 			|en='Defines whether the tool is available in the current configuration. Changes take effect after availability is recalculated (tool re-registration or extension update).'"))
 		+ "</div>"
 		+ HTMLСтрокаПоля(
 			НСтр("ru='Требуемые объекты'; en='Required objects'"),
-			НСтр("ru='JSON-массив логических имён объектов, например [""ЗаказКлиента""]. Пусто или [] — tool не привязан к объектам.'; en='JSON array of logical object names, e.g. [""ЗаказКлиента""]. Empty or [] — the tool is not bound to any objects.'"),
+			НСтр("ru='JSON-массив логических имён объектов, например [""ЗаказКлиента""]. Пусто или [] — инструмент не привязан к объектам.'; en='JSON array of logical object names, e.g. [""ЗаказКлиента""]. Empty or [] — the tool is not bound to any objects.'"),
 			HTMLРедакторTextarea(ЭтоПакет, "fld_required", 3, Объект.ar_ТребуемыеОбъекты))
 		+ HTMLСтрокаПоля(
 			НСтр("ru='Поддерживаемые конфигурации'; en='Supported configurations'"),
@@ -766,7 +769,7 @@
 		+ "<h2>" + ar_ЭкранироватьHTML(НСтр("ru='Манифест JSON'; en='JSON manifest'")) + "</h2>"
 		+ "<div class=""ar-note"">"
 		+ ar_ЭкранироватьHTML(НСтр(
-			"ru='Описание tool в формате JSON Schema (name, description, parameters). Передаётся LLM.';
+			"ru='Описание инструмента в формате JSON Schema (name, description, parameters). Передаётся LLM.';
 			|en='Tool description in JSON Schema format (name, description, parameters). Sent to the LLM.'"))
 		+ "</div>"
 		+ "<textarea id=""fld_manifest"" class=""ar-textarea ar-code"" rows=""10"" spellcheck=""false"">"

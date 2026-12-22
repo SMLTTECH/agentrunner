@@ -355,7 +355,7 @@
 
 	Заголовок = ?(ЗначениеЗаполнено(Объект.Ссылка),
 		Строка(Объект.Ссылка),
-		НСтр("ru='Hook-обработчик (создание)'; en='Hook handler (new)'"));
+		НСтр("ru='Обработчик события (создание)'; en='Hook handler (new)'"));
 	Заголовок = ?(ПустаяСтрока(Объект.Наименование), Заголовок, Объект.Наименование);
 	АвтоЗаголовок = Ложь;
 
@@ -385,8 +385,8 @@
 	КонецЕсли;
 
 	ТекстЗаголовка = ?(ЗначениеЗаполнено(Объект.Ссылка),
-		НСтр("ru='Hook-обработчик'; en='Hook handler'"),
-		НСтр("ru='Hook-обработчик (создание)'; en='Hook handler (new)'"));
+		НСтр("ru='Обработчик события'; en='Hook handler'"),
+		НСтр("ru='Обработчик события (создание)'; en='Hook handler (new)'"));
 
 	Возврат
 		"<div class=""ar-head"">"
@@ -415,7 +415,8 @@
 				+ ar_ЭкранироватьHTML(Объект.Наименование) + """>")
 		+ HTMLСтрокаПоля(
 			НСтр("ru='Событие'; en='Event'"),
-			НСтр("ru='Точка жизненного цикла agent-runtime, в которой срабатывает hook.'; en='Agent-runtime lifecycle point where the hook fires.'"),
+			НСтр("ru='Точка жизненного цикла среды выполнения агента, в которой срабатывает обработчик события.';
+				|en='Agent-runtime lifecycle point where the hook fires.'"),
 			HTMLВыборСобытия())
 		+ HTMLСтрокаПоля(
 			НСтр("ru='Приоритет'; en='Priority'"),
@@ -424,7 +425,8 @@
 				+ Формат(Объект.ar_Приоритет, "ЧГ=0; ЧДЦ=0") + """>")
 		+ HTMLСтрокаПоля(
 			НСтр("ru='Включён'; en='Enabled'"),
-			НСтр("ru='Выключенный hook не вызывается диспетчером.'; en='Disabled hook is not invoked by the dispatcher.'"),
+			НСтр("ru='Выключенный обработчик события не вызывается диспетчером.';
+				|en='Disabled hook is not invoked by the dispatcher.'"),
 			СсылкаДействие("toggle", "", МеткаВкл, "ar-toggle ar-toggle-" + СостояниеВкл))
 		+ HTMLСтрокаПоля(
 			НСтр("ru='Источник (расширение)'; en='Source extension'"),
@@ -465,7 +467,7 @@
 		Поля =
 			HTMLСтрокаПоля(
 				НСтр("ru='Общий модуль'; en='Common module'"),
-				НСтр("ru='Имя общего модуля BSL (например: aosHookAuditMetrics).'; en='BSL common module name (e.g.: aosHookAuditMetrics).'"),
+				НСтр("ru='Имя общего модуля (например: aosHookAuditMetrics).'; en='BSL common module name (e.g.: aosHookAuditMetrics).'"),
 				"<input id=""fld_module"" class=""ar-input ar-input-wide"" type=""text"" value="""
 					+ ar_ЭкранироватьHTML(Объект.ar_ОбщийМодуль) + """>")
 			+ HTMLСтрокаПоля(
