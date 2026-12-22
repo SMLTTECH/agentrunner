@@ -282,7 +282,7 @@
 					<ContextMenu name="ar_ОтветственныйКонтекстноеМеню" id="46"/>
 					<ExtendedTooltip name="ar_ОтветственныйРасширеннаяПодсказка" id="47"/>
 				</InputField>
-				<InputField name="ar_ДатаИзменения" id="48">
+				<LabelField name="ar_ДатаИзменения" id="48">
 					<DataPath>Объект.ar_ДатаИзменения</DataPath>
 					<Format>
 						<v8:item>
@@ -292,7 +292,7 @@
 					</Format>
 					<ContextMenu name="ar_ДатаИзмененияКонтекстноеМеню" id="49"/>
 					<ExtendedTooltip name="ar_ДатаИзмененияРасширеннаяПодсказка" id="50"/>
-				</InputField>
+				</LabelField>
 				<InputField name="ar_Описание" id="9">
 					<DataPath>Объект.ar_Описание</DataPath>
 					<AutoMaxWidth>false</AutoMaxWidth>
